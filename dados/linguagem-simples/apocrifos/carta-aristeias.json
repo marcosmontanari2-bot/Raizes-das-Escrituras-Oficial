@@ -1,0 +1,130 @@
+{
+  "1": {
+    "referencia": "Carta de Aristeias 1",
+    "texto": "1.1 Aristeias escreve ao seu irmão Filócrates para relatar a origem e o propósito da tradução das leis judaicas para a língua grega durante o reinado de Ptolomeu Filadelfo em Alexandria.<br>1.2 Explica que o rei, interessado em reunir na grande biblioteca de Alexandria os livros de todas as nações, ouviu falar com admiração da sabedoria e da lei do Deus de Israel.",
+    "contexto": "Obra apócrifa/pseudepigráfica judaico-helenística (séculos II–I a.C.) que narra como a Lei de Moisés teria sido traduzida para o grego (a Septuaginta), apresentada sob a forma de carta de um oficial da corte egípcia a Filócrates.",
+    "sentido": "Inicia apresentando o interesse genuíno em conhecer e preservar a sabedoria e as leis divinas transmitidas por escrito.",
+    "essencia": "Buscar conhecer e preservar a verdade revelada por Deus com respeito e atenção é o início da verdadeira sabedoria.",
+    "o_que_nao_diz": "Não integra o cânon bíblico; historiadores modernos veem o texto como uma narrativa apologética judaico-helenística que idealiza a tradução grega."
+  },
+  "2": {
+    "referencia": "Carta de Aristeias 2",
+    "texto": "2.1 Aristeias relata que o bibliotecário Demétrio de Falero informou ao rei sobre a existência dos livros sagrados dos judeus e recomendou que fossem traduzidos com precisão para que o acervo real fosse completo.<br>2.2 O rei acolheu a sugestão com entusiasmo e manifestou o desejo de que tudo fosse feito com honra, cuidado e fidelidade.",
+    "contexto": "Contextualiza a obra no ambiente cultural de Alexandria, centro de encontro entre a tradição bíblica e a cultura grega.",
+    "sentido": "Valoriza o cuidado minucioso e o respeito com que os textos sagrados devem ser traduzidos e estudados.",
+    "essencia": "A fidelidade e o cuidado ao transmitir a palavra e a sabedoria honram a verdade que se deseja comunicar.",
+    "o_que_nao_diz": "Apresenta o diálogo cortesão em Alexandria como moldura literária para valorizar a tradução grega."
+  },
+  "3": {
+    "referencia": "Carta de Aristeias 3",
+    "texto": "3.1 Aristeias aproveitou a ocasião para pedir ao rei a libertação de dezenas de milhares de judeus que haviam sido levados cativos em campanhas militares anteriores no Egito.<br>3.2 Argumentou que não fazia sentido pedir os livros sagrados daquele povo enquanto muitos dos seus filhos permaneciam em cativeiro sem liberdade.",
+    "contexto": "Episódio célebre que une o amor às Escrituras ao compromisso concreto com a liberdade e a dignidade humana.",
+    "sentido": "Mostra que o respeito à lei de Deus deve andar junto com a compaixão e a justiça para com as pessoas.",
+    "essencia": "Honrar os ensinamentos de Deus exige também promover a justiça, a liberdade e a dignidade do próximo.",
+    "o_que_nao_diz": "Trata-se de uma narrativa literária idealizada da corte ptolomaica, com números exagerados típicos da retórica antiga."
+  },
+  "4": {
+    "referencia": "Carta de Aristeias 4",
+    "texto": "4.1 O rei ouviu o apelo de Aristeias com generosidade e ordenou que todos os cativos fossem libertados e indenizados do tesouro real.<br>4.2 Aristeias destacou como a bondade e a magnanimidade podem reparar injustiças passadas quando o coração se abre para ouvir.",
+    "contexto": "Retrata a resposta favorável do rei e a importância da clemência e da restituição.",
+    "sentido": "Ilustra como uma decisão justa e generosa pode transformar a vida de famílias inteiras.",
+    "essencia": "A generosidade e a justiça têm poder para restaurar vidas e reparar dores do passado.",
+    "o_que_nao_diz": "Continua o relato diplomático da carta a Filócrates."
+  },
+  "5": {
+    "referencia": "Carta de Aristeias 5",
+    "texto": "5.1 Aristeias enfatizou que o Deus que criou e governa todas as coisas dirige os corações dos reis para o bem quando o pedido é feito com retidão.<br>5.2 A libertação trouxe grande alegria entre os que haviam sofrido e confirmou a providência protetora do Senhor.",
+    "contexto": "Reconhecimento da soberania de Deus sobre os governantes (ecoando Provérbios 21:1).",
+    "sentido": "Lembra que o Senhor governa até as decisões humanas para cumprir Seu propósito de cuidado.",
+    "essencia": "Deus dirige a história e inclina os corações para o bem conforme a Sua soberana providência.",
+    "o_que_nao_diz": "Integra a perspectiva monoteísta da obra em meio ao ambiente pagão."
+  },
+  "6": {
+    "referencia": "Carta de Aristeias 6",
+    "texto": "6.1 Em seguida, o rei enviou uma embaixada honrosa a Jerusalém com presentes para o Templo e uma carta ao sumo sacerdote Eleazar pedindo sábios tradutores.<br>6.2 Os emissários foram recebidos com cortesia e explicaram o desejo de traduzir fielmente a Lei para o grego.",
+    "contexto": "Descreve a ponte diplomática e espiritual entre Alexandria e Jerusalém.",
+    "sentido": "Mostra o respeito mútuo e a seriedade envolvidos na transmissão da herança bíblica.",
+    "essencia": "A transmissão fiel da verdade exige humildade, respeito e cooperação entre os que buscam a sabedoria.",
+    "o_que_nao_diz": "Parte da narrativa de moldura da Carta de Aristeias."
+  },
+  "7": {
+    "referencia": "Carta de Aristeias 7",
+    "texto": "7.1 O sumo sacerdote Eleazar respondeu acolhendo o pedido e escolheu seis anciãos sábios e íntegros de cada uma das doze tribos, totalizando setenta e dois tradutores.<br>7.2 Cada escolhido unia profundo conhecimento das Escrituras, boa formação cultural, mansidão e integridade moral.",
+    "contexto": "Origem tradicional do número 'setenta e dois' (frequentemente arredondado para 'setenta' — daí o nome Septuaginta / LXX) de tradutores.",
+    "sentido": "Destaca que o serviço de traduzir e ensinar a Palavra pede sabedoria, integridade e mansidão, não apenas erudição fria.",
+    "essencia": "Servir à verdade exige união entre conhecimento profundo, integridade de caráter e humildade.",
+    "o_que_nao_diz": "A lenda dos 72 tradutores trabalhando em harmonia idêntica é uma tradição antiga sobre a formação da Septuaginta."
+  },
+  "8": {
+    "referencia": "Carta de Aristeias 8",
+    "texto": "8.1 Eleazar explicou o sentido profundo das leis alimentares e dos preceitos da Torá, mostrando que não são regras arbitrárias, mas pedagogia para a pureza, a temperança e a separação do mal.<br>8.2 Afirmou que o legislador divino ordenou tudo para formar um povo justo, misericordioso e consciente da presença de Deus.",
+    "contexto": "Uma das seções mais famosas da Carta de Aristeias (o discurso de Eleazar), defendendo o sentido moral e educativo da Lei judaica perante o pensamento grego.",
+    "sentido": "Mostra que os mandamentos de Deus visam moldar o caráter, a temperança e a justiça na vida cotidiana.",
+    "essencia": "Os preceitos de Deus não são caprichos vazios, mas caminhos de sabedoria para formar um coração íntegro e justo.",
+    "o_que_nao_diz": "Interpreta alegoricamente e moralmente as leis cerimoniais no contexto apologético antigo."
+  },
+  "9": {
+    "referencia": "Carta de Aristeias 9",
+    "texto": "9.1 Eleazar destacou que o único Deus verdadeiro é o Criador de tudo e que a verdadeira piedade rejeita toda idolatria e toda crueldade.<br>9.2 Exortou à justiça, à moderação e ao respeito pelo próximo como sinais da verdadeira sabedoria.",
+    "contexto": "Continua a defesa do monoteísmo ético diante da filosofia e da religião do mundo helenístico.",
+    "sentido": "Reafirma a distinção clara entre o único Deus Criador e qualquer imagem feita por mãos humanas.",
+    "essencia": "A verdadeira sabedoria reconhece o único Deus Criador e se manifesta na justiça e na bondade.",
+    "o_que_nao_diz": "Reflete o diálogo intelectual entre a fé bíblica e o mundo grego."
+  },
+  "10": {
+    "referencia": "Carta de Aristeias 10",
+    "texto": "10.1 Os setenta e dois anciãos chegaram a Alexandria levando os rolos das Escrituras e foram recebidos com grande honra pelo rei.<br>10.2 O rei admirou a sabedoria e a compostura dos visitantes e dedicou-lhes atenção especial.",
+    "contexto": "Chegada dos tradutores e início da convivência na corte de Alexandria.",
+    "sentido": "Mostra a dignidade de quem se apresenta com sabedoria serena e integridade diante de autoridades.",
+    "essencia": "A sabedoria unida à mansidão conquista respeito genuíno mesmo diante de grandes autoridades.",
+    "o_que_nao_diz": "Continua a narrativa histórica/literária da carta."
+  },
+  "11": {
+    "referencia": "Carta de Aristeias 11",
+    "texto": "11.1 Durante sete dias, o rei conversou com cada um dos anciãos fazendo perguntas sobre governo, justiça, amizade, temperança e confiança em Deus.<br>11.2 Em todas as respostas, os anciãos mostraram que o temor a Deus e a sabedoria divina orientam o bom governante e o homem justo.",
+    "contexto": "Seção dos 'banquetes e perguntas filosóficas', em que cada sábio responde a uma questão sobre sabedoria prática e bom governo.",
+    "sentido": "Ensina que a verdadeira sabedoria para liderar e viver bem vem da confiança em Deus e da justiça, não do orgulho.",
+    "essencia": "Quem governa a própria vida e o próximo com temor a Deus, justiça e moderação encontra verdadeira sabedoria.",
+    "o_que_nao_diz": "Usa o gênero grego de perguntas e respostas de sábios adaptado à espiritualidade bíblica."
+  },
+  "12": {
+    "referencia": "Carta de Aristeias 12",
+    "texto": "12.1 Os anciãos ensinaram ao rei que a maior força de um governante é a misericórdia, a clemência e a busca da paz em vez da vingança.<br>12.2 Lembraram que Deus é bondoso e recompensa aqueles que tratam os outros com justiça e compaixão.",
+    "contexto": "Síntese da ética de liderança e misericórdia apresentada nos diálogos com o rei.",
+    "sentido": "Mostra que a compaixão e a justiça sustentam a paz muito mais que a dureza ou o temor imposto.",
+    "essencia": "A misericórdia e a justiça são a verdadeira força que edifica a paz e honra a Deus.",
+    "o_que_nao_diz": "Destaca o valor da clemência e da equidade."
+  },
+  "13": {
+    "referencia": "Carta de Aristeias 13",
+    "texto": "13.1 Após os diálogos, os tradutores dedicaram-se com tranquilidade e diligência ao trabalho de verter a Lei para o grego, reunindo-se diariamente para conferir a precisão do texto.<br>13.2 Buscavam clareza, fidelidade ao sentido original e harmonia entre todos.",
+    "contexto": "Descrição do trabalho de tradução e revisão comunitária na obra.",
+    "sentido": "Valoriza o trabalho cuidadoso, paciente e em equipe para que a Palavra seja compreendida com clareza.",
+    "essencia": "Comunicar a verdade com clareza e fidelidade exige cuidado, paciência e espírito de comunhão.",
+    "o_que_nao_diz": "Idealiza o processo histórico de tradução da Septuaginta."
+  },
+  "14": {
+    "referencia": "Carta de Aristeias 14",
+    "texto": "14.1 Concluída a tradução, o texto foi lido publicamente diante da comunidade e do rei, que se maravilharam com a profundidade e a clareza do ensino.<br>14.2 Todos reconheceram o valor da obra realizada com reverência e fidelidade.",
+    "contexto": "Leitura pública e acolhimento da tradução concluída na narrativa.",
+    "sentido": "Mostra a importância de tornar a Palavra acessível e compreensível para que edifique a comunidade.",
+    "essencia": "Quando a verdade é transmitida com clareza e fidelidade, ela ilumina e edifica os que ouvem.",
+    "o_que_nao_diz": "Conclui o relato principal da tradução."
+  },
+  "15": {
+    "referencia": "Carta de Aristeias 15",
+    "texto": "15.1 Foi pronunciada uma advertência solene para que nada fosse acrescentado, suprimido ou alterado de modo indevido no texto traduzido e aprovado.<br>15.2 O cuidado visava preservar a integridade e a fidelidade do ensino recebido.",
+    "contexto": "Ecoa a preocupação antiga pela preservação fiel do texto (semelhante a Deuteronômio 4:2 e 12:32).",
+    "sentido": "Lembra a responsabilidade de não distorcer nem adulterar a mensagem recebida para atender a conveniências.",
+    "essencia": "Guardar a integridade da verdade sem alterar o seu sentido é dever de fidelidade a Deus.",
+    "o_que_nao_diz": "Reflete o zelo antigo pela estabilidade textual das Escrituras."
+  },
+  "16": {
+    "referencia": "Carta de Aristeias 16",
+    "texto": "16.1 Aristeias encerra a carta a Filócrates resumindo a alegria de ter participado daquela obra e convidando-o a continuar buscando a sabedoria e a retidão.<br>16.2 Conclui com votos de paz e bênção para o irmão, encerrando o relato.",
+    "contexto": "Encerra integralmente os 16 capítulos da Carta de Aristeias no formato epistolar a Filócrates.",
+    "sentido": "Fecha a obra unindo a alegria do serviço cumprido ao desejo de paz e sabedoria para o próximo.",
+    "essencia": "Buscar a sabedoria, viver na justiça e desejar a paz ao próximo resumem o fruto de uma vida fiel.",
+    "o_que_nao_diz": "Conclui os 16 capítulos da Carta de Aristeias pronto para salvar o arquivo JSON."
+  }
+}

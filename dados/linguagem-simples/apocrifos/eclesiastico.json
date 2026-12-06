@@ -1,0 +1,410 @@
+{
+  "1": {
+    "referencia": "Eclesiástico 1",
+    "texto": "1.1 Toda sabedoria vem do Senhor e permanece com ele para sempre.<br>1.14 O princípio da sabedoria é temer ao Senhor; ela foi criada junto com os fiéis desde o ventre materno.<br>1.18 A coroa da sabedoria é o temor do Senhor, que faz florescer a paz e a saúde.",
+    "contexto": "Escrito em Jerusalém por volta de 180 a.C. por Jesus ben Siraque, abre a obra ligando a sabedoria prática diretamente ao temor de Deus (como Provérbios 1:7).",
+    "sentido": "Ensina que o conhecimento humano sem reverência diante do Criador permanece incompleto.",
+    "essencia": "O temor do Senhor é a raiz, a coroa e a plenitude da verdadeira sabedoria.",
+    "o_que_nao_diz": "Temer a Deus aqui não significa pavor servil, mas respeito profundo que leva a evitar o mal."
+  },
+  "2": {
+    "referencia": "Eclesiástico 2",
+    "texto": "2.1 Meu filho, se te apresentas para servir ao Senhor, prepara a tua alma para a provação.<br>2.5 Pois o ouro é provado no fogo, e os homens aceitáveis a Deus, no cadinho da humilhação.<br>2.10 Olhai para as gerações antigas e vede: quem confiou no Senhor e ficou envergonhado?",
+    "contexto": "Prepara os discípulos para enfrentarem pressões culturais e dificuldades sem abandonarem a fé.",
+    "sentido": "Adverte que servir a Deus não isenta de provações, mas purifica a fé como o ouro no fogo.",
+    "essencia": "A perseverança paciente na provação comprova a autenticidade da confiança em Deus.",
+    "o_que_nao_diz": "Não ensina que Deus causa o mal, mas que usa as provações para fortalecer o caráter."
+  },
+  "3": {
+    "referencia": "Eclesiástico 3",
+    "texto": "3.1 Ouvi, filhos, o conselho do vosso pai e praticai-o para que sejais salvos.<br>3.3 Quem honra seu pai alcança perdão dos pecados, e quem respeita sua mãe acumula um tesouro.<br>3.12 Filho, ampara teu pai na velhice e não lhe causes tristeza enquanto viver; mesmo que lhe falte o entendimento, sê paciente com ele.",
+    "contexto": "Expande o quinto mandamento ('Honra teu pai e tua mãe', Êxodo 20:12) aplicando-o ao cuidado concreto com os pais idosos.",
+    "sentido": "Mostra que o respeito aos pais na velhice e na fragilidade é um dever sagrado diante de Deus.",
+    "essencia": "Cuidar dos pais com paciência na velhice é uma das expressões mais autênticas da piedade.",
+    "o_que_nao_diz": "Não ignora dificuldades familiares, mas exige compaixão e respeito mesmo diante das limitações da idade."
+  },
+  "4": {
+    "referencia": "Eclesiástico 4",
+    "texto": "4.1 Meu filho, não negues ao pobre o sustento da vida e não faças esperar os olhos do necessitado.<br>4.10 Sê como um pai para os órfãos e como um marido para a mãe deles; assim serás como filho do Altíssimo.<br>4.28 Luta pela verdade até a morte, e o Senhor Deus combaterá por ti.",
+    "contexto": "Retoma a tradição profética de defesa dos órfãos, das viúvas e dos pobres em Jerusalém.",
+    "sentido": "Liga a compaixão ativa pelos vulneráveis à coragem de defender a verdade sem omissão.",
+    "essencia": "Quem acolhe os desamparados e defende a verdade reflete o caráter do Altíssimo.",
+    "o_que_nao_diz": "A esmola não deve ser dada com arrogância ou humilhação, mas com respeito e prontidão."
+  },
+  "5": {
+    "referencia": "Eclesiástico 5",
+    "texto": "5.1 Não te apoies nas tuas riquezas nem digas: 'Tenho o suficiente para viver.'<br>5.7 Não tardes em voltar-te para o Senhor nem adies de um dia para o outro, pois de repente virá a sua ira.<br>5.11 Sê pronto para ouvir e demorado para responder.",
+    "contexto": "Adverte contra a autossuficiência financeira e a ilusão de deixar o arrependimento para depois.",
+    "sentido": "Ensina urgência na conversão sincera e sobriedade no falar (tema retomado em Tiago 1:19).",
+    "essencia": "Não adie o retorno a Deus confiando no amanhã ou nas riquezas presentes.",
+    "o_que_nao_diz": "Não condena o trabalho honesto, mas a falsa segurança nas posses materiais."
+  },
+  "6": {
+    "referencia": "Eclesiástico 6",
+    "texto": "6.6 Sejam muitos os que vivem em paz contigo, mas teus conselheiros sejam um entre mil.<br>6.7 Se quiseres fazer um amigo, conquiste-o na provação e não confies nele depressa demais.<br>6.14 Um amigo fiel é uma proteção poderosa; quem o encontrou, encontrou um tesouro.",
+    "contexto": "Ben Siraque orienta jovens sobre discernimento nas relações sociais e amizades.",
+    "sentido": "Distingue a cordialidade geral da confiança íntima, que só se prova nos momentos difíceis.",
+    "essencia": "A amizade verdadeira se revela na adversidade e vale como um tesouro raro.",
+    "o_que_nao_diz": "Não prega isolamento social, mas prudência na escolha de conselheiros."
+  },
+  "7": {
+    "referencia": "Eclesiástico 7",
+    "texto": "7.1 Não faças o mal, e o mal não se apoderará de ti.<br>7.29 Teme ao Senhor de toda a tua alma e respeita os seus sacerdotes.<br>7.36 Em todas as tuas obras lembra-te do teu fim, e jamais pecarás.",
+    "contexto": "Reúne conselhos práticos sobre integridade civil, culto reverente e consciência da finitude humana.",
+    "sentido": "Lembra que manter diante dos olhos a brevidade da vida ajuda a evitar escolhas injustas.",
+    "essencia": "Viver com a consciência de que prestaremos contas a Deus guarda o coração do pecado.",
+    "o_que_nao_diz": "Não promove medo mórbido da morte, mas sobriedade ética no presente."
+  },
+  "8": {
+    "referencia": "Eclesiástico 8",
+    "texto": "8.1 Não disputes com um homem poderoso, para que não caias nas mãos dele.<br>8.5 Não reproves o pecador que se arrepende; lembra-te de que todos nós somos merecedores de castigo.<br>8.9 Não desprezes o relato dos anciãos, pois eles também aprenderam com seus pais.",
+    "contexto": "Conselhos de prudência nas relações interpessoais e respeito pela experiência dos mais velhos.",
+    "sentido": "Ensina humildade ao lidar com quem errou, reconhecendo nossa própria fragilidade.",
+    "essencia": "A humildade reconhece nossas próprias falhas antes de apontar o erro alheio.",
+    "o_que_nao_diz": "Não incentiva covardia diante da injustiça, mas sensatez para evitar conflitos inúteis."
+  },
+  "9": {
+    "referencia": "Eclesiástico 9",
+    "texto": "9.8 Desvia os teus olhos da mulher formosa que pertence a outro e não contemples beleza alheia, pois muitos se extraviaram por ela.<br>9.10 Não abandones um amigo antigo, pois o novo não se compara a ele.<br>9.17 Pelo trabalho das mãos se louva o artífice, e o líder do povo pela sabedoria de suas palavras.",
+    "contexto": "Instruções sobre fidelidade conjugal, lealdade às amizades duradouras e dignidade do trabalho manual.",
+    "sentido": "Valoriza tanto a fidelidade nos vínculos afetivos quanto o respeito a quem trabalha com as mãos.",
+    "essencia": "A lealdade nos relacionamentos e o respeito ao trabalho honesto sustentam uma sociedade sadia.",
+    "o_que_nao_diz": "Não despreza a beleza nem o convívio social, mas adverte contra a cobiça e a infidelidade."
+  },
+  "10": {
+    "referencia": "Eclesiástico 10",
+    "texto": "10.7 O orgulho é odioso diante de Deus e dos homens, e a injustiça é abominável para ambos.<br>10.12 O princípio do orgulho humano é afastar-se de Deus e desviar o coração daquele que o criou.<br>10.14 O Senhor derrubou os tronos dos soberbos e fez sentar os humildes no lugar deles.",
+    "contexto": "Reflexão sobre o governo justo e a queda dos governantes arrogantes (tema semelhante ao cântico de Maria em Lucas 1:52).",
+    "sentido": "Identifica a raiz espiritual do orgulho: esquecer que somos criaturas dependentes de Deus.",
+    "essencia": "Todo orgulho começa quando o coração se afasta de Deus; o Senhor abate os soberbos e exalta os humildes.",
+    "o_que_nao_diz": "Não condena a liderança em si, mas a arrogância que oprime e esquece a Deus."
+  },
+  "11": {
+    "referencia": "Eclesiástico 11",
+    "texto": "11.2 Não elogies ninguém pela aparência nem desprezes ninguém pelo aspecto exterior.<br>11.3 Pequena é a abelha entre os seres que voam, mas o seu fruto é o mais doce.<br>11.21 Não te admires das obras do pecador; confia no Senhor e permanece no teu trabalho.",
+    "contexto": "Combate o julgamento superficial baseado em riqueza ou aparência externa.",
+    "sentido": "Ensina que o valor de uma pessoa está na sabedoria e na fidelidade ao trabalho honesto, não nas aparências.",
+    "essencia": "Não julgue pela aparência exterior; permaneça fiel no seu trabalho confiando no Senhor.",
+    "o_que_nao_diz": "Não incentiva inveja da prosperidade alheia, mas contentamento e perseverança."
+  },
+  "12": {
+    "referencia": "Eclesiástico 12",
+    "texto": "12.1 Se fizeres o bem, sabe a quem o fazes, e haverá gratidão pelos teus benefícios.<br>12.8 O amigo não se conhece na prosperidade, nem o inimigo fica escondido na adversidade.",
+    "contexto": "Observação realista sobre discernmento social e a diferença entre bajuladores e amigos verdadeiros.",
+    "sentido": "Mostra que os momentos de dificuldade revelam quem realmente caminha conosco.",
+    "essencia": "A adversidade revela o verdadeiro caráter de quem está ao nosso redor.",
+    "o_que_nao_diz": "Não proíbe ajudar os necessitados, apenas adverte contra fortalecer pessoas mal-intencionadas."
+  },
+  "13": {
+    "referencia": "Eclesiástico 13",
+    "texto": "13.1 Quem toca no piche fica sujo, e quem convive com o soberbo torna-se semelhante a ele.<br>13.15 Todo ser vivo ama o seu semelhante, e todo homem ama o seu próximo.<br>13.24 Boa é a riqueza quando não há pecado nela, e má é a pobreza na boca do ímpio.",
+    "contexto": "Analisa com realismo as desigualdades sociais entre ricos arrogantes e pobres humildes na Judeia antiga.",
+    "sentido": "Adverte sobre a influência das companhias sobre nosso caráter e sobre o equilíbrio diante dos bens materiais.",
+    "essencia": "Nossas companhias moldam nossos hábitos; a riqueza só é boa quando livre de injustiça.",
+    "o_que_nao_diz": "Não condena os ricos que agem com justiça, mas a opressão contra os humildes."
+  },
+  "14": {
+    "referencia": "Eclesiástico 14",
+    "texto": "14.1 Feliz o homem que não tropeçou com a própria boca e não é atormentado pelo remorso do pecado.<br>14.11 Meu filho, conforme o que possuis, faze o bem a ti mesmo e apresenta ofertas dignas ao Senhor.<br>14.20 Feliz o homem que medita na sabedoria e reflete com inteligência.",
+    "contexto": "Combate tanto a avareza mesquinha quanto o desperdício, incentivando a gratidão e a meditação na Palavra.",
+    "sentido": "Mostra que desfrutar com gratidão dos frutos do trabalho honesto e partilhar com Deus e o próximo traz paz.",
+    "essencia": "A verdadeira felicidade está numa consciência limpa, na generosidade e na meditação na sabedoria.",
+    "o_que_nao_diz": "Não prega hedonismo egoísta, mas gratidão equilibrada antes que a vida passe."
+  },
+  "15": {
+    "referencia": "Eclesiástico 15",
+    "texto": "15.11 Não digas: 'Foi por causa do Senhor que me desviei', pois ele não faz o que detesta.<br>15.14 Deus criou o ser humano desde o princípio e o deixou nas mãos do seu próprio arbítrio.<br>15.16 Diante de ti ele pôs o fogo e a água: estende a mão para o que quiseres.",
+    "contexto": "Importante passagem teológica sobre a liberdade humana e a responsabilidade moral diante de Deus.",
+    "sentido": "Refuta a desculpa de culpar Deus pelos próprios pecados, reafirmando o livre-arbítrio e a escolha entre vida e morte.",
+    "essencia": "Deus não induz ninguém ao pecado; cada pessoa escolhe livremente entre o caminho da vida e o do fogo.",
+    "o_que_nao_diz": "O livre-arbítrio não torna o ser humano independente de Deus, mas responsável por suas decisões."
+  },
+  "16": {
+    "referencia": "Eclesiástico 16",
+    "texto": "16.17 Não digas: 'Ficarei escondido do Senhor; lá do alto quem se lembrará de mim?'<br>16.24 Ouve-me, filho, aprende a ciência e aplica o teu coração às minhas palavras.",
+    "contexto": "Combate a ideia de que Deus estaria distante demais para ver as ações humanas.",
+    "sentido": "Reafirma que o Criador conhece cada ato oculto e governa o universo com ordem e justiça.",
+    "essencia": "Ninguém escapa do olhar justo de Deus; tudo está diante daquele que criou o céu e a terra.",
+    "o_que_nao_diz": "A onisciência de Deus não é ameaça para os justos, mas garantia de justiça."
+  },
+  "17": {
+    "referencia": "Eclesiástico 17",
+    "texto": "17.1 O Senhor criou o ser humano da terra e à terra o faz voltar novamente.<br>17.7 Encheu-os de ciência e inteligência e mostrou-lhes o bem e o mal.<br>17.25 Volta-te para o Senhor e abandona os pecados; ora diante dele e diminui as ofensas.",
+    "contexto": "Medita sobre a criação humana em Gênesis 1–2 e o chamado contínuo ao arrependimento.",
+    "sentido": "Mostra a dignidade do ser humano dotado de razão para conhecer a Deus e a urgência de voltar-se para Ele.",
+    "essencia": "Fomos criados para conhecer e louvar a Deus; o arrependimento abre sempre o caminho de volta.",
+    "o_que_nao_diz": "Reconhece a mortalidade humana sem negar a misericórdia de Deus para quem se converte."
+  },
+  "18": {
+    "referencia": "Eclesiástico 18",
+    "texto": "18.9 O número dos dias do ser humano é, quando muito, cem anos; como uma gota d'água no mar e um grão de areia, assim são poucos anos diante da eternidade.<br>18.11 Por isso o Senhor é paciente com eles e derrama sobre eles a sua misericórdia.<br>18.22 Nada te impeça de cumprir sempre o que prometeste.",
+    "contexto": "Contrasta a brevidade da vida humana com a eternidade e a paciência de Deus.",
+    "sentido": "Explica que Deus é longânimo justamente porque conhece a nossa fragilidade.",
+    "essencia": "Diante da eternidade de Deus, nossa vida é breve, mas Sua misericórdia nos sustenta.",
+    "o_que_nao_diz": "A paciência de Deus não deve ser usada como pretexto para negligência espiritual."
+  },
+  "19": {
+    "referencia": "Eclesiástico 19",
+    "texto": "19.1 O trabalhador dado à embriaguez não enriquecerá, e quem despreza as coisas pequenas cairá pouco a pouco.<br>19.10 Ouviste uma palavra? Morra ela contigo! Tem coragem, ela não te fará explodir.<br>19.20 Toda sabedoria é o temor do Senhor, e em toda sabedoria está o cumprimento da Lei.",
+    "contexto": "Conselhos diretos contra a fofoca, o alcoolismo e o descuido nos pequenos detalhes.",
+    "sentido": "Mostra que grandes quedas começam no desprezo pelas pequenas fidelidades e na língua sem freio.",
+    "essencia": "Guardar a língua da fofoca e cuidar das pequenas coisas protege toda a vida.",
+    "o_que_nao_diz": "Não incentiva esconder crimes, mas frear boatos e murmurações destrutivas."
+  },
+  "20": {
+    "referencia": "Eclesiástico 20",
+    "texto": "20.1 Há repreensão que não é oportuna, e há quem fique calado e seja prudente.<br>20.7 O sábio cala até o momento oportuno, mas o tagarela e o insensato não observam a hora.<br>20.24 A mentira é uma mancha feia no ser humano.",
+    "contexto": "Ensina o valor do silêncio oportuno e da veracidade nas palavras.",
+    "sentido": "Mostra que saber a hora de falar e a hora de calar é marca de maturidade.",
+    "essencia": "A verdade e o silêncio oportuno valem mais do que muitas palavras fora de hora.",
+    "o_que_nao_diz": "O silêncio prudente não significa conivência com o erro, mas escolha do momento certo."
+  },
+  "21": {
+    "referencia": "Eclesiástico 21",
+    "texto": "21.1 Filho, pecaste? Não o faças mais, e pede perdão pelos pecados passados.<br>21.2 Foge do pecado como de uma serpente, pois se te aproximares ele te morderá.<br>21.26 O coração dos insensatos está na boca, mas a boca dos sábios está no coração.",
+    "contexto": "Contrasta a atitude do sábio que pondera antes de falar com a impulsividade do insensato.",
+    "sentido": "Ensina que o arrependimento verdadeiro significa abandonar o erro e manter vigilância.",
+    "essencia": "Quem teme a Deus pensa antes de falar e afasta-se do pecado antes que ele domine.",
+    "o_que_nao_diz": "Não afirma que o homem nunca tropeça, mas ensina como reagir após o erro."
+  },
+  "22": {
+    "referencia": "Eclesiástico 22",
+    "texto": "22.1 O preguiçoso compara-se a uma pedra suja: todos assobiam diante da sua desonra.<br>22.22 Quem fere o amigo pode reconciliar-se, mas o insulto, a arrogância e a traição de segredo afastam qualquer amigo.",
+    "contexto": "Adverte contra a preguiça e contra a quebra de confiança nas amizades.",
+    "sentido": "Mostra que guardar segredos e respeitar o amigo preserva laços preciosos.",
+    "essencia": "A lealdade e a discrição preservam a amizade; a traição de confiança destrói vínculos.",
+    "o_que_nao_diz": "Reconhece que desentendimentos comuns têm perdão, desde que não haja traição deliberada."
+  },
+  "23": {
+    "referencia": "Eclesiástico 23",
+    "texto": "23.1 Senhor, Pai e Soberano da minha vida, não me abandones ao capricho dos meus lábios nem me deixes cair por causa deles!<br>23.9 Não acostumes a tua boca ao juramento nem tomes por hábito pronunciar o nome do Santo.<br>23.27 Nada há melhor do que o temor do Senhor, e nada é mais doce do que observar os mandamentos do Senhor.",
+    "contexto": "Contém uma das raras orações antigas em que Deus é invocado pessoalmente como 'Pai e Soberano da minha vida'.",
+    "sentido": "Pede domínio próprio sobre a língua, os olhos e os desejos desordenados.",
+    "essencia": "Vigiar a língua e cultivar o temor do Senhor trazem paz e domínio próprio.",
+    "o_que_nao_diz": "A reverência ao nome de Deus antecipa o ensino de Jesus sobre evitar juramentos levianos (Mateus 5:34)."
+  },
+  "24": {
+    "referencia": "Eclesiástico 24",
+    "texto": "24.1 A Sabedoria faz o seu próprio elogio e gloria-se no meio do seu povo.<br>24.3 'Eu saí da boca do Altíssimo e cobri a terra como uma névoa.'<br>24.8 'O Criador de todas as coisas ordenou-me: Fixa a tua tenda em Jacó e recebe a tua herança em Israel.'<br>24.23 Tudo isso é o livro da aliança do Deus Altíssimo, a Lei que Moisés nos ordenou como herança para as assembleias de Jacó.",
+    "contexto": "Centro literário do livro (como Provérbios 8): a Sabedoria divina habita no meio do povo de Deus através da Torá.",
+    "sentido": "Identifica a verdadeira Sabedoria que ordena o cosmos com a Palavra revelada de Deus.",
+    "essencia": "A sabedoria que governa o universo foi revelada ao povo de Deus por meio da Sua Palavra.",
+    "o_que_nao_diz": "Usa linguagem poética personificada para exaltar a revelação divina, sem criar uma segunda divindade."
+  },
+  "25": {
+    "referencia": "Eclesiástico 25",
+    "texto": "25.1 Três coisas agradam ao meu espírito e são belas diante de Deus e dos homens: a concórdia entre irmãos, a amizade entre vizinhos e o marido e a mulher que vivem em harmonia.<br>25.8 Feliz quem habita com uma esposa sensata e quem não escorregou com a própria língua.",
+    "contexto": "Celebra a harmonia familiar e comunitária como fonte de beleza diante de Deus.",
+    "sentido": "Mostra que a paz no lar e entre irmãos é uma das maiores bênçãos da vida.",
+    "essencia": "A harmonia entre irmãos, vizinhos e cônjuges é bela aos olhos de Deus.",
+    "o_que_nao_diz": "As advertências severas contra a maldade refletem o estilo sapiencial antigo de contrastar virtude e vício."
+  },
+  "26": {
+    "referencia": "Eclesiástico 26",
+    "texto": "26.1 Feliz o marido de uma esposa virtuosa; o número dos seus dias será duplicado.<br>26.3 Uma esposa virtuosa é uma boa porção concedida aos que temem ao Senhor.<br>26.13 A graça de uma esposa alegra o seu marido, e a sua sensatez fortalece os ossos dele.",
+    "contexto": "Dialoga diretamente com Provérbios 31 exaltando a mulher sábia, trabalhadora e temente a Deus.",
+    "sentido": "Reconhece o valor inestimável de uma companheira prudente e fiel na edificação do lar.",
+    "essencia": "Um lar edificado sobre a sensatez e o temor a Deus multiplica a alegria e a paz.",
+    "o_que_nao_diz": "Valoriza o caráter, a prudência e a fidelidade acima da aparência exterior."
+  },
+  "27": {
+    "referencia": "Eclesiástico 27",
+    "texto": "27.5 O forno prova os vasos do oleiro, e a provação do homem está no seu raciocínio.<br>27.6 O fruto revela o cultivo da árvore; assim a palavra manifesta os pensamentos do coração humano.<br>27.27 Quem cava uma cova cairá nela, e quem arma uma cilada será preso por ela.",
+    "contexto": "Usa imagens agrícolas e artesanais para mostrar como as palavras revelam o interior humano.",
+    "sentido": "Antecipa o princípio bíblico de que a árvore se conhece pelos seus frutos (Mateus 7:16).",
+    "essencia": "As palavras e os frutos revelam o que realmente habita no coração.",
+    "o_que_nao_diz": "Não julga pelas aparências momentâneas, mas pela coerência das palavras e ações."
+  },
+  "28": {
+    "referencia": "Eclesiástico 28",
+    "texto": "28.1 Quem se vinga encontrará vingança da parte do Senhor, que guardará firmemente os seus pecados.<br>28.2 Perdoa a injustiça ao teu próximo; então, quando orares, os teus pecados serão perdoados.<br>28.3 Um homem guarda ira contra outro homem, e pede cura ao Senhor?<br>28.13 Maldito o caluniador e o de língua dupla, pois destruíram muitos que viviam em paz.",
+    "contexto": "Um dos textos mais notáveis do período intertestamentário sobre o perdão mútuo, preparando diretamente a oração do Pai Nosso (Mateus 6:12-15).",
+    "sentido": "Ensina que não há coerência em pedir perdão a Deus enquanto se alimenta rancor contra o próximo.",
+    "essencia": "Perdoar a ofensa do próximo é o caminho para receber o perdão e a cura de Deus.",
+    "o_que_nao_diz": "Não minimiza a dor da injustiça, mas liberta o coração do veneno da vingança."
+  },
+  "29": {
+    "referencia": "Eclesiástico 29",
+    "texto": "29.1 Quem pratica a misericórdia empresta ao seu próximo, e quem o sustenta cumpre os mandamentos.<br>29.11 Guarda o teu tesouro segundo os mandamentos do Altíssimo, e ele te aproveitará mais do que o ouro.<br>29.21 O essencial para a vida humana é água, pão, roupa e uma casa para abrigar a dignidade.",
+    "contexto": "Orienta sobre empréstimos solidários, generosidade e contentamento com o necessário.",
+    "sentido": "Ensina que investir em misericórdia tem valor eterno maior do que acumular ouro.",
+    "essencia": "A generosidade com o próximo é um tesouro guardado diante do Altíssimo.",
+    "o_que_nao_diz": "Também aconselha prudência ao servir de fiador para não arruinar a própria família."
+  },
+  "30": {
+    "referencia": "Eclesiástico 30",
+    "texto": "30.14 Melhor é o pobre são e forte de constituição do que o rico atormentado por enfermidades no corpo.<br>30.15 A saúde e o vigor valem mais do que todo o ouro, e um corpo sadio vale mais do que riquezas imensas.<br>30.21 Não entregues a tua alma à tristeza nem te atormentes com teus próprios pensamentos; a alegria do coração é a vida do ser humano.",
+    "contexto": "Valoriza a saúde física, a educação responsável dos filhos e o equilíbrio emocional.",
+    "sentido": "Adverte contra a tristeza destrutiva e o ressentimento que adoecem o corpo e a alma.",
+    "essencia": "A saúde e a alegria de um coração em paz valem mais do que qualquer fortuna.",
+    "o_que_nao_diz": "Não ignora o luto legítimo, mas combate o desespero prolongado que consome a vida."
+  },
+  "31": {
+    "referencia": "Eclesiástico 31",
+    "texto": "31.8 Feliz o rico que foi achado irrepreensível e que não correu atrás do ouro.<br>31.12 Se estiveres sentado à mesa farta, não sejas ganancioso; come como pessoa educada.<br>31.27 O vinho é vida para o homem se for bebido com moderação; mas o excesso traz amargura e ruína.",
+    "contexto": "Conselhos sobre sobriedade à mesa, moderação no vinho e integridade diante do dinheiro.",
+    "sentido": "Mostra que o domínio próprio nos prazeres cotidianos preserva a saúde e a dignidade.",
+    "essencia": "A moderação em todas as coisas e a liberdade interior diante do dinheiro trazem paz.",
+    "o_que_nao_diz": "Não proíbe o desfrute moderado dos bens, mas condena a gula, a embriaguez e a avareza."
+  },
+  "32": {
+    "referencia": "Eclesiástico 32",
+    "texto": "32.1 Escolheram-te para presidir a reunião? Não te ensoberbeças; sê entre eles como um deles.<br>32.7 Fala, jovem, se houver necessidade, mas apenas quando perguntado duas vezes; resume o teu discurso em poucas palavras.<br>32.14 Quem teme ao Senhor aceitará a disciplina, e os que o buscam desde cedo encontrarão favor.",
+    "contexto": "Etiqueta sábia para reuniões comunitárias e liderança servidora.",
+    "sentido": "Ensina que liderar é servir com humildade e ouvir mais do que falar.",
+    "essencia": "O verdadeiro líder serve sem arrogância e fala com sobriedade e respeito.",
+    "o_que_nao_diz": "Não impede os jovens de participarem, mas ensina a ouvir antes de opinar."
+  },
+  "33": {
+    "referencia": "Eclesiástico 33",
+    "texto": "33.1 Nenhum mal atingirá quem teme ao Senhor, mas na provação ele o livrará repetidas vezes.<br>33.19 Enquanto viveres, não entregues a ninguém poder sobre ti mesmo nem distribuas teus bens antes da hora para não teres de pedir favor aos outros.<br>33.31 Se tens um servo fiel, trata-o como a ti mesmo e como a um irmão.",
+    "contexto": "Combina prudência na administração patrimonial com dignidade humana no tratamento dos trabalhadores.",
+    "sentido": "Ensina a manter autonomia digna na velhice e a tratar quem trabalha conosco como irmão.",
+    "essencia": "Administre seus bens com prudência e trate quem trabalha com você com dignidade fraterna.",
+    "o_que_nao_diz": "Não incentiva egoísmo, mas responsabilidade para não depender humilhantemente de terceiros."
+  },
+  "34": {
+    "referencia": "Eclesiástico 34",
+    "texto": "34.1 Esperanças vãs e enganosas pertencem ao insensato, e os sonhos dão asas aos tolos.<br>34.18 O sacrifício oferecido com bens injustos é manchado, e as ofertas dos ímpios não agradam ao Altíssimo.<br>34.22 Matar o próximo é tirar-lhe o sustento, e derramar sangue é privar o trabalhador do seu salário.",
+    "contexto": "Ecoa os profetas Amós e Isaías ao rejeitar cultos religiosos desacompanhados de justiça social.",
+    "sentido": "Mostra que Deus não aceita ofertas financiadas pela exploração do trabalhador ou do pobre.",
+    "essencia": "A verdadeira adoração a Deus exige justiça concreta e pagamento honesto ao trabalhador.",
+    "o_que_nao_diz": "Não invalida a oração sincera, mas denuncia a hipocrisia religiosa."
+  },
+  "35": {
+    "referencia": "Eclesiástico 35",
+    "texto": "35.1 Guardar a Lei equivale a multiplicar ofertas, e praticar a misericórdia é oferecer sacrifício de louvor.<br>35.12 Não tentes subornar o Senhor, pois ele não aceitará; o Senhor é Juiz e não faz acepção de pessoas.<br>35.17 A oração do humilde atravessa as nuvens e não descansa até chegar ao Altíssimo.",
+    "contexto": "Reafirma a imparcialidade de Deus e o poder da oração dos humildes e oprimidos.",
+    "sentido": "Ensina que Deus não se impressiona com ofertas ricas, mas ouve imediatamente o clamor do humilde.",
+    "essencia": "Obedecer à Palavra e praticar a misericórdia agradam mais a Deus do que qualquer oferta; a oração do humilde atravessa as nuvens.",
+    "o_que_nao_diz": "Não despreza o culto no Templo, mas coloca a obediência e a justiça no centro da adoração."
+  },
+  "36": {
+    "referencia": "Eclesiástico 36",
+    "texto": "36.1 Tem compaixão de nós, Senhor, Deus de todas as coisas, e olha para nós!<br>36.13 Reúne todas as tribos de Jacó e devolve-lhes a herança como no princípio.<br>36.17 Ouve a oração dos teus servos, Senhor, para que todos os habitantes da terra reconheçam que tu és o Senhor, o Deus eterno.",
+    "contexto": "Oração nacional pedindo a restauração de Jerusalém e o reconhecimento do Deus único por todas as nações.",
+    "sentido": "Expressa a esperança messiânica e a confiança de que Deus cumprirá Suas promessas aos profetas.",
+    "essencia": "A oração do povo fiel busca a glória de Deus para que toda a terra conheça o Senhor.",
+    "o_que_nao_diz": "Não busca vingança egoísta, mas o reconhecimento universal do Deus verdadeiro."
+  },
+  "37": {
+    "referencia": "Eclesiástico 37",
+    "texto": "37.1 Todo amigo diz: 'Eu também sou teu amigo', mas há amigo que o é apenas de nome.<br>37.13 Firma o conselho do teu próprio coração, pois ninguém te será mais fiel do que ele.<br>37.15 Acima de tudo, ora ao Altíssimo para que dirija os teus passos na verdade.",
+    "contexto": "Orienta sobre como discernir bons e maus conselheiros nas decisões importantes.",
+    "sentido": "Lembra que o melhor conselho humano precisa ser submetido à oração diante de Deus.",
+    "essencia": "Ouça bons conselhos, mas acima de tudo ore ao Altíssimo para guiar seus passos na verdade.",
+    "o_que_nao_diz": "Não rejeita o conselho de pessoas tementes a Deus, mas adverte contra conselheiros interesseiros."
+  },
+  "38": {
+    "referencia": "Eclesiástico 38",
+    "texto": "38.1 Honra o médico por causa da necessidade, pois foi o Altíssimo quem o criou.<br>38.4 O Senhor fez brotar da terra os medicamentos, e o homem sensato não os despreza.<br>38.9 Filho, na tua doença não sejas negligente, mas ora ao Senhor e ele te curará; afasta-te do pecado e dá lugar ao médico, pois também ele foi criado pelo Senhor.<br>38.24 A sabedoria do escriba vem do tempo livre para estudar, mas também os artesãos, ferreiros e oleiros sustentam a estrutura do mundo.",
+    "contexto": "Texto notável que harmoniza fé, oração e medicina natural, além de honrar o trabalho dos artesãos.",
+    "sentido": "Ensina que buscar tratamento médico e orar a Deus não se contradizem, pois Deus criou tanto os remédios quanto a ciência do médico.",
+    "essencia": "A fé genuína une a oração sincera a Deus com o uso responsável da medicina e dos meios naturais.",
+    "o_que_nao_diz": "Não substitui Deus pelo médico, mas reconhece o médico como instrumento da providência divina."
+  },
+  "39": {
+    "referencia": "Eclesiástico 39",
+    "texto": "39.1 Diferente é aquele que dedica a alma a meditar na Lei do Altíssimo: investiga a sabedoria dos antigos e ocupa-se com as profecias.<br>39.5 Ele entrega o coração para buscar desde cedo o Senhor que o criou e ora diante do Altíssimo.<br>39.16 Todas as obras do Senhor são muito boas, e cada ordem sua se cumprirá no tempo devido.",
+    "contexto": "Retrata o perfil ideal do estudioso das Escrituras que une pesquisa, oração e louvor.",
+    "sentido": "Mostra que estudar a Palavra de Deus exige humildade, oração e admiração pelas obras do Criador.",
+    "essencia": "O estudo profundo das Escrituras caminha junto com a oração e o louvor ao Criador.",
+    "o_que_nao_diz": "O saber bíblico nunca deve gerar orgulho intelectual, mas humildade diante de Deus."
+  },
+  "40": {
+    "referencia": "Eclesiástico 40",
+    "texto": "40.1 Uma grande ocupação foi criada para todo ser humano, e um jugo pesado pesa sobre os filhos de Adão desde o dia em que saem do ventre materno até o dia em que retornam à mãe de todos.<br>40.17 A beneficência permanece para sempre como um jardim abençoado, e a esmola dura eternamente.<br>40.26 O temor do Senhor é como um paraíso de bênçãos e supera toda glória.",
+    "contexto": "Medita sobre as ansiedades comuns a todos os seres humanos, ricos ou pobres, apontando o refúgio no temor de Deus.",
+    "sentido": "Mostra que ninguém escapa das inquietações desta vida, mas o temor do Senhor é um jardim de paz.",
+    "essencia": "Em meio às ansiedades da vida humana, o temor do Senhor e a generosidade permanecem como refúgio seguro.",
+    "o_que_nao_diz": "Não nega as dores humanas, mas aponta onde encontrar verdadeira serenidade."
+  },
+  "41": {
+    "referencia": "Eclesiástico 41",
+    "texto": "41.1 Ó morte, como é amarga a tua lembrança para o homem que vive em paz no meio dos seus bens; mas como é bem-vinda a tua sentença para o necessitado e para quem perdeu as forças.<br>41.12 Cuida do teu bom nome, pois ele permanecerá contigo mais do que mil grandes tesouros de ouro.<br>41.13 Uma vida boa tem dias contados, mas o bom nome permanece para sempre.",
+    "contexto": "Reflexão serena sobre a finitude da vida e o valor duradouro de uma reputação íntegra.",
+    "sentido": "Ensina que deixar um nome honrado vale mais do que acumular riquezas passageiras.",
+    "essencia": "A riqueza passa com a vida, mas um bom nome construído com integridade permanece.",
+    "o_que_nao_diz": "Não ensina busca por vaidade pública, mas integridade moral genuína."
+  },
+  "42": {
+    "referencia": "Eclesiástico 42",
+    "texto": "42.1 Não tenhas vergonha da Lei do Altíssimo nem da aliança, nem de fazer justiça ao pobre e ao estrangeiro.<br>42.15 Lembrarei agora as obras do Senhor e proclamarei o que vi: pela palavra do Senhor existem as suas obras.<br>42.18 Ele sonda o abismo e o coração humano, e conhece todos os seus segredos.",
+    "contexto": "Abre o grande hino final de louvor ao Criador (capítulos 42 e 43).",
+    "sentido": "Convida a não ter vergonha da fé nem da justiça, contemplando a sabedoria de Deus na criação.",
+    "essencia": "Aquele que criou o universo pela Sua palavra conhece também as profundezas do coração humano.",
+    "o_que_nao_diz": "Não separa o Deus da criação do Deus da aliança e da justiça."
+  },
+  "43": {
+    "referencia": "Eclesiástico 43",
+    "texto": "43.1 O orgulho das alturas é o firmamento límpido, a visão do céu num espetáculo de glória.<br>43.11 Contempla o arco-íris e bendize Aquele que o fez: ele é belíssimo no seu esplendor.<br>43.27 Poderíamos dizer muitas coisas e ainda não terminaríamos; em resumo: Ele é tudo!<br>43.30 Ao glorificardes o Senhor, exaltai-o quanto puderdes, pois ele está sempre muito acima de todo louvor.",
+    "contexto": "Um dos mais belos poemas da natureza na literatura judaica antiga (semelhante aos Salmos 19 e 104).",
+    "sentido": "Contempla o sol, a lua, as estrelas, o arco-íris, a neve e os mares como testemunhos da grandeza do Criador.",
+    "essencia": "Toda a beleza da natureza aponta para Deus, que permanece infinitamente acima de todo louvor humano.",
+    "o_que_nao_diz": "A expressão 'Ele é tudo' significa que Deus é a fonte e o sustentador de toda a existência, não panteísmo."
+  },
+  "44": {
+    "referencia": "Eclesiástico 44",
+    "texto": "44.1 Façamos agora o elogio dos homens ilustres, nossos antepassados em suas gerações.<br>44.14 Os seus corpos foram sepultados em paz, mas o seu nome vive por todas as gerações.<br>44.16 Enoque agradou ao Senhor e foi trasladado; Noé foi achado justo e íntegro; Abraão foi o grande pai de muitas nações e guardou a aliança na provação.",
+    "contexto": "Inicia a célebre galeria dos heróis da fé de Israel (capítulos 44 a 50), precursora de Hebreus 11.",
+    "sentido": "Recorda a fidelidade de Deus através das gerações desde Enoque, Noé, Abraão, Isaque e Jacó.",
+    "essencia": "A memória dos servos fiéis do passado inspira nossa perseverança na aliança hoje.",
+    "o_que_nao_diz": "Não glorifica homens como divindades, mas louva a graça de Deus manifestada na vida deles."
+  },
+  "45": {
+    "referencia": "Eclesiástico 45",
+    "texto": "45.1 De Jacó o Senhor fez surgir um homem misericordioso que achou graça aos olhos de todos: Moisés, amado por Deus e pelos homens.<br>45.5 Fez-lhe ouvir a sua voz e entregou-lhe face a face os mandamentos, a lei da vida e do conhecimento.<br>45.6 Exaltou também Aarão, seu irmão, e Fineias, que permaneceu firme em zelo pelo Senhor.",
+    "contexto": "Celebra o ministério de Moisés como legislador e de Aarão e Fineias no serviço sacerdotal.",
+    "sentido": "Destaca o valor da Lei como 'lei de vida e conhecimento' entregue para guiar o povo.",
+    "essencia": "A Palavra entregue por Deus é fonte de vida, ordem e comunhão.",
+    "o_que_nao_diz": "Não esconde as falhas humanas ocorridas no deserto, exaltando a fidelidade da aliança de Deus."
+  },
+  "46": {
+    "referencia": "Eclesiástico 46",
+    "texto": "46.1 Valente na guerra foi Josué, filho de Num, sucessor de Moisés no ofício profético.<br>46.7 Ele e Calebe foram os únicos entre seiscentos mil a entrar na herança da terra.<br>46.13 Samuel, amado pelo seu Senhor, estabeleceu o reino e julgou o povo com justiça sem jamais aceitar suborno.",
+    "contexto": "Recorda Josué, Calebe, os Juízes e o profeta Samuel na transição para a monarquia.",
+    "sentido": "Valoriza a coragem da fé que não segue a maioria incrédula (Josué e Calebe) e a integridade incorruptível de Samuel.",
+    "essencia": "Seguir a Deus com inteireza de coração, mesmo quando poucos creem, conduz à herança prometida.",
+    "o_que_nao_diz": "Resume séculos de história bíblica apontando o exemplo ético de cada servo."
+  },
+  "47": {
+    "referencia": "Eclesiástico 47",
+    "texto": "47.2 Como a gordura separada da oferta pacífica, assim foi Davi escolhido dentre os filhos de Israel.<br>47.8 Em todas as suas obras deu graças ao Santo e Altíssimo, compôs salmos de todo o coração e estabeleceu cantores diante do altar.<br>47.12 Depois dele levantou-se Salomão, sábio na juventude, mas que na velhice desviou seu coração, dividindo o reino.",
+    "contexto": "Retrata Davi como pastor, guerreiro e salmista, e Salomão em sua sabedoria inicial e queda posterior.",
+    "sentido": "Mostra com honestidade bíblica tanto a glória do louvor instituído por Davi quanto o alerta da queda de Salomão.",
+    "essencia": "Começar bem na sabedoria não basta; é preciso vigiar o coração até o fim da vida.",
+    "o_que_nao_diz": "Não oculta o pecado de Davi nem a idolatria de Salomão, destacando a misericórdia de Deus."
+  },
+  "48": {
+    "referencia": "Eclesiástico 48",
+    "texto": "48.1 Levantou-se então o profeta Elias como fogo, e a sua palavra queimava como uma tocha.<br>48.12 Eliseu recebeu o espírito dobrado e realizou maravilhas em vida e até depois da morte.<br>48.17 Ezequias fortificou a cidade e confiou no Senhor durante o cerco assírio, ouvindo a palavra consoladora do grande profeta Isaías.",
+    "contexto": "Recorda os grandes profetas Elias, Eliseu e Isaías e o rei fiel Ezequias.",
+    "sentido": "Mostra como Deus sustenta profetas corajosos em tempos de idolatria e crise nacional.",
+    "essencia": "A Palavra de Deus na boca de servos fiéis permanece firme diante de reis e impérios.",
+    "o_que_nao_diz": "Cita a esperança da vinda de Elias antes do dia do Senhor conforme Malaquias 4:5."
+  },
+  "49": {
+    "referencia": "Eclesiástico 49",
+    "texto": "49.1 A memória de Josias é como perfume composto pelo perfumista: ele dirigiu o seu coração para o Senhor e purificou o culto.<br>49.7 Menciona também Jeremias, Ezequiel, os Doze Profetas, Zorobabel, Josué e Neemias, que reergueram as muralhas e o Templo após o exílio.",
+    "contexto": "Conclui o panorama histórico do Antigo Testamento chegando até a reconstrução pós-exílica.",
+    "sentido": "Mostra que mesmo após o juízo do exílio, Deus levantou servos para reconstruir Sua casa e Seu povo.",
+    "essencia": "Deus sempre preserva um remanescente fiel para reconstruir o que foi derrubado.",
+    "o_que_nao_diz": "Resume os livros proféticos e históricos do Antigo Testamento em sequência cronológica."
+  },
+  "50": {
+    "referencia": "Eclesiástico 50",
+    "texto": "50.1 O maior entre seus irmãos e glória do seu povo foi o sumo sacerdote Simão, filho de Onias, que reparou o Templo e fortificou o santuário.<br>50.22 Agora bendizei ao Deus do universo, que realiza grandes coisas em toda parte, que exalta os nossos dias desde o ventre materno e age conosco segundo a sua misericórdia.<br>50.23 Que ele nos conceda alegria de coração e que haja paz em nossos dias em Israel para sempre!",
+    "contexto": "Retrata o sumo sacerdote Simão II (cerca de 200 a.C.) ministrando no Templo de Jerusalém, testemunhado pessoalmente pelo autor.",
+    "sentido": "Culmina o elogio dos antepassados na adoração viva do santuário e numa bênção de paz para todo o povo.",
+    "essencia": "Toda a história da fé converge para a adoração grata ao Deus vivo e o pedido de paz.",
+    "o_que_nao_diz": "Encerra o corpo principal do livro antes do hino final de ação de graças do autor."
+  },
+  "51": {
+    "referencia": "Eclesiástico 51",
+    "texto": "51.1 Eu te louvarei, Senhor e Rei, e te bendirei, Deus meu Salvador! Dou graças ao teu nome porque foste meu protetor e auxílio.<br>51.13 Quando eu ainda era jovem, antes de viajar, busquei abertamente a sabedoria na minha oração.<br>51.23 Aproximai-vos de mim, vós que precisais de instrução, e habitai na casa do ensino.<br>51.26 Submetei o vosso pescoço ao seu jugo e recebei a instrução: ela está bem perto para quem a procura. Pouco trabalhei e encontrei para mim grande descanso!",
+    "contexto": "Epílogo autobiográfico de Jesus ben Siraque agradecendo a Deus pelos livramentos e convidando todos a buscarem a sabedoria (imagem ecoada por Jesus em Mateus 11:28-30: 'Tomai sobre vós o meu jugo... e encontrareis descanso').",
+    "sentido": "Fecha o livro com testemunho pessoal de gratidão e um convite aberto a todos que buscam descanso e instrução em Deus.",
+    "essencia": "Buscar a sabedoria de Deus em oração exige humildade, mas traz descanso profundo para a alma.",
+    "o_que_nao_diz": "O autor agradece exclusivamente a Deus por sua vida e encerra convidando os leitores a praticarem a sabedoria."
+  }
+}

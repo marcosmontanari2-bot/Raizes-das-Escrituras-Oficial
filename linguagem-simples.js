@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
     let menuAberto = false;
 
     btnLinguagem.addEventListener("click", function (event) {
-        event.preventDefault(); // Evita que a página pule
+        event.preventDefault(); 
 
         if (dadosCarregados) {
             menuAberto = !menuAberto;
@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         btnLinguagem.innerHTML = "⏳ Carregando...";
 
-        // Pega o nome do livro direto do atributo data-livro do botão no HTML
+        
         let nomeLivro = btnLinguagem.getAttribute("data-livro");
 
         if (!nomeLivro) {
@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         const caminhoJson = `dados/linguagem-simples/antigo-testamento/${nomeLivro}.json`;
 
-        // Busca o JSON no caminho correto
+    
         fetch(caminhoJson)
             .then(response => {
                 if (!response.ok) throw new Error("Arquivo não encontrado: " + caminhoJson);
