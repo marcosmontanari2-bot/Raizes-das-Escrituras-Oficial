@@ -203,8 +203,7 @@
                     btnLinguagem.innerHTML = "📖 Fechar Leitura";
                 })
                 .catch(function () {
-                    
-                    dadosCarregados = livro.capitulos;
+                    dadosCarregados = livro.capitulos || {};
                     construirInterface(dadosCarregados);
                     divConteudo.style.display = "block";
                     menuAberto = true;
@@ -213,7 +212,8 @@
         });
 
         function construirInterface(data) {
-            var numerosCapitulos = Object.keys(data).sort(function(a, b) { return parseInt(a, 10) - parseInt(b, 10); });
+            var fonteDados = data && typeof data === "object" ? data : {};
+            var numerosCapitulos = Object.keys(fonteDados).sort(function(a, b) { return parseInt(a, 10) - parseInt(b, 10); });
 
             var html = '<div style="margin-bottom: 20px; padding: 15px; background-color: #f8fafc; border-radius: 8px;">' +
                 '<h3 style="font-size: 1.1rem; color: #475569; margin-top: 0; margin-bottom: 5px;">Selecione o Capítulo:</h3>' +
@@ -237,7 +237,7 @@
                     this.style.backgroundColor = "#2e4a3b";
                     this.style.color = "white";
 
-                    mostrarTextoDoCapitulo(data[this.getAttribute("data-cap")]);
+                    mostrarTextoDoCapitulo(fonteDados[this.getAttribute("data-cap")]);
                 });
             });
 
@@ -247,18 +247,26 @@
         function mostrarTextoDoCapitulo(cap) {
             var divTexto = document.getElementById("texto-capitulo-dinamico");
             if (!divTexto || !cap) return;
+
+            var referencia = cap.referencia || "Capítulo";
+            var texto = cap.texto || "Texto em preparação para este capítulo.";
+            var contexto = cap.contexto || "Contexto não informado.";
+            var sentido = cap.sentido || "Sentido não informado.";
+            var essencia = cap.essencia || "Essência não informada.";
+            var oQueNaoDiz = cap.o_que_nao_diz || "Observação não informada.";
+
             divTexto.innerHTML =
-                '<h2 style="color: #2e4a3b; margin-top: 0;">' + cap.referencia + '</h2>' +
+                '<h2 style="color: #2e4a3b; margin-top: 0;">' + referencia + '</h2>' +
                 '<h3 style="font-size: 1.1rem; color: #1e293b; margin-top: 20px;">O Texto</h3>' +
-                '<div style="background: white; padding: 15px; border-radius: 6px; border: 1px solid #cbd5e1; line-height: 1.7;">' + cap.texto + '</div>' +
+                '<div style="background: white; padding: 15px; border-radius: 6px; border: 1px solid #cbd5e1; line-height: 1.7;">' + texto + '</div>' +
                 '<h3 style="font-size: 1.1rem; color: #1e293b; margin-top: 20px;">🔍 Contexto</h3>' +
-                '<p style="line-height: 1.6;">' + cap.contexto + '</p>' +
+                '<p style="line-height: 1.6;">' + contexto + '</p>' +
                 '<h3 style="font-size: 1.1rem; color: #1e293b; margin-top: 20px;">🎯 Sentido do Texto</h3>' +
-                '<p style="line-height: 1.6;">' + cap.sentido + '</p>' +
+                '<p style="line-height: 1.6;">' + sentido + '</p>' +
                 '<h3 style="font-size: 1.1rem; color: #1e293b; margin-top: 20px;">✨ Essência</h3>' +
-                '<p style="line-height: 1.6;"><strong>' + cap.essencia + '</strong></p>' +
+                '<p style="line-height: 1.6;"><strong>' + essencia + '</strong></p>' +
                 '<h3 style="font-size: 1.1rem; color: #94a3b8; margin-top: 20px;">⚠️ O que o texto não diz</h3>' +
-                '<p style="color: #475569; line-height: 1.6;">' + cap.o_que_nao_diz + '</p>' +
+                '<p style="color: #475569; line-height: 1.6;">' + oQueNaoDiz + '</p>' +
                 '<hr style="border: 0; border-top: 1px solid #cbd5e1; margin: 30px 0 15px 0;">' +
                 '<p style="font-size: 0.75rem; color: #94a3b8; text-align: justify;"><strong>Aviso de Transparência:</strong> Esta é uma obra textual própria do Raízes das Escrituras, desenvolvida para apresentar o conteúdo histórico e literário em linguagem acessível, buscando preservar o sentido e o contexto dos escritos antigos. Não se trata de uma tradução oficial de nenhuma edição da Bíblia.</p>';
         }

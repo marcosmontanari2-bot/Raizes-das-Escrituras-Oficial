@@ -349,11 +349,11 @@ window.BANCO_APOCRIFOS = {
         capitulos: {
             "1": {
                 referencia: "Oração de Manassés 1",
-                texto: "1.7 Tu és o Senhor Altíssimo, cheio de compaixão, paciente e grande em misericórdia, que te compadeces diante do sofrimento humano.<br>1.9 Pequei, Senhor, acima do número das areias do mar; minhas transgressões se multiplicaram.<br>1.11 Agora dobro os joelhos do meu coração, implorando a tua bondade.<br>1.13 Perdoa-me, Senhor, perdoa-me, e não me destruas juntamente com as minhas transgressões.",
-                contexto: "Em 2 Crônicas 33, relata-se que o rei Manassés se arrependeu no cativeiro babilônico e orou a Deus.",
-                sentido: "Expressa que nenhum pecado é maior do que a misericórdia de Deus quando há quebrantamento sincero.",
-                essencia: "O verdadeiro arrependimento começa quando dobramos os joelhos do coração diante de Deus.",
-                o_que_nao_diz: "Não foi escrito literalmente pelo rei histórico Manassés no século VII a.C., mas composto séculos depois como meditação devocional."
+                texto: "1.1 Ó Senhor Todo-Poderoso, Deus de nossos pais Abraão, Isaque e Jacó, e de sua descendência justa,<br>1.2 Tu que fizeste o céu e a terra, com toda a ordem que neles existe;<br>1.3 Tu que prendeste o mar pela palavra do teu mandamento, fechaste o abismo e o selaste com teu nome temível e glorioso;<br>1.4 Diante de ti todas as coisas temem e tremem perante o teu poder.<br>1.5 Pois a majestade da tua glória é insuportável, e a indignação da tua ameaça contra os pecadores é terrível.<br>1.6 Tua promessa de misericórdia é imensurável e insondável.<br>1.7 Pois tu és o Senhor Altíssimo, cheio de compaixão, paciente e abundante em misericórdia, e te compadeces diante do sofrimento humano.<br>1.8 Tu, ó Senhor, segundo tua grande bondade, prometeste arrependimento e perdão aos que pecaram contra ti. Por causa de tuas infinitas misericórdias, concedeste aos pecadores a oportunidade de se arrependerem para que sejam salvos. Portanto, ó Senhor, Deus dos justos, não estabeleceste o arrependimento para os justos, Abraão, Isaque e Jacó, que não pecaram contra ti, mas concedeste o arrependimento a mim, que sou pecador.<br>1.9 Pois pequei mais do que se pode contar com os grãos de areia do mar. Minhas transgressões se multiplicaram, ó Senhor; minhas transgressões se multiplicaram, e não sou digno de contemplar a altura dos céus por causa da multidão das minhas iniquidades.<br>1.10 Estou curvado sob muitas correntes de ferro, de modo que não consigo levantar a cabeça por causa dos meus pecados, e não encontro alívio; pois provoquei tua ira e fiz o que é mau diante de ti. Não cumpri tua vontade nem guardei teus mandamentos. Ergui abominações e multipliquei coisas detestáveis.<br>1.11 Agora, portanto, dobro os joelhos do meu coração e suplico que me concedas tua graça.<br>1.12 Pequei, ó Senhor, pequei e reconheço minhas iniquidades.<br>1.13 Mas humildemente te peço: perdoa-me, ó Senhor, perdoa-me e não me destruas por causa das minhas iniquidades. Não fiques irado comigo para sempre, reservando castigos para mim. Não me condenes às profundezas da terra. Pois tu, ó Senhor, és o Deus daqueles que se arrependem.<br>1.14 Em mim demonstrarás toda a tua bondade, pois me salvarás, embora eu seja indigno, segundo tua grande misericórdia.<br>1.15 Então te louvarei para sempre, todos os dias da minha vida, pois todo o exército dos céus canta os teus louvores. Tua é a glória para todo o sempre. Amém.",
+                contexto: "Oração penitencial apócrifa/deuterocanônica de capítulo único (15 versículos), tradicionalmente vinculada ao cativeiro do rei Manassés de Judá (cf. 2 Crônicas 33:11–13), unindo louvor à criação, confissão de culpas e súplica de perdão.",
+                sentido: "Contrasta a soberania e a justiça de Deus com a gravidade das transgressões e o peso do cativeiro, mostrando que o arrependimento sincero encontra acolhida na misericórdia divina.",
+                essencia: "A misericórdia de Deus supera a multidão das culpas quando há reconhecimento humilde e arrependimento sincero.",
+                o_que_nao_diz: "A confiança no perdão misericordioso não banaliza a gravidade do pecado nem transforma a graça em merecimento humano."
             }
         }
     },
@@ -420,6 +420,31 @@ window.BANCO_APOCRIFOS = {
                 sentido: "Ajuda historiadores a compreender como o título 'Filho do Homem' era entendido como figura messiânica celestial no século I.",
                 essencia: "A esperança messiânica judaica aguardava um Enviado justo escolhido por Deus para derrotar a opressão.",
                 o_que_nao_diz: "Embora ajude a entender o vocabulário do século I, a cristologia do Novo Testamento fundamenta-se na revelação apostólica de Jesus Cristo."
+            }
+        }
+    },
+    "2enoque": {
+        titulo: "2 Enoque (Enoque Eslavo)",
+        subtitulo: "Ascensão pelos Céus, Segredos da Criação e Exortações de Enoque",
+        resumo: "Texto apócrifo/pseudepígrafo intertestamentário preservado principalmente em manuscritos eslavônicos antigos, que narra a ascensão de Enoque pelos céus, a ordem da criação e suas instruções aos filhos.",
+        autor: "Autor/compilador judeu-cristão antigo (atribuído a Enoque)",
+        data: "Século I d.C. (com tradições e redações posteriores)",
+        tema: "A ascensão celestial, a ordem da criação, a retidão moral e o juízo divino",
+        classificacao: "Não canônico nas tradições bíblicas judaicas e cristãs; obra apócrifa/pseudepígrafa de interesse histórico e literário.",
+        versiculoChave: "Guardai os meus mandamentos, e andai nos caminhos da verdade e da retidão, e não vos desvieis para a direita nem para a esquerda. (2 Enoque 2:2)",
+        estrutura: [
+            "Chamada de Enoque, despedida aos filhos e início da ascensão (Caps. 1-3)",
+            "Visão do primeiro céu: astros, estações, ventos, águas e frutos (Caps. 4-6)",
+            "Demais céus, segredos da criação e instruções finais de Enoque (Caps. 7 em diante)"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "2 Enoque 1",
+                texto: "1.1 Havia um homem justo, Enoque, e ele era um homem sábio, e o Senhor o amou e o colocou diante de si; e os seus olhos se abriram para que visse o céu aberto, e ele viu Deus, e falou-lhe.",
+                contexto: "Inicia o livro de 2 Enoque (Capítulo 1), apresentando a vocação de Enoque, o encontro visionário com Deus e o anúncio de sua subida aos céus.",
+                sentido: "Estabelece a abertura da narrativa com a chamada de Enoque à presença divina e a transição para o ensinamento deixado aos filhos.",
+                essencia: "A chamada de Deus para Enoque abre espaço para que ele comunique aos seus filhos instruções de vida antes de sua partida.",
+                o_que_nao_diz: "O relato da chamada e da subida de Enoque neste texto apócrifo eslavônico não tem autoridade canônica nem substitui o registro bíblico canônico de Gênesis 5:24."
             }
         }
     },
