@@ -1363,5 +1363,81 @@ window.BANCO_APOCRIFOS = {
                 o_que_nao_diz: "Não possui valor histórico primário nem integra o cânon do Novo Testamento."
             }
         }
-    }
+    },
+    "1clemente": {
+        titulo: "1 Clemente (Carta aos Coríntios)",
+        subtitulo: "Exortação à Unidade, Humildade e Ordem na Igreja de Corinto",
+        resumo: "Carta escrita em nome da igreja de Roma à comunidade de Corinto no final do século I, exortando os fiéis a abandonarem divisões, cultivarem a humildade e honrarem a ordem apostólica.",
+        autor: "Tradição ligada a Clemente de Roma (em nome da igreja em Roma)",
+        data: "Final do século I d.C. (cerca de 95-96 d.C.)",
+        tema: "Unidade eclesial, humildade, obediência a Deus e perseverança na fé",
+        classificacao: "Escrito dos Pais Apostólicos; fora do cânon bíblico, mas altamente estimado na história cristã antiga.",
+        versiculoChave: "Apeguemo-nos àqueles a quem pertence a graça; vistamo-nos de concórdia, sendo humildes e moderados. (1 Clemente)",
+        estrutura: [
+            "Elogio à história da igreja em Corinto e censura às divisões internas",
+            "Exemplos bíblicos de humildade, fé, obediência e arrependimento",
+            "Chamado à paz, à ordem e à oração final"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "1 Clemente 1",
+                texto: "1.1 Por causa das súbitas e sucessivas desventuras e contratempos que nos sobrevieram, irmãos, julgamos que demoramos um pouco a atender às questões que levantastes entre vós.<br>1.2 Pois a vossa conduta exemplar e íntegra era digna de admiração para todos, pois quem não se impressionou com a sobriedade e a firmeza da vossa fé em Cristo?",
+                contexto: "Escrita em Roma para ajudar a igreja de Corinto a superar conflitos internos e restaurar a paz e a ordem comunitária.",
+                sentido: "Mostra a preocupação pastoral dos primeiros cristãos em resolver divisões por meio da humildade e do exemplo bíblico.",
+                essencia: "A verdadeira maturidade na fé se expressa na paz, na humildade e na unidade da comunidade.",
+                o_que_nao_diz: "Não faz parte do cânon do Novo Testamento, embora seja um dos documentos cristãos mais antigos fora dele."
+            }
+        }
+    },
+    "didaque": {
+        titulo: "Didaquê (Instrução dos 12 Apóstolos)",
+        subtitulo: "Manual Cristão Primitivo sobre Ética, Batismo, Oração e Vida Comunitária",
+        resumo: "Antigo manual de instrução cristã do final do século I ou início do século II que reúne o ensino dos dois caminhos, orientações práticas sobre o batismo, o jejum, a oração e a ceia, além de normas para a vida e a liderança das comunidades.",
+        autor: "Autor ou comunidade cristã antiga anônima (tradição apostólica)",
+        data: "Final do século I ou início do século II d.C.",
+        tema: "Os dois caminhos (vida e morte), práticas litúrgicas primitivas, ética cristã e cuidado comunitário",
+        classificacao: "Escrito dos Pais Apostólicos; fora do cânon do Novo Testamento, mas documento histórico valiosíssimo do cristianismo primitivo.",
+        versiculoChave: "Há dois caminhos: um da vida e outro da morte, e há grande diferença entre os dois caminhos. (Didaquê 1:1)",
+        estrutura: [
+            "Os dois caminhos: o caminho da vida e o caminho da morte (Caps. 1-6)",
+            "Instruções sobre o batismo, o jejum, a oração (Pai-Nosso) e a eucaristia/ceia (Caps. 7-10)",
+            "Diretrizes sobre mestres, profetas, presbíteros, diáconos e a vigilância final (Caps. 11-16)"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Didaquê 1",
+                texto: "1.1 Há dois caminhos: um da vida e outro da morte, e há grande diferença entre os dois caminhos.<br>1.2 O caminho da vida é este: primeiro, amarás a Deus que te criou; segundo, ao teu próximo como a ti mesmo; e tudo aquilo que não queres que aconteça a ti, também não faças a outro.<br>1.3 Mas a doutrina destas palavras é esta: abençoai os que vos amaldiçoam, orai pelos vossos inimigos e jejuai pelos que vos perseguem.",
+                contexto: "Abre o manual catequético mais antigo preservado fora do Novo Testamento, utilizado para instruir novos convertidos sobre a conduta cristã prática.",
+                sentido: "Resume a vida cristã como escolha ética e espiritual diária centrada no amor a Deus, ao próximo e na mansidão diante da hostilidade.",
+                essencia: "O caminho da vida cristã se define pelo amor a Deus e ao próximo e pela resposta de oração e bênção mesmo diante da oposição.",
+                o_que_nao_diz: "Não integra o cânon do Novo Testamento, embora ajude a compreender práticas e instruções das comunidades cristãs primitivas."
+            }
+        }
+    },
+    "pastor-hermas": {
+        titulo: "O Pastor de Hermas",
+        subtitulo: "Visões, Mandamentos e Parábolas sobre Arrependimento e Perseverança",
+        resumo: "Obra alegórica cristã do século II composta em Roma por Hermas, estruturada em Visões, Mandamentos e Parábolas (Semelhanças), que convida ao arrependimento sincero, à integridade moral e à confiança em Deus.",
+        autor: "Hermas (cristão de Roma do século II)",
+        data: "Primeira metade do século II d.C. (cerca de 100-150 d.C.)",
+        tema: "Arrependimento genuíno, pureza de coração, temor de Deus, paciência e edificação da Igreja",
+        classificacao: "Escrito dos Pais Apostólicos; fora do cânon do Novo Testamento (embora muito lido na Antiguidade, constando no Códice Sinaítico).",
+        versiculoChave: "Antes de tudo, crê que há um só Deus que criou e aperfeiçoou todas as coisas e fez todas existirem a partir do nada. (O Pastor de Hermas, Mandamento 1:1)",
+        estrutura: [
+            "As Cinco Visões: o chamado ao arrependimento e a imagem da Igreja em construção (Visões 1-5)",
+            "Os Doze Mandamentos: exortações práticas sobre simplicidade, verdade, domínio próprio e paciência (Mandamentos 1-12)",
+            "As Dez Parábolas (Semelhanças): alegorias sobre a vida cristã, a torre e o julgamento (Parábolas 1-10)"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "O Pastor de Hermas 1 (Visão 1)",
+                texto: "1.1 Aquele que me criou vendeu-me a uma certa mulher chamada Rode, em Roma; eu nada sabia a respeito dela, mas depois de muitos anos renovei o meu conhecimento com ela e a recebi como irmã.<br>1.2 Vi-a banhando-se no rio Tibre e estendi-lhe a mão e tirei-a do rio; e ao olhar para a sua beleza, refleti em meu coração dizendo: 'Feliz seria eu se tivesse uma mulher tão bela e de tal caráter.'",
+                contexto: "Inicia o relato autobiográfico e visionário de Hermas em Roma, servindo de ponto de partida para o exame de consciência e o chamado ao arrependimento.",
+                sentido: "Mostra que mesmo pensamentos interiores aparentemente comuns podem se tornar ocasião de alerta espiritual e chamado à vigilância moral.",
+                essencia: "A vida cristã exige vigilância do coração, sinceridade interior e resposta humilde ao chamado de Deus ao arrependimento.",
+                o_que_nao_diz: "Não faz parte do cânon do Novo Testamento e emprega linguagem alegórica e visionária própria da literatura cristã do século II."
+            }
+        }
+    },
+
 };
