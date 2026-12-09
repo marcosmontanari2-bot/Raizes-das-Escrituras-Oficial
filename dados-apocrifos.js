@@ -573,234 +573,644 @@ window.BANCO_APOCRIFOS = {
             }
         }
     },
-    "evangelho-tome": {
-        titulo: "Evangelho de Tomé",
-        subtitulo: "Coletânea de 114 Ditos Atribuídos a Jesus",
-        resumo: "Texto descoberto em 1945 em Nag Hammadi (Egito), composto por uma lista de 114 sentenças ('logia') atribuídas a Jesus.",
-        autor: "Comunidade antiga de tendência ascética/gnóstica",
-        data: "Século II d.C.",
-        tema: "O autoconhecimento espiritual e a busca pelo Reino interior",
-        classificacao: "Apócrifo do Novo Testamento; não é aceito como canônico por nenhuma tradição cristã.",
-        versiculoChave: "Quem encontrar a interpretação destas palavras não provará a morte. (Evangelho de Tomé, Dito 1)",
+    "3baruque": {
+        titulo: "3 Baruque (Apocalipse Grego de Baruque)",
+        subtitulo: "Visão Celestial após a Queda de Jerusalém e Mistérios dos Céus",
+        resumo: "Texto apocalíptico/pseudepígrafo em que Baruque, lamentando a destruição de Jerusalém, é guiado por um anjo através dos céus para contemplar mistérios da criação, do juízo e da recompensa.",
+        autor: "Autor judeu ou cristão antigo anônimo (atribuído a Baruque)",
+        data: "Século I a III d.C.",
+        tema: "Consolo diante da ruína de Jerusalém, ordem celestial e retribuição divina",
+        classificacao: "Escrito apócrifo/pseudepígrafo antigo; não pertence a nenhum cânon bíblico.",
+        versiculoChave: "Bem-aventurados os que não viram e creram, e os que guardaram os mandamentos do Senhor. (3 Baruque 1:7)",
         estrutura: [
-            "Prólogo e ditos sapienciais semelhantes aos Evangelhos Sinóticos (Ditos 1-35)",
-            "Parábolas e diálogos com os discípulos (Ditos 36-80)",
-            "Ditos esotéricos e filosóficos de influência gnóstica (Ditos 81-114)"
+            "Lamento de Baruque pela queda de Jerusalém e aparição do anjo guia (Caps. 1-2)",
+            "Ascensão pelos céus e revelações sobre a criação e os mistérios celestiais (Caps. 3-11)",
+            "Exortações finais sobre fé, obediência e juízo (Caps. 12-17)"
         ],
         capitulos: {
             "1": {
-                referencia: "Evangelho de Tomé (Ditos 1 a 3)",
-                texto: "1.1 E ele disse: 'Quem encontrar a interpretação destas palavras não provará a morte.'<br>1.2 Jesus disse: 'Aquele que busca não deixe de buscar até encontrar; e quando encontrar, ficará perturbado; e ficando perturbado, ficará maravilhado e reinará sobre o todo.'<br>1.3 Jesus disse: 'Se aqueles que vos guiam vos disserem: Eis que o Reino está no céu, então as aves do céu vos precederão. Mas o Reino está dentro de vós e fora de vós.'",
-                contexto: "Encontrado em 1945 no Alto Egito, mostra como grupos do século II compilavam ditos de Jesus misturando tradições orais com ideias filosóficas.",
-                sentido: "Convida à busca espiritual perseverante e enfatiza que o Reino de Deus não é um lugar geográfico distante.",
-                essencia: "Mostra a importância histórica de comparar os textos antigos com os quatro Evangelhos canônicos.",
-                o_que_nao_diz: "Omite completamente a cruz, o sacrifício redentor e a ressurreição física de Jesus, elementos centrais da fé apostólica."
+                referencia: "3 Baruque 1",
+                texto: "1.1 E aconteceu que, enquanto eu, Baruque, chorava pela queda de Jerusalém e dizia: 'Por que o Senhor destruiu a sua vinha e não a guardou?', apareceu-me um anjo do Senhor.<br>1.2 E ele disse-me: 'Não te entristeças tanto, Baruque, pois eu te mostrarei coisas maiores do que estas.'<br>1.3 E levantou-me e conduziu-me a um lugar onde ouvi vozes e vi sinais que jamais havia contemplado antes.",
+                contexto: "Abre o chamado Apocalipse Grego de Baruque com o lamento pela destruição de Jerusalém e a intervenção angélica que inicia a jornada celestial.",
+                sentido: "Desloca o olhar do lamento terreno imediato para uma perspectiva celestial mais ampla conduzida pela revelação angélica.",
+                essencia: "Mesmo diante da dor pela queda da cidade, a revelação convida a levantar o olhar para os desígnios maiores de Deus.",
+                o_que_nao_diz: "Não integra o manuscrito siríaco de 2 Baruque nem os cânones bíblicos judaicos ou cristãos."
             }
         }
     },
-    "proto-evangelho-tiago": {
-        titulo: "Proto-Evangelho de Tiago",
-        subtitulo: "Narrativa Antiga sobre a Infância de Maria e o Nascimento de Jesus",
-        resumo: "Escrito cristão do século II que narra a história dos pais de Maria (Joaquim e Ana), sua infância no Templo e o nascimento de Jesus em Belém.",
-        autor: "Autor cristão anônimo",
-        data: "Meados do século II d.C.",
-        tema: "A pureza de Maria e o cumprimento miraculoso do nascimento de Jesus",
-        classificacao: "Apócrifo do Novo Testamento; não integra o cânon bíblico, mas é fonte histórica sobre a piedade cristã do século II.",
-        versiculoChave: "O Senhor Deus ouviu a tua oração, Ana; conceberás e darás à luz, e da tua descendência se falará em toda a terra. (Proto-Evangelho de Tiago 4:1)",
+    "vida-adao-eva": {
+        titulo: "Vida de Adão e Eva (Apocalipse de Moisés)",
+        subtitulo: "Arrependimento após a Expulsão do Éden e Memórias da Queda",
+        resumo: "Narrativa apócrifa antiga que relata a vida de Adão e Eva fora do Éden, sua penitência, a história da queda e a morte e sepultamento de Adão.",
+        autor: "Autor judeu antigo (com tradições/edições cristãs)",
+        data: "Século I d.C.",
+        tema: "Arrependimento após a queda, misericórdia de Deus e esperança da ressurreição",
+        classificacao: "Escrito apócrifo/pseudepígrafo antigo; fora de todos os cânones bíblicos.",
+        versiculoChave: "E Adão disse a Eva: 'Levanta-te e faz penitência comigo durante quarenta dias.' (Vida de Adão e Eva 6:1)",
         estrutura: [
-            "A oração de Joaquim e Ana e o nascimento de Maria (Caps. 1-6)",
-            "A apresentação de Maria no Templo e o noivado com José (Caps. 7-16)",
-            "A viagem a Belém, o nascimento na gruta e a visita dos magos (Caps. 17-25)"
+            "A fome após a expulsão do Éden e a penitência no rio (Caps. 1-11)",
+            "O relato de Eva sobre a tentação da serpente (Caps. 15-30)",
+            "A enfermidade, a morte e as exéquias de Adão (Caps. 31-51)"
         ],
         capitulos: {
             "1": {
-                referencia: "Proto-Evangelho de Tiago 1-4",
-                texto: "1.1 Nos registros das doze tribos de Israel, Joaquim era muito rico e oferecia suas ofertas em dobro ao Senhor, dizendo: 'O que sobrar será para todo o povo, e o que for para o Senhor será para o perdão dos meus pecados.'<br>4.1 Um anjo do Senhor apareceu a Ana e disse: 'Ana, Ana, o Senhor ouviu a tua oração; conceberás e darás à luz, e da tua descendência se falará em toda a terra.'",
-                contexto: "Surgiu no século II para responder a críticas contra o nascimento virginal de Jesus e satisfazer a curiosidade sobre a família de Maria.",
-                sentido: "É a fonte histórica dos nomes tradicionais dos pais de Maria (Joaquim e Ana), que não aparecem nos Evangelhos canônicos.",
-                essencia: "Ilustra como tradições devocionais se desenvolveram no segundo século da Igreja.",
-                o_que_nao_diz: "Não foi escrito pelo apóstolo Tiago e apresenta detalhes sobre o Templo que demonstram desconhecimento dos costumes sacerdotais de Jerusalém."
+                referencia: "Vida de Adão e Eva 1",
+                texto: "1.1 E aconteceu que, quando Adão e Eva saíram do paraíso, caminharam sobre a terra durante sete semanas.<br>1.2 E não havia alimento que eles pudessem comer, como havia no paraíso, mas apenas o que encontravam fora, com esforço e fadiga.",
+                contexto: "Expande os primeiros capítulos de Gênesis imaginando o impacto imediato da expulsão do Éden na vida cotidiana do primeiro casal.",
+                sentido: "Ilustra como a tradição judaica antiga refletia sobre as consequências da queda e a necessidade de arrependimento.",
+                essencia: "A distância da presença original traz fadiga, mas o clamor sincero busca a restauração de Deus.",
+                o_que_nao_diz: "Não é um relato histórico adicional de Gênesis, mas uma expansão narrativa e devocional do período do Segundo Templo."
             }
         }
     },
-    "evangelho-pedro": {
-        titulo: "Evangelho de Pedro",
-        subtitulo: "Relato Fragmentário da Paixão e Ressurreição",
-        resumo: "Fragmento descoberto em 1886 no Egito narrando o julgamento, a crucificação e a ressurreição de Jesus com detalhes dramáticos do século II.",
-        autor: "Autor anônimo do século II",
-        data: "Século II d.C.",
-        tema: "A paixão e a glorificação de Jesus",
-        classificacao: "Apócrifo do Novo Testamento; rejeitado já no século II pelo bispo Serapião de Antioquia por conter tendências docetistas.",
-        versiculoChave: "E os céus se abriram, e dois homens desceram de lá com grande resplendor e aproximaram-se do sepulcro. (Evangelho de Pedro 9:36)",
+    "testamento-jo": {
+        titulo: "Testamento de Jó",
+        subtitulo: "Paciência Inabalável e Discernimento Espiritual nas Provas",
+        resumo: "Releitura narrativa da história de Jó em que ele fala aos filhos antes de morrer sobre sua perseverança diante das perdas e do sofrimento.",
+        autor: "Autor judeu helenista anônimo",
+        data: "Século I a.C. ou I d.C.",
+        tema: "Paciência, resistência espiritual, caridade e herança eterna",
+        classificacao: "Escrito apócrifo/pseudepígrafo antigo; fora de todos os cânones bíblicos.",
+        versiculoChave: "Meus filhos, vede a grandeza do Senhor, pois ele não abandona os que esperam nele com paciência. (Testamento de Jó 4)",
         estrutura: [
-            "O julgamento diante de Pilatos e Herodes (Versos 1-5)",
-            "A crucificação e o sepultamento (Versos 6-24)",
-            "A guarda no sepulcro e o relato simbólico da ressurreição (Versos 25-60)"
+            "A destruição do templo dos ídolos e o início da provação de Jó (Caps. 1-15)",
+            "O diálogo com os reis amigos e a firmeza na paciência (Caps. 16-42)",
+            "As instruções aos filhos e a distribuição da herança (Caps. 43-53)"
         ],
         capitulos: {
             "1": {
-                referencia: "Evangelho de Pedro (Versos 35-37)",
-                texto: "1.35 Na noite em que amanhecia o dia do Senhor, enquanto os soldados montavam guarda dois a dois em cada turno, ouviu-se uma grande voz no céu.<br>1.36 E viram os céus abertos e dois homens descendo de lá com grande resplendor e aproximando-se do sepulcro.<br>1.37 Aquela pedra que havia sido posta à porta rolou por si mesma e afastou-se para o lado, e o sepulcro abriu-se.",
-                contexto: "Mostra como autores do século II tentaram imaginar o momento exato da ressurreição, que os Evangelhos canônicos mantêm em sobriedade.",
-                sentido: "Permite comparar a sobriedade histórica de Mateus, Marcos, Lucas e João com os relatos imaginativos posteriores.",
-                essencia: "A sobriedade dos Evangelhos bíblicos contrasta com o tom lendário dos apócrifos tardios.",
-                o_que_nao_diz: "Não tem autoria apostólica de Pedro; contém elementos de 'docetismo' (ideia de que Jesus não teria sentido dor real na cruz)."
+                referencia: "Testamento de Jó 1",
+                texto: "1.1 Livro das palavras de Jó, chamado de Jobab, rei de toda a terra de Ausitis nas fronteiras do Egito e do Eufrates.<br>1.2 E ele disse aos seus filhos: 'Ouvi-me, meus filhos, pois eu vos mostrarei o que o Senhor fez comigo e tudo o que suportei.'",
+                contexto: "Reinterpreta o livro bíblico de Jó em ambiente de língua grega, destacando a paciência como virtude suprema.",
+                sentido: "Mostra como a figura de Jó foi admirada na Antiguidade como modelo de perseverança diante da dor.",
+                essencia: "A paciência sustentada por Deus atravessa o sofrimento sem perder a esperança.",
+                o_que_nao_diz: "Não substitui o livro canônico de Jó, sendo uma elaboração literária e exortativa posterior."
             }
         }
     },
-    "evangelho-maria": {
-        titulo: "Evangelho de Maria (Madalena)",
-        subtitulo: "Diálogo sobre a Alma e o Papel dos Discípulos",
-        resumo: "Manuscrito fragmentário em copta que apresenta um diálogo entre Jesus ressuscitado, Maria Madalena e os apóstolos.",
+    "testamento-abraao": {
+        titulo: "Testamento de Abraão",
+        subtitulo: "A Visão do Juízo e a Preparação para o Encontro com Deus",
+        resumo: "Narrativa apócrifa com humor e profundidade moral em que o anjo Miguel prepara Abraão para a morte e lhe mostra o juízo das almas.",
+        autor: "Autor judeu-cristão antigo anônimo",
+        data: "Século I ou II d.C.",
+        tema: "Hospitalidade, justiça no juízo, misericórdia e desapego diante da morte",
+        classificacao: "Escrito apócrifo/pseudepígrafo antigo; fora de todos os cânones bíblicos.",
+        versiculoChave: "Bem-aventurado o homem que julga com misericórdia, pois também será julgado com misericórdia. (Testamento de Abraão 13)",
+        estrutura: [
+            "O envio de Miguel para anunciar a partida de Abraão (Recensão A, Caps. 1-9)",
+            "A viagem celestial e a visão da balança do juízo (Caps. 10-14)",
+            "A resistência de Abraão, a intervenção de Deus e o encerramento (Caps. 15-20)"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Testamento de Abraão 1",
+                texto: "1.1 E aconteceu que Abraão viveu todos os dias da sua vida novecentos e noventa e cinco anos, e todos os dias da sua vida foram pacíficos e justos.<br>1.2 E o Senhor Deus chamou o arcanjo Miguel e disse-lhe: 'Desce a Abraão, meu amigo, e fala-lhe sobre a sua partida desta vida.'",
+                contexto: "Utiliza o gênero literário dos testamentos patriarcais para refletir sobre morte, juízo e compaixão.",
+                sentido: "Convida o leitor a encarar o fim da vida com desapego e confiança na justiça e misericórdia de Deus.",
+                essencia: "A compaixão exercida na terra ecoa diante da justiça divina.",
+                o_que_nao_diz: "Contém cronologias e episódios simbólicos próprios da literatura pseudepígrafa, não devendo ser lido como biografia canônica."
+            }
+        }
+    },
+    "ascensao-isaias": {
+        titulo: "Ascensão de Isaías",
+        subtitulo: "O Martírio do Profeta e a Visão dos Sete Céus",
+        resumo: "Obra composta de tradições sobre o martírio de Isaías sob Manassés e uma visão apocalíptica de sua ascensão através dos sete céus.",
+        autor: "Tradições judaicas e redação cristã antiga",
+        data: "Séculos I a II d.C.",
+        tema: "Fidelidade profética até o martírio e adoração celestial",
+        classificacao: "Escrito apócrifo/pseudepígrafo antigo; canônico apenas na Igreja Ortodoxa Etíope.",
+        versiculoChave: "E ouvi as vozes dos santos que louvavam ao Senhor com um só espírito. (Ascensão de Isaías 7)",
+        estrutura: [
+            "O martírio de Isaías sob o rei Manassés (Caps. 1-5)",
+            "A visão e ascensão de Isaías pelos céus (Caps. 6-11)"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Ascensão de Isaías 1",
+                texto: "1.1 E aconteceu que, no vigésimo sexto ano do reinado de Ezequias, rei de Judá, ele chamou Manassés, seu filho, diante de Isaías, filho de Amós, e dos anciãos.<br>1.2 E entregou-lhe as palavras da justiça e da verdade que o profeta havia anunciado diante do rei.",
+                contexto: "Dialoga com tradições antigas sobre o fim do profeta Isaías, ecoando menções na Antiguidade ao martírio de profetas.",
+                sentido: "Destaca o custo da fidelidade profética e a glória reservada aos que permanecem firmes.",
+                essencia: "A fidelidade a Deus permanece firme mesmo quando a oposição humana se intensifica.",
+                o_que_nao_diz: "A segunda seção (caps. 6-11) apresenta forte camada cristã posterior sobreposta a tradições mais antigas."
+            }
+        }
+    },
+    "carta-aristeias": {
+        titulo: "Carta de Aristeias",
+        subtitulo: "A História da Tradução Grega das Escrituras (Septuaginta) em Alexandria",
+        resumo: "Relato apologético que narra como o rei Ptolomeu II Filadelfo convidou setenta e dois sábios de Israel para traduzir a Lei hebraica para o grego em Alexandria.",
+        autor: "Autor judeu helenista anônimo (pseudônimo Aristeias)",
+        data: "Século II a.C.",
+        tema: "Sabedoria no governo, dignidade da Lei de Deus e diálogo entre fé e cultura grega",
+        classificacao: "Escrito intertestamentário/apócrifo histórico; fora de todos os cânones bíblicos.",
+        versiculoChave: "O princípio da sabedoria é temer a Deus, e reconhecer que ele é o governador de todas as coisas. (Carta de Aristeias)",
+        estrutura: [
+            "A libertação dos cativos judeus e o envio dos tradutores (Caps. 1-51)",
+            "A recepção em Alexandria e o banquete filosófico de perguntas e respostas (Caps. 172-300)",
+            "A conclusão da tradução da Lei e a aclamação pública (Caps. 301-322)"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Carta de Aristeias 1",
+                texto: "1.1 Como o empenho de reunir os registros das leis divinas merece grande consideração, relatarei a ti, Filócrates, o que ocorreu na missão enviada a Jerusalém.<br>1.2 Pois o rei desejava que as Escrituras de vosso povo fossem traduzidas e colocadas na grande biblioteca com exatidão.",
+                contexto: "Explica a origem histórica da Septuaginta (LXX), a tradução grega do Antigo Testamento amplamente usada no mundo mediterrâneo e no Novo Testamento.",
+                sentido: "Mostra como a Palavra de Deus alcançou leitores de língua grega e valoriza a governança justa e sábia.",
+                essencia: "A sabedoria de um governante se mede pela justiça, pela clemência e pelo respeito à Lei de Deus.",
+                o_que_nao_diz: "Contém elementos literários idealizados e apologéticos do século II a.C., não devendo ser tomada como ata diplomática literal."
+            }
+        }
+    },
+    "evangelho-felipe": {
+        titulo: "Evangelho de Filipe",
+        subtitulo: "Reflexões Simbólicas e Sacramentais de Tendência Gnóstica",
+        resumo: "Coleção de sentenças e reflexões curtas achada em Nag Hammadi, utilizando imagens de casamento, luz e união espiritual.",
+        autor: "Comunidade cristã gnóstica (Valentinianos)",
+        data: "Século II ou III d.C.",
+        tema: "Simbolismo espiritual, redenção, unção e união",
+        classificacao: "Apócrifo gnóstico do Novo Testamento; fora de todos os cânones cristãos.",
+        versiculoChave: "A luz e as trevas, a vida e a morte, a direita e a esquerda são irmãs umas das outras; não podem separar-se. (Evangelho de Filipe)",
+        estrutura: [
+            "Aforismos sobre o batismo, a unção e a redenção",
+            "Reflexões sobre o nome, a verdade e a imagem",
+            "Parábolas e comparações sobre o discipulado espiritual"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Evangelho de Filipe (Ditos Iniciais)",
+                texto: "1.1 Um hebreu faz outro hebreu, e a essa pessoa chamam de prosélito; mas um prosélito não faz outro prosélito.<br>1.2 Assim como existem aqueles que nascem, e aqueles que geram, e aqueles que são alimentados, e aqueles que alimentam...",
+                contexto: "Produzido em círculos valentinianos do Egito, reinterpreta termos cristãos em chave mística e dualista.",
+                sentido: "Ajuda a compreender o vocabulário simbólico de grupos gnósticos dos séculos II e III em contraste com a teologia apostólica.",
+                essencia: "A proximidade de palavras cristãs em textos gnósticos esconde sentidos doutrinários muito distintos da fé bíblica.",
+                o_que_nao_diz: "Não foi escrito pelo apóstolo Filipe e não reflete a narrativa histórica nem a doutrina dos Evangelhos canônicos."
+            }
+        }
+    },
+    "evangelho-judas": {
+        titulo: "Evangelho de Judas",
+        subtitulo: "Releitura Gnóstica da Traição de Judas Iscariotes",
+        resumo: "Texto gnóstico do século II preservado em códice copta que apresenta uma visão invertida de Judas e dos demais discípulos em diálogos com Jesus.",
         autor: "Comunidade cristã gnóstica do século II",
         data: "Século II d.C.",
-        tema: "A natureza espiritual da alma e o encorajamento mútuo entre os discípulos",
-        classificacao: "Apócrifo gnóstico; não faz parte do cânon bíblico.",
-        versiculoChave: "Não choreis nem vos entristeçais, nem fiqueis indecisos, pois a sua graça estará convosco e vos protegerá. (Evangelho de Maria 9:14-18)",
+        tema: "Cosmologia gnóstica, conhecimento secreto e reinterpretação do papel de Judas",
+        classificacao: "Apócrifo gnóstico do Novo Testamento; rejeitado pela Igreja antiga e fora de todos os cânones.",
+        versiculoChave: "Tu superarás a todos eles, pois sacrificarás o homem que me reveste. (Evangelho de Judas)",
         estrutura: [
-            "Diálogo sobre a natureza da matéria e do bem (Caps. 4-5)",
-            "Palavras de consolo de Maria aos discípulos (Cap. 9)",
-            "Relato da visão de Maria e debate com André e Pedro (Caps. 10-18)"
+            "A aparência de Jesus aos discípulos e a oração de ação de graças",
+            "Diálogos particulares entre Jesus e Judas",
+            "A visão cosmológica gnóstica e a entrega de Jesus"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Evangelho de Judas 1",
+                texto: "1.1 O relato secreto da revelação que Jesus falou em conversa com Judas Iscariotes durante oito dias, três dias antes de celebrar a Páscoa.<br>1.2 Quando ele apareceu na terra, realizou sinais e maravilhas para a salvação da humanidade.",
+                contexto: "Conhecido por Irineu no século II e recuperado em manuscrito copta no século XXI, reflete uma cosmologia gnóstica que despreza o mundo material.",
+                sentido: "Demonstra como correntes gnósticas subverteram personagens e sentidos do Novo Testamento.",
+                essencia: "A fé apostólica apresenta a cruz como obra voluntária de amor e redenção de Cristo, não como favor de um traidor.",
+                o_que_nao_diz: "Não é um relato histórico confiável sobre Judas Iscariotes nem possui autoridade canônica."
+            }
+        }
+    },
+    "evangelho-verdade": {
+        titulo: "Evangelho da Verdade",
+        subtitulo: "Meditação Poética sobre o Erro, o Conhecimento e a Graça",
+        resumo: "Texto meditativo encontrado em Nag Hammadi, frequentemente associado à escola valentiniana, que trata da ignorância, do conhecimento e do Filho.",
+        autor: "Autor cristão gnóstico antigo (círculo valentiniano)",
+        data: "Meados do século II d.C.",
+        tema: "A passagem da ignorância ao conhecimento, a palavra do Filho e o descanso",
+        classificacao: "Apócrifo gnóstico; fora de todos os cânones bíblicos.",
+        versiculoChave: "O evangelho da verdade é alegria para aqueles que receberam da parte do Pai a graça de conhecê-lo. (Evangelho da Verdade)",
+        estrutura: [
+            "A angústia da ignorância e a vinda da Palavra",
+            "O livro dos vivos e a obra redentora do Filho",
+            "O retorno à unidade e ao repouso"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Evangelho da Verdade 1",
+                texto: "1.1 O evangelho da verdade é alegria para aqueles que receberam da parte do Pai a graça de conhecê-lo pelo poder da Palavra.<br>1.2 Ela veio do Pleroma, aquela que está no pensamento e na mente do Pai.",
+                contexto: "Escrito em estilo poético e homilético no século II, mistura linguagem do Novo Testamento com conceitos valentinianos.",
+                sentido: "Ilustra como autores gnósticos empregavam expressões familiares para expressar uma visão mística própria.",
+                essencia: "Na fé bíblica, o verdadeiro evangelho centra-se na morte e ressurreição histórica de Jesus Cristo para a salvação.",
+                o_que_nao_diz: "Apesar do título, não é um Evangelho histórico sobre a vida e o ministério terreno de Jesus."
+            }
+        }
+    },
+    "evangelho-hebreus": {
+        titulo: "Evangelho dos Hebreus",
+        subtitulo: "Tradição Evangélica Judaico-Cristã Conhecida por Fragmentos",
+        resumo: "Evangelho perdido em sua íntegra e conhecido por citações de Pais da Igreja (como Jerônimo e Orígenes), usado em círculos judaico-cristãos antigos.",
+        autor: "Comunidade judaico-cristã antiga",
+        data: "Século I ou II d.C.",
+        tema: "Tradições de Jesus em ambiente de raízes judaicas",
+        classificacao: "Apócrifo do Novo Testamento (fragmentário); fora de todos os cânones.",
+        versiculoChave: "Aquele que busca não descansará até que encontre, e quando encontrar ficará maravilhado. (Tradição fragmentária)",
+        estrutura: [
+            "Fragmentos preservados sobre o batismo e o ministério de Jesus",
+            "Referências e citações esparsas em autores antigos"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Evangelho dos Hebreus (Fragmentos)",
+                texto: "1.1 E aconteceu que, quando o Senhor subiu da água, desceu toda a fonte do Espírito Santo e repousou sobre ele e disse-lhe: 'Meu filho, em todos os profetas eu te esperava para que viesses e eu descansasse em ti.'",
+                contexto: "Preservado apenas em citações antigas, ajuda a compreender as correntes judaico-cristãs dos primeiros séculos.",
+                sentido: "Mostra o diálogo entre tradições judaicas e a mensagem de Jesus nas primeiras gerações.",
+                essencia: "O estudo dos fragmentos exige cautela histórica, pois o texto completo não chegou até nós.",
+                o_que_nao_diz: "Não é um Evangelho canônico completo e sobrevive apenas por citações parciais em obras posteriores."
+            }
+        }
+    },
+    "evangelho-arabe-infancia": {
+        titulo: "Evangelho Árabe da Infância",
+        subtitulo: "Lendas sobre a Infância de Jesus e a Família no Egito",
+        resumo: "Coleção tardia de histórias populares sobre o nascimento de Jesus, a fuga para o Egito e milagres atribuídos à sua infância.",
+        autor: "Compilador cristão oriental tardio",
+        data: "Séculos V a VI d.C. (ou redação posterior)",
+        tema: "Narrativas maravilhosas sobre a infância de Jesus e o refúgio no Egito",
+        classificacao: "Apócrifo tardio do Novo Testamento; fora de todos os cânones.",
+        versiculoChave: "E o menino crescia em sabedoria e graça diante dos que o contemplavam. (Evangelho Árabe da Infância)",
+        estrutura: [
+            "O nascimento e a jornada ao Egito",
+            "Episódios maravilhosos no Egito e o retorno a Nazaré"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Evangelho Árabe da Infância 1",
+                texto: "1.1 Nos livros do sumo sacerdote Caifás — alguns dizem que foi de Zorobabel, outros de Caifás — encontra-se que ele disse que Jesus falou quando estava no berço.<br>1.2 E disse a Maria, sua mãe: 'Eu sou Jesus, o Filho de Deus, a Palavra que deste à luz, como te anunciou o anjo Gabriel.'",
+                contexto: "Reflete a piedade popular e o gosto por relatos maravilhosos na Antiguidade tardia.",
+                sentido: "Evidencia o contraste entre a sobriedade histórica dos Evangelhos canônicos e a fantasia lendária posterior.",
+                essencia: "A autenticidade do testemunho apostólico está nos Evangelhos canônicos, não em lendas tardias.",
+                o_que_nao_diz: "Não possui valor histórico primário sobre a infância de Jesus nem autoridade canônica."
+            }
+        }
+    },
+    "vida-jose-carpinteiro": {
+        titulo: "Vida de José o Carpinteiro",
+        subtitulo: "História Devocional de José e sua Morte Cercada pela Família",
+        resumo: "Obra apócrifa do Egito cristão que relata a vida de José de Nazaré, seus filhos anteriores e suas últimas horas junto a Jesus e Maria.",
+        autor: "Autor cristão egípcio anônimo",
+        data: "Séculos IV a V d.C.",
+        tema: "A figura de José, a confiança em Deus e a partida serena do justo",
+        classificacao: "Apócrifo tardio do Novo Testamento; fora de todos os cânones.",
+        versiculoChave: "Senhor, nas tuas mãos entrego o meu espírito. (Vida de José o Carpinteiro)",
+        estrutura: [
+            "A origem e a vida de José como carpinteiro",
+            "A velhice, a enfermidade e a morte de José na presença de Jesus"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Vida de José o Carpinteiro 1",
+                texto: "1.1 E aconteceu num dos dias, enquanto o nosso Salvador estava sentado no monte das Oliveiras, com os seus discípulos reunidos ao redor dele, que ele lhes falou sobre a vida de seu pai José.",
+                contexto: "Surgiu no Egito cristão para honrar a memória de José, pouco mencionado após os primeiros anos do ministério de Jesus.",
+                sentido: "Ilustra como a devoção cristã tardia elaborou biografias piedosas sobre personagens bíblicos.",
+                essencia: "A simplicidade e a obediência de José nos Evangelhos canônicos já oferecem um modelo claro de fidelidade.",
+                o_que_nao_diz: "Não é um documento histórico contemporâneo de José nem integra o cânon bíblico."
+            }
+        }
+    },
+    "atos-paulo-tecla": {
+        titulo: "Atos de Paulo e Tecla",
+        subtitulo: "A Conversão de Tecla e os Desafios da Pregação Apostólica",
+        resumo: "Narrativa popular do século II, parte dos Atos de Paulo, que acompanha a jovem Tecla de Icônio atraída pela pregação de Paulo e firme nas provações.",
+        autor: "Autor cristão da Ásia Menor",
+        data: "Século II d.C.",
+        tema: "Coragem na confissão da fé, castidade e livramento nas provações",
+        classificacao: "Apócrifo do Novo Testamento; fora do cânon, embora muito lido na Antiguidade.",
+        versiculoChave: "Bem-aventurados os puros de coração, porque eles verão a Deus. (Atos de Paulo e Tecla)",
+        estrutura: [
+            "A pregação de Paulo em Icônio e a decisão de Tecla",
+            "As provações de Tecla em Icônio e em Antioquia",
+            "O reencontro com Paulo e o prosseguimento do testemunho"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Atos de Paulo e Tecla 1",
+                texto: "1.1 Enquanto Paulo subia de Icônio para Antioquia, encontrou um homem chamado Onesíforo, que havia ouvido que Paulo viria a Icônio, e saiu com sua família para recebê-lo.",
+                contexto: "Mostra o impacto da pregação cristã no século II em meio a tensões familiares e sociais no Império Romano.",
+                sentido: "Reflete o imaginário cristão primitivo sobre perseverança diante da perseguição.",
+                essencia: "A firmeza na fé enfrenta oposições, mas a fidelidade a Deus sustenta os crentes.",
+                o_que_nao_diz: "Não integra o livro canônico de Atos dos Apóstolos e contém elementos lendários do século II."
+            }
+        }
+    },
+    "atos-pedro": {
+        titulo: "Atos de Pedro",
+        subtitulo: "O Ministério de Pedro em Roma e o Episódio 'Quo Vadis'",
+        resumo: "Obra apócrifa do final do século II que narra episódios do ministério de Pedro em Roma, incluindo o confronto com Simão Mago e seu martírio.",
+        autor: "Autor cristão anônimo do século II",
+        data: "Final do século II d.C.",
+        tema: "Testemunho apostólico, confronto com o engano e fidelidade até a morte",
+        classificacao: "Apócrifo do Novo Testamento; fora do cânon bíblico.",
+        versiculoChave: "Senhor, aonde vais? (Atos de Pedro)",
+        estrutura: [
+            "O ministério de Pedro e o embate com Simão Mago",
+            "A visão 'Quo vadis, Domine?' e o retorno a Roma",
+            "O martírio de Pedro"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Atos de Pedro 1",
+                texto: "1.1 Quando Paulo partiu de Roma para a Espanha, alguns dos discípulos de Simão afastaram-se da palavra da verdade e voltaram para ele.",
+                contexto: "Mistura tradições antigas sobre a presença de Pedro em Roma com relatos imaginativos e ascéticos.",
+                sentido: "Mostra a origem literária de tradições populares como o encontro de Pedro com Jesus na estrada de Roma.",
+                essencia: "O testemunho apostólico verdadeiro aponta para Cristo, não para prodígios espetaculares.",
+                o_que_nao_diz: "Não é um livro canônico e contém elementos que divergem da sobriedade histórica do Novo Testamento."
+            }
+        }
+    },
+    "atos-joao": {
+        titulo: "Atos de João",
+        subtitulo: "Narrativas e Hinos Atribuídos ao Apóstolo João em Éfeso",
+        resumo: "Texto apócrifo do século II que reúne episódios do ministério de João na Ásia Menor, discursos e um hino de dança antes da prisão.",
+        autor: "Autor cristão anônimo do século II",
+        data: "Século II d.C.",
+        tema: "Comunidade, amor fraterno e simbolismo espiritual",
+        classificacao: "Apócrifo do Novo Testamento; fora do cânon bíblico.",
+        versiculoChave: "Amados, se não conhecemos o sofrimento e a glória, não compreendemos o mistério. (Atos de João)",
+        estrutura: [
+            "Viagens e sinais atribuídos a João em Éfeso e regiões vizinhas",
+            "Discursos, hinos e o encerramento da narrativa"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Atos de João 1",
+                texto: "1.1 Antes de ele sair de Éfeso, reuniu os irmãos e falou-lhes sobre a fé, a esperança e a perseverança na verdade.",
+                contexto: "Reflete a circulação de histórias apócrifas sobre os apóstolos no século II, com influências docetistas em trechos específicos.",
+                sentido: "Ilustra como tradições orais e especulações teológicas se misturaram em textos apócrifos antigos.",
+                essencia: "A fé cristã histórica confessa a real encarnação e crucificação de Jesus, ao contrário de leituras docetistas.",
+                o_que_nao_diz: "Não pertence ao cânon do Novo Testamento e apresenta trechos teologicamente problemáticos para a Igreja antiga."
+            }
+        }
+    },
+    "atos-andre": {
+        titulo: "Atos de André",
+        subtitulo: "A Pregação e o Martírio do Apóstolo André na Acaia",
+        resumo: "Narrativa apócrifa do século II que descreve viagens missionárias e discursos de André na Grécia, culminando em seu martírio na cruz.",
+        autor: "Autor cristão anônimo do século II",
+        data: "Século II d.C.",
+        tema: "Pregação do evangelho, renúncia e perseverança até o martírio",
+        classificacao: "Apócrifo do Novo Testamento; fora do cânon bíblico.",
+        versiculoChave: "Salve, ó cruz, consagrada pelo corpo de Cristo. (Tradição associada a André)",
+        estrutura: [
+            "Atuação missionária de André e discursos sobre a vida cristã",
+            "Conflito com autoridades locais e o martírio de André"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Atos de André 1",
+                texto: "1.1 Enquanto André pregava a palavra de Deus nas cidades da Acaia, muitos ouviram e se voltaram para o Senhor.",
+                contexto: "Mostra o interesse dos cristãos antigos em acompanhar os passos de outros apóstolos além de Pedro e Paulo.",
+                sentido: "Preserva memórias e lendas antigas sobre a expansão do cristianismo na região grega.",
+                essencia: "A fidelidade ao chamado de Cristo sustenta o discípulo mesmo diante da perseguição.",
+                o_que_nao_diz: "Não integra o cânon bíblico e mescla tradições antigas com longos discursos filosóficos e ascéticos."
+            }
+        }
+    },
+    "atos-tome": {
+        titulo: "Atos de Tomé",
+        subtitulo: "A Missão de Tomé na Índia e o 'Hino da Pérola'",
+        resumo: "Obra apócrifa do século III em siríaco e grego que narra a missão de Tomé na Índia, incluindo o famoso poema alegórico conhecido como Hino da Pérola.",
+        autor: "Autor cristão siríaco antigo",
+        data: "Século III d.C.",
+        tema: "Missão além das fronteiras, renúncia e busca espiritual",
+        classificacao: "Apócrifo do Novo Testamento; fora do cânon bíblico.",
+        versiculoChave: "Levanta-te, desperta do sono, e lembra-te da pérola que foi enviada para ti. (Hino da Pérola)",
+        estrutura: [
+            "O envio de Tomé para a Índia e os episódios iniciais",
+            "Discursos, milagres e o Hino da Pérola",
+            "O martírio de Tomé"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Atos de Tomé 1",
+                texto: "1.1 Naquele tempo, todos nós, os apóstolos, estávamos em Jerusalém, e Simão Pedro e André, João e Tiago, e os demais dividiram as regiões do mundo.",
+                contexto: "Reflete o cristianismo siríaco do século III e a memória antiga da tradição missionária associada a Tomé.",
+                sentido: "Preserva uma das peças literárias mais conhecidas da literatura apócrifa antiga, o Hino da Pérola.",
+                essencia: "O chamado a despertar para a verdade espiritual percorre a obra em linguagem simbólica.",
+                o_que_nao_diz: "Não é um relato histórico canônico e contém forte tendência ascética e simbólica própria do século III."
+            }
+        }
+    },
+    "apocalipse-paulo": {
+        titulo: "Apocalipse de Paulo (Visão de Paulo)",
+        subtitulo: "Visões do Céu, do Paraíso e do Juízo Atribuídas a Paulo",
+        resumo: "Texto apocalíptico cristão antigo que expande a menção de 2 Coríntios 12:2-4 sobre a subida ao terceiro céu, descrevendo recompensas e punições.",
+        autor: "Autor cristão anônimo",
+        data: "Séculos III a IV d.C.",
+        tema: "Retribuição após a morte, intercessão e esperança da glória futura",
+        classificacao: "Apócrifo do Novo Testamento; fora de todos os cânones.",
+        versiculoChave: "O que os olhos não viram, nem os ouvidos ouviram, Deus preparou para os que o amam. (Ecoando 1 Coríntios 2:9)",
+        estrutura: [
+            "O arrebatamento ao céu e a visão dos justos",
+            "A visão das punições e a súplica de misericórdia",
+            "A entrada na cidade da promessa e o retorno"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Apocalipse de Paulo 1",
+                texto: "1.1 Na época do consulado de Teodósio e Cinegius, um certo homem de posição nobre encontrou em Tarso, na casa que fora de Paulo, uma revelação em mármore.",
+                contexto: "Nasceu do desejo de leitores antigos de imaginar o que Paulo teria visto quando foi arrebatado ao terceiro céu.",
+                sentido: "Mostra como a literatura apocalíptica cristã posterior detalhou cenários do além que o Novo Testamento deixa em sobriedade.",
+                essencia: "A esperança cristã confia na justiça e na graça de Deus, sem depender de descrições especulativas.",
+                o_que_nao_diz: "Não foi escrito pelo apóstolo Paulo e não possui autoridade doutrinária ou canônica."
+            }
+        }
+    },
+    "apocalipse-pedro": {
+        titulo: "Apocalipse de Pedro",
+        subtitulo: "Visão do Juízo Final, do Paraíso e do Castigo",
+        resumo: "Texto apocalíptico cristão do século II que apresenta uma visão atribuída a Pedro sobre o destino dos justos e dos ímpios no fim dos tempos.",
+        autor: "Autor cristão anônimo do século II",
+        data: "Século II d.C.",
+        tema: "Juízo final, glória dos justos e consequências da incredulidade e da injustiça",
+        classificacao: "Apócrifo do Novo Testamento; fora do cânon bíblico (embora o Cânon Muratoriano mencione que alguns o liam).",
+        versiculoChave: "Vede o esplendor e a glória daqueles que guardaram a palavra de Deus com fidelidade. (Apocalipse de Pedro)",
+        estrutura: [
+            "A pergunta dos discípulos sobre os sinais do fim",
+            "A visão da glória dos justos e das penas dos ímpios",
+            "A conclusão da visão no monte"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Apocalipse de Pedro 1",
+                texto: "1.1 Estando nós sentados no monte das Oliveiras, os discípulos aproximaram-se do Senhor e pediram-lhe que mostrasse a glória dos justos e o fim dos tempos.",
+                contexto: "Circulou no século II com forte apelo visual e moral sobre recompensa e juízo.",
+                sentido: "Ajuda a compreender o gênero apocalíptico cristão primitivo e os critérios de discernimento canônico da Igreja antiga.",
+                essencia: "A seriedade do juízo de Deus convida à fidelidade e à retidão na vida presente.",
+                o_que_nao_diz: "Não integra o cânon do Novo Testamento e não deve ser confundido com a 2 Pedro canônica."
+            }
+        }
+    },
+    "3corintios": {
+        titulo: "3 Coríntios",
+        subtitulo: "Correspondência Apócrifa Defendendo a Criação e a Ressurreição",
+        resumo: "Carta apócrifa atribuída a Paulo em resposta a uma carta de Corinto, combatendo ensinos que negavam a criação por Deus e a ressurreição da carne.",
+        autor: "Autor cristão antigo (integrado aos Atos de Paulo)",
+        data: "Século II d.C.",
+        tema: "Doutrina da criação, ressurreição corporal e defesa contra desvios doutrinários",
+        classificacao: "Apócrifo do Novo Testamento; canônico apenas em tradições armênias específicas, fora dos demais cânones.",
+        versiculoChave: "Pois o mesmo Deus que formou o céu e a terra ressuscitou o Senhor Jesus dentre os mortos. (3 Coríntios)",
+        estrutura: [
+            "A carta dos irmãos de Corinto a Paulo relatando falsos ensinos",
+            "A resposta de Paulo afirmando a criação e a ressurreição"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "3 Coríntios 1",
+                texto: "1.1 Paulo, prisioneiro de Jesus Cristo, aos irmãos que estão em Corinto, saúde. Como não me admiro que as doutrinas do maligno tenham avançado tão depressa...",
+                contexto: "Surgiu para reafirmar doutrinas cristãs fundamentais (como a criação divina e a ressurreição) contra interpretações gnósticas.",
+                sentido: "Demonstra como cristãos antigos usavam o formato epistolar paulino para defender a fé tradicional.",
+                essencia: "A fé cristã histórica sustenta que Deus é o Criador de todas as coisas e garante a ressurreição.",
+                o_que_nao_diz: "Não é uma carta canônica de Paulo, embora defenda teses alinhadas à ortodoxia cristã antiga."
+            }
+        }
+    },
+    "2clemente": {
+        titulo: "2 Clemente",
+        subtitulo: "A Mais Antiga Homilia Cristã Preservada Fora do Novo Testamento",
+        resumo: "Apesar do nome, trata-se de um sermão (homilia) cristão do século II que exorta ao arrependimento sincero, à pureza de vida e à esperança futura.",
+        autor: "Pregador cristão anônimo do século II",
+        data: "Meados do século II d.C.",
+        tema: "Arrependimento verdadeiro, fidelidade na vida presente e recompensa futura",
+        classificacao: "Escrito dos Pais Apostólicos; fora do cânon do Novo Testamento.",
+        versiculoChave: "Irmãos, assim devemos pensar a respeito de Deus como a respeito de Cristo, como o Juiz dos vivos e dos mortos. (2 Clemente 1:1)",
+        estrutura: [
+            "Chamado ao reconhecimento da graça de Cristo e ao arrependimento (Caps. 1-9)",
+            "Exortação à perseverança, ao temor de Deus e à esperança da promessa (Caps. 10-20)"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "2 Clemente 1",
+                texto: "1.1 Irmãos, assim devemos pensar a respeito de Deus como a respeito de Cristo, como o Juiz dos vivos e dos mortos; e não devemos subestimar a nossa salvação.",
+                contexto: "É o exemplo mais antigo preservado de pregação cristã completa fora do Novo Testamento, dirigindo-se a convertidos de origem gentílica.",
+                sentido: "Mostra como os cristãos do século II eram exortados a não viver uma fé morna, mas a responder à graça com santidade.",
+                essencia: "Valorizar a salvação recebida significa viver com seriedade, arrependimento e esperança.",
+                o_que_nao_diz: "Não foi escrita por Clemente de Roma e não é uma carta, mas uma homilia exortativa do século II."
+            }
+        }
+    },
+    "epistola-barnabe": {
+        titulo: "Epístola de Barnabé",
+        subtitulo: "Leitura Tipológica das Escrituras e os Dois Caminhos",
+        resumo: "Escrito dos Pais Apostólicos do início do século II que interpreta passagens do Antigo Testamento à luz de Cristo e encerra com a doutrina dos dois caminhos.",
+        autor: "Autor cristão anônimo (atribuído a Barnabé)",
+        data: "Início do século II d.C. (cerca de 70-135 d.C.)",
+        tema: "Interpretação tipológica das Escrituras, vida nova em Cristo e os dois caminhos",
+        classificacao: "Escrito dos Pais Apostólicos; fora do cânon do Novo Testamento (embora conste no Códice Sinaítico).",
+        versiculoChave: "Há dois caminhos de ensino e de poder: o da luz e o das trevas. (Epístola de Barnabé 18:1)",
+        estrutura: [
+            "Reflexões sobre o culto, os sacrifícios e a nova aliança em Cristo (Caps. 1-17)",
+            "A doutrina dos dois caminhos: luz e trevas (Caps. 18-21)"
+        ],
+        capitulos: {
+            "18": {
+                referencia: "Epístola de Barnabé 18",
+                texto: "18.1 Passemos agora a outro conhecimento e ensinamento. Há dois caminhos de ensino e de poder: o da luz e o das trevas.<br>18.2 Sobre um estão constituídos os anjos de Deus que iluminam; sobre o outro, os anjos de Satanás.",
+                contexto: "Retoma o esquema catequético dos 'dois caminhos' também presente na Didaquê para instruir novos crentes.",
+                sentido: "Apresenta a vida cristã como escolha diária entre o caminho da luz e o caminho das trevas.",
+                essencia: "A caminhada cristã exige discernimento moral e escolha constante pela luz.",
+                o_que_nao_diz: "Não foi escrita por Barnabé, companheiro de Paulo, e não pertence ao cânon do Novo Testamento."
+            }
+        }
+    },
+    "carta-inacio": {
+        titulo: "Carta de Inácio (aos Efésios)",
+        subtitulo: "Unidade na Fé, Amor Fraterno e Firmeza Diante do Martírio",
+        resumo: "Inácio, bispo de Antioquia levado preso a Roma, escreve às igrejas incentivando a unidade, a sã doutrina e a perseverança na fé em Cristo.",
+        autor: "Inácio de Antioquia",
+        data: "Início do século II d.C. (cerca de 110 d.C.)",
+        tema: "Unidade da igreja, verdadeira humanidade e divindade de Cristo e coragem no testemunho",
+        classificacao: "Escrito dos Pais Apostólicos; fora do cânon do Novo Testamento, mas altamente valorizado na história da Igreja.",
+        versiculoChave: "Nada façais sem o parecer do bispo, mas sede todos um em mente e em oração. (Inácio aos Efésios)",
+        estrutura: [
+            "Saudação e louvor à unidade e ao amor da igreja em Éfeso",
+            "Exortação contra falsos ensinos e defesa da cruz de Cristo",
+            "Encorajamento final na fé e no amor"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Inácio aos Efésios 1",
+                texto: "1.1 Aceitei de bom grado, em nome de Deus, o vosso nome tão amado, que adquiristes por meio de uma disposição justa, segundo a fé e o amor em Jesus Cristo, nosso Salvador.",
+                contexto: "Escrita durante a viagem de Inácio sob escolta militar rumo ao martírio em Roma.",
+                sentido: "Revela a paixão de Inácio por Cristo e a preocupação pastoral com a unidade das comunidades cristãs.",
+                essencia: "A fé autêntica une os crentes no amor e mantém o foco na cruz e na ressurreição de Jesus.",
+                o_que_nao_diz: "Não integra o Novo Testamento, mas é testemunho histórico fundamental do início do século II."
+            }
+        }
+    },
+    "carta-policarpo": {
+        titulo: "Carta de Policarpo (aos Filipenses)",
+        subtitulo: "Sobriedade, Justiça e Fidelidade à Palavra Apostólica",
+        resumo: "Carta de Policarpo, bispo de Esmirna, à igreja de Filipos, exortando os crentes à justiça, à mansidão, ao cuidado com os pobres e à fidelidade ao evangelho.",
+        autor: "Policarpo de Esmirna",
+        data: "Início do século II d.C.",
+        tema: "Justiça, amor ao próximo, moderação e fidelidade à doutrina apostólica",
+        classificacao: "Escrito dos Pais Apostólicos; fora do cânon do Novo Testamento.",
+        versiculoChave: "Alegrai-vos com tremor, e sede firmes na justiça e na verdade. (Policarpo aos Filipenses)",
+        estrutura: [
+            "Elogio à fé dos filipenses e exortação à justiça e ao amor",
+            "Orientações práticas para os diversos membros da comunidade",
+            "Advertência contra a avareza e o falso ensino e encerramento"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Policarpo aos Filipenses 1",
+                texto: "1.1 Alegrei-me convosco grandemente em nosso Senhor Jesus Cristo, porque acolhestes as imagens do verdadeiro amor e as acompanhastes, como vos cumpria.",
+                contexto: "Escrita por um líder ligado à geração apostólica, ecoa repetidamente as cartas do Novo Testamento.",
+                sentido: "Demonstra como a geração pós-apostólica buscava viver com sobriedade moral e fidelidade ao ensino recebido.",
+                essencia: "A fé verdadeira se mostra na justiça prática, na mansidão e na perseverança.",
+                o_que_nao_diz: "Não faz parte do cânon do Novo Testamento, mas é um documento valioso para conhecer a vida cristã do século II."
+            }
+        }
+    },
+    "martirio-policarpo": {
+        titulo: "Martírio de Policarpo",
+        subtitulo: "O Testemunho Sereno e Fiel de Policarpo em Esmirna",
+        resumo: "Relato em forma de carta da igreja de Esmirna narrando a prisão, o julgamento e o testemunho fiel de Policarpo diante da perseguição.",
+        autor: "Comunidade cristã de Esmirna",
+        data: "Meados do século II d.C. (cerca de 155-167 d.C.)",
+        tema: "Fidelidade a Cristo diante da morte, serenidade e memória do martírio",
+        classificacao: "Escrito histórico cristão antigo; fora do cânon bíblico.",
+        versiculoChave: "Há oitenta e seis anos sirvo a ele, e ele nunca me fez mal algum; como poderei blasfemar contra o meu Rei que me salvou? (Martírio de Policarpo 9)",
+        estrutura: [
+            "A prisão e a chegada de Policarpo ao estádio",
+            "O diálogo diante do procônsul e a confissão de fé",
+            "A execução e a lembrança da comunidade"
         ],
         capitulos: {
             "9": {
-                referencia: "Evangelho de Maria 9",
-                texto: "9.14 Então Maria levantou-se, saudou a todos e disse aos seus irmãos: 'Não choreis nem vos entristeçais, nem fiqueis indecisos, pois a sua graça estará convosco e vos protegerá.'<br>9.18 'Antes, louvemos a sua grandeza, porque ele nos preparou e nos tornou verdadeiros seres humanos.'",
-                contexto: "Reflete debates do século II entre diferentes grupos cristãos sobre autoridade espiritual e visões interiores.",
-                sentido: "Destaca o papel de encorajamento atribuído a Maria Madalena entre os discípulos.",
-                essencia: "Documenta as discussões teológicas do século II sobre espiritualidade e liderança.",
-                o_que_nao_diz: "Por ter sido escrito no século II em ambiente gnóstico, não é um registro histórico contemporâneo de Jesus."
+                referencia: "Martírio de Policarpo 9",
+                texto: "9.1 Quando Policarpo entrou no estádio, ouviu-se uma voz do céu: 'Sê forte e age como homem, Policarpo!'<br>9.3 O procônsul insistiu: 'Jura e eu te soltarei; amaldiçoa o Cristo.' E Policarpo respondeu: 'Há oitenta e seis anos sirvo a ele, e ele nunca me fez mal algum; como poderei blasfemar contra o meu Rei que me salvou?'",
+                contexto: "É um dos mais antigos relatos detalhados de um martírio cristão fora do Novo Testamento.",
+                sentido: "Mostra a gratidão e a firmeza de um cristão idoso que reconhece a fidelidade de Cristo ao longo de toda a vida.",
+                essencia: "A memória da fidelidade de Deus no passado sustenta a coragem no presente.",
+                o_que_nao_diz: "Não pertence ao cânon bíblico e contém elementos devocionais próprios da narrativa martirológica do século II."
             }
         }
     },
-    "evangelho-nicodemos": {
-        titulo: "Evangelho de Nicodemos",
-        subtitulo: "Relato Dramático do Julgamento de Jesus e da Descida ao Hades",
-        resumo: "Obra muito lida na Antiguidade que expande o julgamento de Jesus diante de Pôncio Pilatos com testemunhos daqueles que foram curados por Jesus.",
+    "carta-diogneto": {
+        titulo: "Carta a Diogneto",
+        subtitulo: "A Identidade dos Cristãos no Mundo e a Graça de Deus",
+        resumo: "Texto apologético cristão antigo que explica quem é o Deus dos cristãos, como eles vivem na sociedade e como a graça divina transforma a vida humana.",
         autor: "Autor cristão anônimo",
-        data: "Séculos IV a V d.C.",
-        tema: "A inocência de Jesus proclamada diante de Roma e a vitória sobre a morte",
-        classificacao: "Apócrifo tardio do Novo Testamento; fora de todos os cânones.",
-        versiculoChave: "Os que foram curados por ele levantaram-se diante do tribunal para dar testemunho da verdade. (Atos de Pilatos 6)",
+        data: "Século II d.C.",
+        tema: "Presença dos cristãos no mundo, contraste com a idolatria e a graça salvadora de Deus",
+        classificacao: "Escrito apologético cristão antigo; fora de todos os cânones bíblicos.",
+        versiculoChave: "O que a alma é no corpo, isso são os cristãos no mundo. (Carta a Diogneto 6:1)",
         estrutura: [
-            "Atos de Pilatos: testemunhos no julgamento e crucificação (Caps. 1-16)",
-            "Descida de Cristo ao Hades e libertação dos justos antigos (Caps. 17-27)"
+            "Crítica à idolatria e à superstição (Caps. 1-4)",
+            "O modo de viver dos cristãos no mundo (Caps. 5-6)",
+            "A manifestação de Deus, a graça e o conhecimento verdadeiro (Caps. 7-10)"
         ],
         capitulos: {
-            "6": {
-                referencia: "Atos de Pilatos 6",
-                texto: "6.1 Um homem chamado Nicodemos apresentou-se diante do governador e disse: 'Peço-te, misericordioso governador, permite-me dizer algumas palavras: este homem realiza muitos sinais gloriosos que ninguém jamais fez.'<br>6.2 E levantaram-se outros que haviam sido curados da paralisia e da cegueira, dizendo: 'Nós estávamos enfermos e ele nos restaurou pela sua palavra.'",
-                contexto: "Criado para defender a inocência de Jesus perante o mundo romano e inspirar a devoção popular.",
-                sentido: "Reúne em forma teatral os testemunhos de cura narrados nos Evangelhos canônicos.",
-                essencia: "Mostra como os cristãos dos séculos IV e V recontavam a Paixão de Cristo para instrução popular.",
-                o_que_nao_diz: "Não são atas oficiais do arquivo imperial romano, mas uma composição literária cristã posterior."
-            }
-        }
-    },
-    "evangelho-infancia-tome": {
-        titulo: "Evangelho da Infância de Tomé",
-        subtitulo: "Relatos Populares sobre a Meninice de Jesus",
-        resumo: "Narrativa apócrifa do século II que tenta preencher o silêncio dos Evangelhos sobre a infância de Jesus entre os 5 e os 12 anos.",
-        autor: "Autor anônimo do século II",
-        data: "Final do século II d.C.",
-        tema: "Histórias populares imaginando milagres de Jesus na infância",
-        classificacao: "Apócrifo do Novo Testamento; rejeitado pelos Pais da Igreja.",
-        versiculoChave: "E todos os que viam os sinais maravilhavam-se com a sabedoria do menino. (Infância de Tomé 19)",
-        estrutura: [
-            "Episódios da meninice de Jesus em Nazaré (Caps. 1-18)",
-            "Relato paralelo de Jesus aos doze anos no Templo (Cap. 19)"
-        ],
-        capitulos: {
-            "2": {
-                referencia: "Infância de Tomé 2",
-                texto: "2.1 Tendo este menino Jesus cinco anos de idade, brincava junto ao vau de um riacho e juntava as águas correntes em pequenas poças. Fez barro mole e moldou doze pardais.<br>2.4 Quando repreendido por fazer isso no dia de sábado, Jesus bateu palmas e gritou aos pardais: 'Ide!' E os pardais abriram asas e voaram gorjeando.",
-                contexto: "No século II, havia grande curiosidade popular sobre o que Jesus fazia antes de iniciar seu ministério aos 30 anos.",
-                sentido: "Serve como exemplo claro de por que os primeiros cristãos distinguiram os 4 Evangelhos históricos das lendas populares.",
-                essencia: "Ajuda a valorizar a autenticidade e o equilíbrio dos Evangelhos canônicos (onde o primeiro milagre público ocorre em Caná, João 2:11).",
-                o_que_nao_diz: "Contradiz diretamente João 2:11, que afirma que transformar água em vinho em Caná foi o princípio dos sinais de Jesus."
-            }
-        }
-    },
-    "didaque": {
-        titulo: "Didaquê",
-        subtitulo: "O Mais Antigo Manual de Vida Cristã, Batismo e Ceia",
-        resumo: "Documento do final do século I ou início do século II que mostra como as primeiras comunidades cristãs instruíam novos convertidos e praticavam o batismo e a Ceia.",
-        autor: "Comunidade cristã primitiva",
-        data: "Final do século I d.C.",
-        tema: "Os dois caminhos (vida e morte), batismo, oração do Pai Nosso e Ceia comunitária",
-        classificacao: "Escrito dos Pais Apostólicos; não pertence ao Novo Testamento, mas é um dos textos históricos mais respeitados por todas as tradições cristãs.",
-        versiculoChave: "Há dois caminhos: um da vida e um da morte; e grande é a diferença entre os dois caminhos. (Didaquê 1:1)",
-        estrutura: [
-            "Instrução moral dos Dois Caminhos (Caps. 1-6)",
-            "Orientações sobre o Batismo, o Jejum e a Oração (Caps. 7-8)",
-            "Orações da Ceia (Eucaristia) e ordem da comunidade (Caps. 9-16)"
-        ],
-        capitulos: {
-            "1": {
-                referencia: "Didaquê 1",
-                texto: "1.1 Há dois caminhos: um da vida e um da morte; e grande é a diferença entre os dois caminhos.<br>1.2 O caminho da vida é este: primeiro, amarás a Deus que te criou; segundo, amarás o teu próximo como a ti mesmo; e tudo o que não queres que te façam, também não o faças a outro.",
-                contexto: "Redescoberto em 1873 em Constantinopla, é uma janela direta para a prática cotidiana da Igreja logo após a geração dos apóstolos.",
-                sentido: "Resume o ensino do Sermão do Monte como guia prático para novos discípulos.",
-                essencia: "A fé cristã primitiva era ensinada como um caminho diário de amor a Deus e ao próximo.",
-                o_que_nao_diz: "Embora extremamente antigo e valioso historicamente, a própria Igreja antiga o classificou como leitura de instrução, e não como Escritura canônica."
-            },
-            "7": {
-                referencia: "Didaquê 7",
-                texto: "7.1 Quanto ao batismo, batizai assim: depois de terdes ensinado todas estas coisas, batizai em nome do Pai, e do Filho, e do Espírito Santo, em água corrente.<br>7.2 Se não tiveres água corrente, batiza em outra água; se não puderes em água fria, faze-o em água morna.<br>7.3 Se não tiveres nem uma nem outra, derrama água três vezes sobre a cabeça, em nome do Pai, e do Filho, e do Espírito Santo.",
-                contexto: "Demonstra a simplicidade e a flexibilidade pastoral das primeiras comunidades cristãs.",
-                sentido: "Mostra que o essencial no batismo cristão primitivo era a fé ensinada e o nome trinitário, adaptando-se às condições locais de água.",
-                essencia: "Na Igreja primitiva, a essência espiritual estava acima de formalismos rígidos.",
-                o_que_nao_diz: "É um manual comunitário histórico do século I/II, não um mandamento canônico adicional."
-            }
-        }
-    },
-    "pastor-hermas": {
-        titulo: "O Pastor de Hermas",
-        subtitulo: "Visões, Mandamentos e Parábolas sobre Arrependimento e Santidade",
-        resumo: "Obra cristã escrita em Roma no século II, muito lida nas igrejas antigas como exortação moral à conversão sincera e à pureza de coração.",
-        autor: "Hermas (cristão de Roma)",
-        data: "Início a meados do século II d.C.",
-        tema: "Arrependimento, vigilância espiritual e a construção da Igreja",
-        classificacao: "Escrito dos Pais Apostólicos; altamente estimado nos séculos II-IV, mas não incluído no cânon do Novo Testamento.",
-        versiculoChave: "Antes de tudo, crê que há um só Deus, que criou e ordenou todas as coisas, trazendo-as do nada à existência. (Pastor de Hermas, Mandamento 1:1)",
-        estrutura: [
-            "Cinco Visões sobre a Igreja e a tribulação (Visões 1-5)",
-            "Doze Mandamentos sobre fé, verdade, paciência e autocontrole (Mandamentos 1-12)",
-            "Dez Parábolas sobre a vida cristã (Parábolas 1-10)"
-        ],
-        capitulos: {
-            "1": {
-                referencia: "Pastor de Hermas — Mandamento 1",
-                texto: "1.1 Antes de tudo, crê que há um só Deus, que criou e ordenou todas as coisas, trazendo-as do nada à existência, e que tudo contém, sendo ele mesmo incontido.<br>1.2 Crê, portanto, nele e teme-o; e, temendo-o, pratica o domínio próprio. Guarda estas coisas e lança longe de ti toda maldade, revestindo-te de toda virtude da justiça.",
-                contexto: "Escrito para encorajar os cristãos em Roma a viverem com integridade em meio às pressões sociais e perseguições.",
-                sentido: "Liga a fé no Deus Criador diretamente à prática do autocontrole e ao abandono do mal.",
-                essencia: "Crer em Deus significa revestir-se de virtude e domínio próprio no dia a dia.",
-                o_que_nao_diz: "O Cânon Muratoriano (século II) já esclarecia que O Pastor de Hermas deveria ser lido para edificação, mas não em público como Escritura apostólica."
-            }
-        }
-    },
-    "1clemente": {
-        titulo: "1 Clemente",
-        subtitulo: "Apelo à Paz, Humildade e Unidade na Igreja de Corinto",
-        resumo: "Carta enviada pela igreja de Roma à igreja de Corinto por volta do ano 96 d.C., exortando os crentes a abandonarem divisões internas.",
-        autor: "Clemente de Roma",
-        data: "Cerca de 96 d.C.",
-        tema: "Unidade cristã, humildade, ordem na comunidade e amor fraterno",
-        classificacao: "Escrito dos Pais Apostólicos; não pertence ao Novo Testamento, mas é um dos documentos históricos mais importantes do século I.",
-        versiculoChave: "O amor tudo suporta, tudo sofre com paciência; nada há de mesquinho nem de arrogante no amor. (1 Clemente 49:5)",
-        estrutura: [
-            "Elogio à antiga fé de Corinto e lamento pelas divisões atuais (Caps. 1-6)",
-            "Exemplos bíblicos de arrependimento, fé e humildade (Caps. 7-36)",
-            "Exortação à ordem, ao amor e à reconciliação (Caps. 37-65)"
-        ],
-        capitulos: {
-            "49": {
-                referencia: "1 Clemente 49",
-                texto: "49.1 Quem possui o amor em Cristo cumpra os mandamentos de Cristo.<br>49.4 O amor nos une a Deus; o amor cobre uma multidão de pecados; o amor tudo suporta, tudo sofre com paciência.<br>49.5 Nada há de mesquinho no amor, nada de arrogante; o amor não provoca divisões, o amor não se rebela, o amor faz tudo em concórdia.",
-                contexto: "Cerca de 40 anos após as cartas de Paulo aos Coríntios, novos conflitos haviam surgido naquela comunidade.",
-                sentido: "Retoma o espírito de 1 Coríntios 13 para lembrar que o amor é o único caminho para curar divisões na igreja.",
-                essencia: "Onde há amor genuíno, não há espaço para arrogância nem divisões.",
-                o_que_nao_diz: "Embora escrita contemporaneamente ao livro de Apocalipse, nunca foi considerada Escritura inspirada pelo próprio Clemente."
+            "5": {
+                referencia: "Carta a Diogneto 5",
+                texto: "5.1 Os cristãos não se distinguem dos demais homens nem pela terra, nem pela língua, nem pelos costumes.<br>5.4 Habitando em cidades gregas e bárbaras, conforme a sorte de cada um, e seguindo os usos locais no vestir, no alimento e no restante da vida, mostram a admirável e paradoxal constituição da sua cidadania.",
+                contexto: "Responde às dúvidas de um interlocutor culto (Diogneto) sobre a fé e o estilo de vida cristão no Império Romano.",
+                sentido: "Expressa de modo marcante a tensão saudável de viver na sociedade sem se corromper nem se isolar em ódio.",
+                essencia: "Os cristãos vivem no mundo com cidadania comum, mas orientados por uma esperança e um amor que vêm de Deus.",
+                o_que_nao_diz: "Não integra o cânon bíblico e o manuscrito conhecido está incompleto no final."
             }
         }
     }
