@@ -722,7 +722,7 @@ window.BANCO_APOCRIFOS = {
             }
         }
     },
-    "evangelho-felipe": {
+    "evangelho-filipe": {
         titulo: "Evangelho de Filipe",
         subtitulo: "Reflexões Simbólicas e Sacramentais de Tendência Gnóstica",
         resumo: "Coleção de sentenças e reflexões curtas achada em Nag Hammadi, utilizando imagens de casamento, luz e união espiritual.",
@@ -1211,6 +1211,156 @@ window.BANCO_APOCRIFOS = {
                 sentido: "Expressa de modo marcante a tensão saudável de viver na sociedade sem se corromper nem se isolar em ódio.",
                 essencia: "Os cristãos vivem no mundo com cidadania comum, mas orientados por uma esperança e um amor que vêm de Deus.",
                 o_que_nao_diz: "Não integra o cânon bíblico e o manuscrito conhecido está incompleto no final."
+            }
+        }
+    },
+    "evangelho-tome": {
+        titulo: "Evangelho de Tomé",
+        subtitulo: "Coletânea de 114 Ditos Atribuídos a Jesus em Nag Hammadi",
+        resumo: "Texto apócrifo preservado em códice copta de Nag Hammadi que reúne 114 ditos (logia) atribuídos a Jesus, sem narrativa histórica da paixão ou ressurreição.",
+        autor: "Tradição gnóstica/sapiencial antiga (atribuído a Dídimo Judas Tomé)",
+        data: "Séculos II d.C. (com tradições anteriores)",
+        tema: "Busca espiritual, conhecimento oculto, reinado de Deus e contraste com a fé apostólica",
+        classificacao: "Apócrifo do Novo Testamento; fora de todos os cânones bíblicos.",
+        versiculoChave: "Aquele que busca não deve parar de buscar até encontrar; e quando encontrar, ficará perturbado. (Evangelho de Tomé, dito 2)",
+        estrutura: [
+            "Prólogo e ditos iniciais sobre busca e discernimento (Ditos 1-20)",
+            "Parábolas, comparações e diálogos sobre o Reino e a imagem (Ditos 21-75)",
+            "Ditos finais sobre discipulado, mundo e espírito (Ditos 76-114)"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Evangelho de Tomé 1",
+                texto: "1.1 Estas são as palavras secretas que Jesus, o vivente, falou e que Dídimo Judas Tomé escreveu.<br>1.2 E ele disse: 'Aquele que encontrar a interpretação destas palavras não provará a morte.'",
+                contexto: "Abre o manuscrito copta descoberto em Nag Hammadi (Egito) em 1945, apresentando o texto como um conjunto de palavras ocultas transmitidas a Tomé.",
+                sentido: "Enfatiza o acesso a um saber interpretativo interior em vez de um relato histórico da vida, morte e ressurreição de Jesus.",
+                essencia: "A abordagem de Tomé difere dos Evangelhos canônicos por focar em ditos isolados e chave interpretativa mística/gnóstica.",
+                o_que_nao_diz: "Não é um relato biográfico do ministério de Jesus nem possui autoridade canônica."
+            }
+        }
+    },
+    "proto-evangelho-tiago": {
+        titulo: "Proto-Evangelho de Tiago",
+        subtitulo: "Narrativa da Infância de Maria e do Nascimento de Jesus",
+        resumo: "Escrito apócrifo do século II que narra a história de Joaquim e Ana, a apresentação de Maria no Templo, seu casamento com José e o nascimento de Jesus.",
+        autor: "Autor cristão antigo anônimo (atribuído a Tiago, irmão do Senhor)",
+        data: "Meados do século II d.C.",
+        tema: "Pureza de Maria, fidelidade em oração e preparação para o nascimento do Messias",
+        classificacao: "Apócrifo do Novo Testamento; fora do cânon bíblico, mas influente na piedade e iconografia cristãs posteriores.",
+        versiculoChave: "E o anjo do Senhor desceu até ela e disse: 'Não temas, Maria, pois achaste graça diante do Senhor de todas as coisas.' (Proto-Evangelho de Tiago 11)",
+        estrutura: [
+            "A oração de Ana e Joaquim e o nascimento e consagração de Maria (Caps. 1-7)",
+            "A escolha de José e o anúncio do nascimento de Jesus (Caps. 8-16)",
+            "O nascimento de Jesus e os sinais da natividade (Caps. 17-25)"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Proto-Evangelho de Tiago 1",
+                texto: "1.1 Nos relatos dos doze tribos de Israel estava Joaquim, um homem muito rico, e ele trazia suas ofertas em dobro ao Senhor.<br>1.2 E ele dizia: 'Haverá uma porção para todo o meu povo, e para a minha reparação haverá uma oferta de perdão para o Senhor.'",
+                contexto: "Preenche lacunas que os Evangelhos canônicos de Mateus e Lucas deixam sobre os pais de Maria e seus primeiros anos.",
+                sentido: "Ilustra como a tradição cristã do século II desenvolveu relatos devocionais sobre a origem de Maria.",
+                essencia: "O texto reflete tradições eclesiásticas antigas sobre a infância de Maria, sem substituir os relatos canônicos.",
+                o_que_nao_diz: "Não integra o cânon do Novo Testamento e apresenta detalhes geográficos e cerimoniais não históricos."
+            }
+        }
+    },
+    "evangelho-pedro": {
+        titulo: "Evangelho de Pedro",
+        subtitulo: "Relato Fragmentário da Paixão e Ressurreição",
+        resumo: "Fragmento apócrifo preservado em manuscrito de Acmim (Egito) que relata o julgamento, a crucificação, a guarda do sepulcro e a ressurreição de Jesus.",
+        autor: "Autor cristão antigo anônimo (associado a Pedro)",
+        data: "Século II d.C.",
+        tema: "A paixão de Cristo, a guarda do túmulo e a manifestação da ressurreição",
+        classificacao: "Apócrifo do Novo Testamento (fragmentário); fora de todos os cânones.",
+        versiculoChave: "Mas ele não sentiu dor. (Evangelho de Pedro 4:10 — trecho debatido entre estudiosos)",
+        estrutura: [
+            "O julgamento e a crucificação de Jesus (Fragmento inicial)",
+            "A guarda do sepulcro pelos soldados e anciãos",
+            "A abertura do túmulo e o anúncio da ressurreição às mulheres"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Evangelho de Pedro 1",
+                texto: "1.1 Mas nenhum dos judeus lavou as mãos, nem Herodes, nem qualquer um dos juízes; e como não quiseram lavar, Pilatos levantou-se.<br>1.2 E então Herodes, o rei, ordenou que o Senhor fosse conduzido, dizendo-lhes: 'Tudo o que vos ordenei que lhe façais, fazei-o.'",
+                contexto: "Conhecido por referências antigas (como Serapião de Antioquia) e por um fragmento achado no século XIX, apresenta releitura própria da paixão.",
+                sentido: "Mostra como narrativas apócrifas reelaboraram episódios da paixão com ênfases apologéticas e dramáticas próprias.",
+                essencia: "A leitura comparada com os Evangelhos canônicos evidencia a diferença entre o testemunho apostólico e elaborações posteriores.",
+                o_que_nao_diz: "Não é um Evangelho canônico nem possui autoridade histórica equivalente aos quatro Evangelhos."
+            }
+        }
+    },
+   "evangelho-maria-madalena": {
+        titulo: "Evangelho de Maria Madalena",
+        subtitulo: "Diálogo Pós-Ressurreição e Ascensão da Alma em Fragmentos Coptas",
+        resumo: "Texto apócrifo preservado em fragmentos coptas e gregos que apresenta um ensino de Jesus após a ressurreição, um relato de visão de Maria Madalena e a reação de discípulos.",
+        autor: "Autor cristão antigo anônimo (atribuído a Maria Madalena)",
+        data: "Século II d.C.",
+        tema: "Ensino pós-ressurreição, visão espiritual e tensão entre discípulos",
+        classificacao: "Apócrifo do Novo Testamento (fragmentário); fora de todos os cânones.",
+        versiculoChave: "Onde repousa o corpo? Respondeu o Salvador: 'Não repousa; a alma está no meio.' (Evangelho de Maria Madalena)",
+        estrutura: [
+            "Diálogo do Salvador com os discípulos sobre a matéria e o pecado (páginas iniciais)",
+            "O relato da visão de Maria Madalena sobre a ascensão da alma",
+            "A discussão entre André, Pedro e Levi sobre o ensino de Maria"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Evangelho de Maria Madalena (Fragmentos Iniciais)",
+                texto: "1.1 'Então o que é a matéria? Durará ela para sempre ou não?' O Salvador disse: 'Todas as naturezas, todas as formações, todas as criaturas estão em si mesmas e se dissolverão novamente em sua própria raiz.'<br>1.2 'Pois a natureza da matéria se dissolve apenas naquilo que pertence à sua natureza.'",
+                contexto: "Preservado de forma incompleta em manuscritos coptas (como o Códice de Berlim), reflete debates espirituais e gnósticos do século II.",
+                sentido: "Ilustra como certos círculos antigos atribuíam revelações particulares a Maria Madalena em contraste com a autoridade apostólica tradicional.",
+                essencia: "O texto sobrevive em fragmentos lacunares e expressa uma visão diferente da fé cristã histórica.",
+                o_que_nao_diz: "Não foi escrito por Maria Madalena nem integra o cânon do Novo Testamento."
+            }
+        }
+    },
+    "evangelho-nicodemos": {
+        titulo: "Evangelho de Nicodemos (Atos de Pilatos)",
+        subtitulo: "O Julgamento perante Pilatos e a Descida ao Hades",
+        resumo: "Obra apócrifa composta por duas partes principais: o relato do julgamento e ressurreição de Jesus perante Pilatos e a narrativa da descida de Cristo ao Hades.",
+        autor: "Compilador cristão antigo anônimo",
+        data: "Séculos IV a V d.C. (com tradições mais antigas)",
+        tema: "Testemunho sobre o julgamento de Jesus, vitória sobre a morte e libertação dos justos antigos",
+        classificacao: "Apócrifo do Novo Testamento; fora de todos os cânones bíblicos.",
+        versiculoChave: "Levantai, ó portas, as vossas cabeças, e levantai-vos, ó entradas eternas, porque entrará o Rei da glória! (Evangelho de Nicodemos / Salmo 24)",
+        estrutura: [
+            "O julgamento de Jesus diante de Pilatos e os testemunhos (Caps. 1-11)",
+            "A ressurreição, o relatório ao imperador e a transição (Caps. 12-16)",
+            "A descida de Cristo ao Hades e o diálogo com os patriarcas e profetas (Caps. 17-27)"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Evangelho de Nicodemos 1",
+                texto: "1.1 No décimo quinto ano do governo de Tibério César, imperador dos romanos, e de Herodes, rei da Galileia, no oitavo ano do seu reinado... Anás e Caifás, Somne, Datã, Gamaliel, Judas, Levi, Nephtali, Alexandre e Ciro vieram a Pilatos contra Jesus.",
+                contexto: "Expande os relatos canônicos do julgamento de Jesus e incorpora na segunda parte a tradição da descida ao Hades.",
+                sentido: "Mostra como a literatura cristã posterior ampliou cenas dos Evangelhos para responder a perguntas devocionais e apologéticas.",
+                essencia: "A obra reúne tradições antigas sobre a vitória de Cristo sobre a morte, sem equivaler ao testemunho canônico.",
+                o_que_nao_diz: "Não é um registro oficial romano nem integra o cânon do Novo Testamento."
+            }
+        }
+    },
+    "evangelho-infancia-tome": {
+        titulo: "Evangelho da Infância de Tomé",
+        subtitulo: "Relatos Apócrifos sobre a Infância de Jesus entre 5 e 12 Anos",
+        resumo: "Coleção de episódios apócrifos sobre a meninice de Jesus em Nazaré, incluindo sinais extraordinários, episódios com mestres e sua ida ao Templo aos doze anos.",
+        autor: "Autor cristão antigo anônimo (atribuído a Tomé, o israelita)",
+        data: "Século II d.C.",
+        tema: "A infância de Jesus, manifestação de poder e obediência na família",
+        classificacao: "Apócrifo do Novo Testamento; fora de todos os cânones bíblicos.",
+        versiculoChave: "E Jesus crescia em sabedoria, estatura e graça diante de Deus e dos homens. (Ecoando Lucas 2:52)",
+        estrutura: [
+            "Primeiros sinais da meninice de Jesus em Nazaré (Caps. 1-6)",
+            "Episódios de ensino, curas e conflitos com mestres locais (Caps. 7-16)",
+            "A visita ao Templo de Jerusalém aos doze anos e o encerramento (Caps. 17-19)"
+        ],
+        capitulos: {
+            "1": {
+                referencia: "Evangelho da Infância de Tomé 1",
+                texto: "1.1 Eu, Tomé, o israelita, achei necessário tornar conhecido a todos os irmãos dentre os gentios as grandes obras da infância que o nosso Senhor Jesus Cristo realizou quando habitou na cidade de Nazaré.",
+                contexto: "Surge para preencher o silêncio dos Evangelhos canônicos sobre os anos de infância de Jesus entre o retorno do Egito/Nazaré e o episódio aos doze anos.",
+                sentido: "Contrasta com a sobriedade de Lucas 2:40-52 ao apresentar prodígios e episódios dramáticos da meninice.",
+                essencia: "O texto reflete especulações narrativas antigas sobre a infância de Jesus, distantes do estilo sóbrio dos Evangelhos canônicos.",
+                o_que_nao_diz: "Não possui valor histórico primário nem integra o cânon do Novo Testamento."
             }
         }
     }
