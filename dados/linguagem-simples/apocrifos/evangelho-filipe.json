@@ -1,202 +1,956 @@
 {
   "1": {
     "referencia": "Evangelho de Filipe 1",
-    "texto": "1.1 O texto reúne ditos, comparações e reflexões sobre o conhecimento espiritual, a fé, o batismo e a renovação interior do ser humano.<br>1.2 Adverte que as palavras e nomes usados neste mundo costumam apontar para realidades maiores que exigem discernimento para serem compreendidas.",
-    "contexto": "Obra apócrifa copta encontrada em Nag Hammadi (Códice II, 3), formada por uma coletânea temática de sentenças, metáforas e ensinamentos ligados à corrente valentiniana dos séculos II–III d.C.",
-    "sentido": "Chama o leitor a olhar além das aparências superficiais e buscar entendimento profundo sem se perder em confusão de palavras.",
-    "essencia": "O verdadeiro discernimento busca compreender o sentido profundo da verdade além das aparências superficiais.",
-    "o_que_nao_diz": "Não integra o cânon bíblico; não é uma narrativa biográfica contínua do ministério de Jesus como os Evangelhos sinóticos ou João."
+    "texto": "1.1 Um hebreu faz outro hebreu, e tal pessoa é chamada de 'prosélito'.<br>1.2 Mas um prosélito não faz outro prosélito.<br>1.3 Alguns existem tal como são e fazem outros semelhantes a si, enquanto outros simplesmente existem.",
+    "contexto": "Primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi, datado geralmente do século II ou III d.C. em versão copta), abrindo a coletânea de reflexões teológicas e sacramentais de tradição valentiniana com uma analogia sobre geração espiritual, identidade de origem e transmissão de vida.",
+    "sentido": "Distingue aquele que possui a filiação espiritual autêntica e gera filhos espirituais ('hebreu') daquele que apenas aderiu externamente ('prosélito') sem capacidade de gerar nova vida em outros.",
+    "essencia": "Um hebreu gera outro hebreu, chamado prosélito, mas o prosélito não gera outro prosélito; assim há os que possuem vida capaz de reproduzir-se e os que apenas existem.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "2": {
     "referencia": "Evangelho de Filipe 2",
-    "texto": "2.1 Usa a imagem do cultivo da terra e da semente para mostrar que o crescimento espiritual acontece por etapas, exigindo cuidado, paciência e tempo.<br>2.2 Lembra que o fruto verdadeiro só amadurece quando a semente é nutrida e protegida contra o que sufoca.",
-    "contexto": "Retoma a metáfora agrícola conhecida das parábolas de Jesus (como Marcos 4) aplicada à maturação interior.",
-    "sentido": "Mostra que o amadurecimento espiritual não acontece do dia para a noite, mas requer constância e cuidado diário.",
-    "essencia": "Assim como a semente cresce com paciência e cuidado, a vida espiritual amadurece com constância e fidelidade.",
-    "o_que_nao_diz": "Adapta a imagem agrícola bíblica com ênfase própria da reflexão da obra."
+    "texto": "2.1 O escravo procura apenas ser libertado, mas não aspira à herança de seu senhor.<br>2.2 O filho, porém, não somente é filho, mas atribui a si mesmo a herança do Pai.",
+    "contexto": "Segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando continuidade ao tema da identidade espiritual iniciado na primeira sentença por meio do contraste jurídico e familiar entre a condição do escravo e a do filho legítimo.",
+    "sentido": "Opõe uma religiosidade servil, preocupada apenas com escapar da condenação ou do jugo ('ser libertado'), à maturidade da filiação espiritual plena, que reivindica e participa da própria natureza e herança do Pai.",
+    "essencia": "Enquanto o escravo busca somente a alforria sem aspirar aos bens do senhor, o filho legítimo não apenas goza da filiação, mas assume para si a própria herança do Pai.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "3": {
     "referencia": "Evangelho de Filipe 3",
-    "texto": "3.1 Destaca a diferença entre quem apenas ouve falar da verdade e quem a experimenta e vive na prática diária.<br>3.2 Afirma que o conhecimento que não transforma o coração e a conduta permanece incompleto.",
-    "contexto": "Ecoa a tensão bíblica entre ouvir e praticar a palavra (como em Tiago 1:22 e Mateus 7:24-27).",
-    "sentido": "Ensina que saber conceitos não basta se a vida e o caráter não forem transformados por eles.",
-    "essencia": "A verdade autêntica não se limita a palavras ou ideias: ela transforma o coração e se manifesta na vida.",
-    "o_que_nao_diz": "Reflete uma preocupação ética comum ao cristianismo antigo."
+    "texto": "3.1 Os que herdam os mortos estão eles próprios mortos e herdam os mortos.<br>3.2 Os que herdam o que é vivo estão vivos, e herdam tanto o que é vivo quanto o que é morto.<br>3.3 Os mortos nada herdam; pois como poderia aquele que está morto herdar?<br>3.4 Se o morto herdar o que é vivo, este não morrerá, mas o morto viverá ainda mais.",
+    "contexto": "Terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), aprofundando a metáfora da herança introduzida na sentença anterior ao distinguir a condição dos espiritual e ontologicamente 'mortos' da condição dos que possuem a vida divina e herdam o que é vivo.",
+    "sentido": "Ensina que a herança espiritual pressupõe afinidade de natureza: quem permanece na morte espiritual só recebe coisas perecíveis, ao passo que quem participa da vida verdadeira transforma até o que é mortal pela força da vida que recebeu.",
+    "essencia": "Quem herda o que está morto permanece morto e nada recebe de duradouro; quem herda o que é vivo vive e comunica vida até ao que estava morto.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "4": {
     "referencia": "Evangelho de Filipe 4",
-    "texto": "4.1 Reflete sobre a luz e as trevas, mostrando que onde a luz verdadeira entra, a escuridão perde o seu espaço e o medo se dissipa.<br>4.2 Exorta a caminhar na luz evitando esconder-se em enganos ou aparências.",
-    "contexto": "Retoma o simbolismo bíblico de luz e trevas (presente nos escritos joaninos e paulinos, como João 1:5 e Efésios 5:8).",
-    "sentido": "Convida à transparência, à clareza moral e à confiança na luz que revela o caminho reto.",
-    "essencia": "Onde a luz da verdade brilha, as trevas do engano e do medo se dissipam.",
-    "o_que_nao_diz": "Usa a oposição luz/trevas com nuances próprias da tradição da obra."
+    "texto": "4.1 Um gentio não morre, pois jamais viveu para que pudesse morrer.<br>4.2 Aquele que creu na verdade tornou-se vivo, e corre o risco de morrer, porque está vivo.",
+    "contexto": "Quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo a reflexão iniciada nas sentenças anteriores sobre a distinção ontológica entre morte espiritual, existência natural e a verdadeira vida recebida pela fé na verdade.",
+    "sentido": "Explica de modo paradoxal que somente quem despertou para a vida espiritual através do conhecimento da verdade conhece o risco real da queda ou da morte espiritual, enquanto quem nunca viveu espiritualmente permanece alheio a essa tensão.",
+    "essencia": "O gentio não morre porque nunca possuiu a verdadeira vida; aquele que creu na verdade tornou-se vivo e, por estar vivo, enfrenta o perigo de morrer.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "5": {
     "referencia": "Evangelho de Filipe 5",
-    "texto": "5.1 Aborda o valor da liberdade interior e adverte contra a escravidão das paixões, da inveja e do apego desordenado às coisas deste mundo.<br>5.2 Mostra que quem é livre no espírito não se deixa dominar por impulsos destrutivos.",
-    "contexto": "Ecoa o tema bíblico da liberdade espiritual diante da escravidão do pecado e das paixões (Gálatas 5:1; João 8:36).",
-    "sentido": "Aponta para a liberdade interior de quem não é escravo de desejos ou temores passageiros.",
-    "essencia": "A verdadeira liberdade liberta o coração da escravidão das paixões e do medo.",
-    "o_que_nao_diz": "Interpreta a liberdade em chave espiritual característica do texto."
+    "texto": "5.1 Desde o dia em que Cristo veio, o mundo foi criado, as cidades foram adornadas, o que estava morto foi removido.",
+    "contexto": "Quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), conectando a vinda reveladora de Cristo à renovação cósmica e à superação do estado de morte espiritual descrito nas sentenças anteriores.",
+    "sentido": "Afirma que a manifestação de Cristo inaugura uma nova criação espiritual e ordena o cosmos, dissipando o domínio da morte e conferindo sentido e beleza ao mundo.",
+    "essencia": "Com a vinda de Cristo, o mundo recebeu ordem e criação verdadeira, as cidades foram adornadas e o que estava morto foi eliminado.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "6": {
     "referencia": "Evangelho de Filipe 6",
-    "texto": "6.1 Compara diferentes tipos de pessoas e atitudes na comunidade, mostrando que o amor e a paciência edificam enquanto a rivalidade destrói.<br>6.2 Exorta a não desprezar quem está em processo de aprendizado ou recuperação.",
-    "contexto": "Aforismo comunitário sobre paciência mútua e prevenção contra divisões.",
-    "sentido": "Chama à paciência e ao cuidado com quem ainda está crescendo ou se levantando de quedas.",
-    "essencia": "O amor paciente edifica a comunidade, enquanto a rivalidade e o desprezo ferem os irmãos.",
-    "o_que_nao_diz": "Reflete debates internos sobre crescimento espiritual e comunhão."
+    "texto": "6.1 Quando éramos hebreus, éramos órfãos e tínhamos apenas nossa mãe; mas, quando nos tornamos cristãos, passamos a ter pai e mãe.",
+    "contexto": "Sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando o vocabulário identitário da primeira sentença ('hebreus') para contrastar a condição religiosa anterior à vinda de Cristo com a plenitude espiritual alcançada ao tornar-se cristão.",
+    "sentido": "Na simbolização teológica valentiniana, a condição de 'hebreu' com 'apenas mãe' refere-se a uma geração psíquica ou imperfeita sob a Sofia inferior ou a Lei, enquanto tornar-se 'cristão' confere a filiação espiritual completa pela união do Pai celestial e da Mãe espiritual (o Espírito Santo).",
+    "essencia": "Antes, como hebreus, éramos órfãos tendo apenas nossa mãe; ao nos tornarmos cristãos, passamos a possuir tanto pai quanto mãe.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "7": {
     "referencia": "Evangelho de Filipe 7",
-    "texto": "7.1 Reflete sobre o batismo e a purificação, ligando o mergulho na água ao desejo de abandonar a vida antiga e iniciar um caminho novo.<br>7.2 Lembra que o sinal exterior pede coerência de coração e renovação interior.",
-    "contexto": "Trata de práticas rituais da comunidade (batismo, unção e redenção) à luz da transformação espiritual.",
-    "sentido": "Mostra que o rito exterior só tem sentido pleno quando acompanhado de renovação interior sincera.",
-    "essencia": "O verdadeiro recomeço exige coração renovado e coerência entre o sinal exterior e a vida interior.",
-    "o_que_nao_diz": "Apresenta terminologia ritual própria do ambiente valentiniano."
+    "texto": "7.1 Aqueles que semeiam no inverno ceifam no verão.<br>7.2 O inverno é o mundo, e o verão é o outro éon.<br>7.3 Semeemos no mundo a fim de ceifar no verão.<br>7.4 Por isso, não nos convém orar no inverno.<br>7.5 O que segue ao inverno é o verão.<br>7.6 Mas, se alguém ceifa no inverno, não ceifará, antes arrancará pela raiz, porque tal obra não produzirá fruto; não apenas isso, mas também no sábado a sua colheita será infecunda.",
+    "contexto": "Sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), utilizando uma metáfora agrícola sazonal para distinguir o tempo presente da existência neste mundo ('inverno') da plenitude escatológica futura ('verão' ou 'outro éon').",
+    "sentido": "Exorta os crentes a realizar obras espirituais de semeadura durante a vida presente neste mundo para colherem seus frutos na eternidade, advertindo que tentar colher prematuramente ou semear fora do tempo devido resulta em esterilidade espiritual.",
+    "essencia": "O mundo presente é o inverno e o éon futuro é o verão; deve-se semear neste mundo para colher na eternidade, pois quem tenta ceifar antes do tempo arranca a planta pela raiz e nada colhe.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "8": {
     "referencia": "Evangelho de Filipe 8",
-    "texto": "8.1 Usa a imagem do alimento e da nutrição para explicar que a alma também precisa de alimento verdadeiro para permanecer forte e viva.<br>8.2 Adverte contra alimentar-se de palavras vazias ou contendas que enfraquecem o espírito.",
-    "contexto": "Ecoa a metáfora do alimento espiritual (como em João 6 e 1 Pedro 2:2).",
-    "sentido": "Convida a cuidar daquilo que nutre a mente e o coração no dia a dia.",
-    "essencia": "Assim como o corpo precisa de bom alimento, a alma se fortalece quando se nutre da verdade e da paz.",
-    "o_que_nao_diz": "Aplica a imagem alimentar de modo metafórico e sapiencial."
+    "texto": "8.1 Cristo veio para resgatar uns, salvar outros e redimir outros.<br>8.2 Resgatou os que eram estranhos e fê-los seus; e separou os que eram seus, os quais ele havia posto como penhor segundo a sua vontade.<br>8.3 Não apenas quando apareceu ele entregou a sua alma quando quis, mas desde o dia em que o mundo existiu ele entregou a sua alma.<br>8.4 Quando quis, veio primeiramente para tomá-la de volta, pois ela havia sido dada como penhor.<br>8.5 Ela havia caído sob o poder dos salteadores e fora levada cativa, mas ele a salvou.<br>8.6 Ele redimiu tanto os bons no mundo quanto os maus.",
+    "contexto": "Oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), expondo uma síntese cristológica e soteriológica sobre a tríplice ação de Cristo — resgatar, salvar e redimir — e sobre a entrega pré-cósmica e histórica de sua alma como penhor em favor daqueles que haviam caído sob o domínio dos poderes hostis ('salteadores').",
+    "sentido": "Apresenta a obra redentora de Cristo como um ato soberano e voluntário iniciado desde a fundação do mundo, pelo qual ele recupera o que lhe pertence, liberta os cativos das forças cósmicas e estende sua redenção a todos no mundo.",
+    "essencia": "Cristo veio resgatar os estranhos tornando-os seus, salvar os que estavam cativos sob o poder dos salteadores e redimir tanto bons quanto maus, recuperando a alma que entregara voluntariamente como penhor desde a origem do mundo.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "9": {
     "referencia": "Evangelho de Filipe 9",
-    "texto": "9.1 Fala sobre a união e a reconciliação do que estava dividido, apresentando a harmonia como sinal de restauração espiritual.<br>9.2 Exorta a buscar a unidade em vez de alimentar separações e hostilidades.",
-    "contexto": "Retoma o tema da reunificação/reconciliação, muito presente na teologia valentiniana e nas cartas do Novo Testamento.",
-    "sentido": "Valoriza a paz e a união reconciliada diante das fragmentações humanas.",
-    "essencia": "Buscar a reconciliação e a unidade cura divisões e restaura a paz.",
-    "o_que_nao_diz": "Usa a linguagem da 'câmara nupcial' ou união mística típica do texto, sem equivalência literal com os Evangelhos canônicos."
+    "texto": "9.1 Luz e trevas, vida e morte, direita e esquerda são irmãos uns dos outros; é impossível separá-los uns dos outros.<br>9.2 Por isso, nem os bons são bons, nem os maus são maus, nem a vida é vida, nem a morte é morte.<br>9.3 Por essa razão, cada um se dissolverá em sua origem desde o princípio.<br>9.4 Mas aqueles que estão exaltados acima do mundo são indissolúveis e eternos.",
+    "contexto": "Nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando sequência direta à menção final da sentença anterior ('os bons no mundo e os maus') para desenvolver uma reflexão metafísica sobre a interdependência dos pares de opostos no mundo material.",
+    "sentido": "Ensina que as categorias duais deste mundo (luz e trevas, vida e morte, bem e mal) são relativas, interdependentes e destinadas à dissolução, enquanto somente a realidade transcendente acima do mundo permanece eterna e indissolúvel.",
+    "essencia": "No mundo presente, pares opostos como luz e trevas, vida e morte, bem e mal são inseparáveis e relativos, dissolvendo-se em sua origem; apenas os que se elevam acima do mundo são eternos e indissolúveis.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "10": {
     "referencia": "Evangelho de Filipe 10",
-    "texto": "10.1 Menciona a proximidade e a intimidade espiritual no seguimento de Cristo, destacando a importância de permanecer fiel ao mestre e ao ensino.<br>10.2 Lembra que o discípulo aprende convivendo e guardando a palavra recebida.",
-    "contexto": "Retoma o papel dos discípulos e o vínculo de confiança com o mestre.",
-    "sentido": "Mostra que o discipulado autêntico se constrói na fidelidade contínua e na escuta atenta.",
-    "essencia": "Permanecer fiel ao ensino e caminhar com humildade fortalece o discipulado verdadeiro.",
-    "o_que_nao_diz": "Trata-se de reflexão tardia e não de crônica histórica do grupo dos doze."
+    "texto": "10.1 Os nomes dados às coisas do mundo contêm um grande engano, pois desviam o pensamento daquilo que é firme para aquilo que não é firme.<br>10.2 Assim, aquele que ouve a palavra 'Deus' não percebe o que é firme, mas percebe o que não é firme; o mesmo acontece com 'Pai', 'Filho', 'Espírito Santo', 'Vida', 'Luz', 'Ressurreição', 'Igreja' e todas as demais palavras: não se percebe o que é firme, mas percebe-se o que não é firme, a menos que se tenha conhecido o que é firme.<br>10.3 Os nomes ouvidos existem no mundo para enganar; se estivessem no Éon, jamais seriam pronunciados como nomes no mundo, nem seriam postos entre as coisas mundanas.<br>10.4 Eles têm um fim no Éon.",
+    "contexto": "Décima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), inaugurando uma das reflexões mais conhecidas da obra sobre a filosofia da linguagem religiosa e a ambiguidade dos nomes sagrados quando pronunciados dentro do mundo material.",
+    "sentido": "Adverte que termos religiosos fundamentais ('Deus', 'Pai', 'Filho', 'Espírito Santo', 'Ressurreição', 'Igreja') são interpretados de modo ilusório pela mente presa às realidades mundanas, só revelando seu sentido verdadeiro e estável àquele que já alcançou o conhecimento da realidade eterna ('o Éon').",
+    "essencia": "Os nomes sagrados pronunciados neste mundo induzem ao engano quando compreendidos segundo categorias terrenas, pois só revelam a realidade firme e eterna a quem já conheceu o que pertence ao Éon.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "11": {
     "referencia": "Evangelho de Filipe 11",
-    "texto": "11.1 Reflete sobre a palavra pronunciada e o silêncio: diz que uma palavra pode ferir ou curar, e que saber calar ou falar na hora certa é sinal de sabedoria.<br>11.2 Exorta a usar a fala para edificar e consolar em vez de ferir.",
-    "contexto": "Próximo à sabedoria bíblica sobre o poder da língua (Provérbios 18:21; Tiago 3).",
-    "sentido": "Chama à responsabilidade sobre cada palavra dita, buscando curar e edificar.",
-    "essencia": "As palavras têm peso: use-as para curar, consolar e edificar, evitando ferir.",
-    "o_que_nao_diz": "Aforismo ético de alcance amplo."
+    "texto": "11.1 Há um único nome que não é pronunciado no mundo: o nome que o Pai deu ao Filho; ele está acima de todos — esse é o nome do Pai.<br>11.2 Pois o Filho não se tornaria Pai se não se revestisse do nome do Pai.<br>11.3 Aqueles que possuem esse nome o conhecem, mas não falam dele.<br>11.4 Aqueles, porém, que não o possuem não o conhecem.",
+    "contexto": "Décima primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando sequência direta à reflexão da sentença anterior sobre a insuficiência dos nomes pronunciados no mundo para revelar o nome inefável dado pelo Pai ao Filho.",
+    "sentido": "Distinguir entre os títulos exteriores audíveis no mundo e o Nome oculto do Pai com o qual o Filho é revestido e compartilhado interiormente com os iniciados, que o conhecem pela experiência espiritual sem reduzi-lo à linguagem comum.",
+    "essencia": "Existe um único nome impronunciável no mundo, concedido pelo Pai ao Filho, pelo qual o Filho assume a identidade paterna; apenas os que participam desse nome o conhecem interiormente sem divulgá-lo.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "12": {
     "referencia": "Evangelho de Filipe 12",
-    "texto": "12.1 Compara o artesão que trabalha com dedicação à obra bem feita, lembrando que a qualidade e a intenção se revelam no resultado final.<br>12.2 Mostra que o cuidado na obra diária reflete o caráter de quem a realiza.",
-    "contexto": "Metáfora artesanal comum na literatura antiga para falar de formação e integridade.",
-    "sentido": "Ensina que o cuidado e a dedicação naquilo que fazemos revelam o valor da nossa entrega.",
-    "essencia": "A dedicação sincera e o cuidado no trabalho diário mostram integridade e amor pelo que se faz.",
-    "o_que_nao_diz": "Ilustração prática sem paralelo narrativo específico."
+    "texto": "12.1 Contudo, por nossa causa, a verdade produziu nomes no mundo, porque não é possível ensiná-la sem os nomes.<br>12.2 A verdade é uma só, e ela é múltipla; e isso por nossa causa, para ensinar-nos este único princípio no amor por meio de muitos.",
+    "contexto": "Décima segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), concluindo a tríade sobre a linguagem religiosa iniciada nas sentenças 10 e 11 ao explicar a necessidade pedagógica e salvífica pela qual a Verdade una se manifesta na multiplicidade dos nomes humanos.",
+    "sentido": "Equilibra a crítica anterior aos nomes mundanos mostrando que a multiplicidade das palavras, imagens e sacramentos é uma concessão amorosa da Verdade una, adaptada à limitação humana para conduzir os discípulos do múltiplo ao Uno.",
+    "essencia": "A Verdade, sendo una, manifestou-se por meio de muitos nomes no mundo por amor a nós, pois não poderia ser ensinada aos seres humanos sem recorrer à multiplicidade das palavras.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "13": {
     "referencia": "Evangelho de Filipe 13",
-    "texto": "13.1 Fala sobre a morte e a ressurreição em chave espiritual e escatológica, afirmando que a vida nova supera a morte e o medo do fim.<br>13.2 Exorta a viver com esperança firme na promessa de vida.",
-    "contexto": "Reflete o tema da ressurreição, debatido intensamente nas comunidades cristãs dos séculos II–III.",
-    "sentido": "Oferece esperança diante da mortalidade apontando para a vitória da vida sobre a morte.",
-    "essencia": "A esperança da vida nova em Deus vence o medo da morte e sustenta o coração.",
-    "o_que_nao_diz": "Em alguns trechos gnósticos, a 'ressurreição' é interpretada de modo mais simbólico/espiritual do que na ressurreição corporal proclamada pelo Novo Testamento."
+    "texto": "13.1 Os arcontes quiseram enganar o homem, pois viram que ele tinha parentesco com os que são verdadeiramente bons.<br>13.2 Tomaram o nome dos bons e deram-no aos que não são bons, para enganá-lo por meio dos nomes e ligá-los aos que não são bons.<br>13.3 E depois, como se lhes fizessem um favor, fazem com que sejam afastados dos que não são bons e colocados entre os que são bons, os quais eles conheciam.<br>13.4 Pois queriam tomar o homem livre e torná-lo seu escravo para sempre.",
+    "contexto": "Décima terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo o tema da ambiguidade dos nomes iniciada nas sentenças 10 a 12 ao descrever a estratégia dos poderes cósmicos ('arcontes') para aprisionar a humanidade por meio da inversão semântica entre o bem e o mal.",
+    "sentido": "Explica na perspectiva gnóstica valentiniana como os governantes deste mundo manipulam a linguagem moral e religiosa — chamando de 'bom' o que não é bom — para escravizar o ser humano dotado de parentesco espiritual com o Bem verdadeiro.",
+    "essencia": "Percebendo o parentesco espiritual do ser humano com o bem verdadeiro, os arcontes invertem os nomes do bem e do mal para iludir o homem livre e mantê-lo escravizado sob seu domínio.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "14": {
     "referencia": "Evangelho de Filipe 14",
-    "texto": "14.1 Adverte contra o orgulho de quem acha que já sabe tudo e despreza os outros, lembrando que a humildade abre espaço para aprender mais.<br>14.2 Mostra que a arrogância cega o entendimento.",
-    "contexto": "Crítica à soberba intelectual que aparece também nas advertências paulinas (como 1 Coríntios 8:1-2).",
-    "sentido": "Combate a presunção de quem se sente superior aos demais pelo conhecimento.",
-    "essencia": "A humildade mantém a mente aberta e o coração acessível, enquanto o orgulho cega.",
-    "o_que_nao_diz": "Aforismo moral contra a arrogância."
+    "texto": "14.1 Existem poderes que dão ao homem, não querendo que ele seja salvo, a fim de que eles próprios venham a existir.<br>14.2 Pois, se o homem não for salvo, há sacrifícios [...] e animais eram oferecidos aos poderes.<br>14.3 Com efeito, os animais aos quais se ofereciam sacrifícios eram vivos; quando eram oferecidos, morriam.<br>14.4 Quanto ao homem, foi oferecido a Deus morto, e viveu.",
+    "contexto": "Décima quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo a reflexão iniciada na sentença 13 sobre a atuação dos poderes cósmicos ('arcontes' ou 'poderes') ao contrastar o sistema cultual de sacrifícios animais oferecidos a esses poderes com a oferta espiritual do ser humano ao Deus verdadeiro.",
+    "sentido": "Opõe a lógica sacrificial dos poderes deste mundo — que exigem oferendas vivas e as conduzem à morte para sustentar seu próprio domínio — à economia divina da salvação, na qual o ser humano espiritualmente morto é oferecido a Deus e recebe a vida verdadeira.",
+    "essencia": "Os poderes cósmicos concedem dádivas ao homem para impedir sua salvação e perpetuar os sacrifícios que os sustentam, nos quais animais vivos morrem ao serem imolados; ao contrário, o ser humano é oferecido morto a Deus e ganha a vida.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "15": {
     "referencia": "Evangelho de Filipe 15",
-    "texto": "15.1 Usa a imagem da veste e da renovação: trocar vestes velhas e manchadas por vestes limpas simboliza deixar para trás o que corrompe.<br>15.2 Chama a revestir-se de pureza, mansidão e verdade.",
-    "contexto": "Ecoa a metáfora bíblica de 'despir-se do velho homem' e 'revestir-se' de novas atitudes (Colossenses 3:9-14; Efésios 4:22-24).",
-    "sentido": "Ilustra de forma simples a necessidade de abandonar hábitos antigos destrutivos e assumir uma postura limpa.",
-    "essencia": "Deixar para trás o que mancha e revestir-se de pureza e verdade renova a caminhada.",
-    "o_que_nao_diz": "Usa a imagem da veste em sentido simbólico-moral."
+    "texto": "15.1 Antes, havia vasos de barro; mas, quando se tornaram vasos de vidro, foi então que o Senhor entrou neles.<br>15.2 Pois, se um vaso de barro se quebra, é feito de novo; mas, se um vaso de vidro se quebra, é difícil refazê-lo, pois tem de ser fundido de novo.",
+    "contexto": "Décima quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo a reflexão iniciada na sentença 14 sobre a transformação do ser humano pela ação divina ao recorrer à imagem dos vasos de barro e de vidro para descrever a vulnerabilidade e a renovação espiritual.",
+    "sentido": "Contrasta a fragilidade definitiva daquilo que se rompe no plano puramente material ('vaso de vidro') com a necessidade de uma regeneração profunda ou nova fusão quando há ruptura, mostrando que a presença do Senhor transforma a condição interior do recipiente humano.",
+    "essencia": "Antes havia vasos de barro, que podiam ser refeitos se quebrassem; quando se tornaram vasos de vidro, o Senhor entrou neles, embora a quebra do vidro exija ser fundido novamente.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "16": {
     "referencia": "Evangelho de Filipe 16",
-    "texto": "16.1 Destaca o valor da misericórdia e do perdão, lembrando que o coração endurecido fecha-se para a graça enquanto o coração compassivo acolhe.<br>16.2 Exorta a não guardar ressentimento duradouro.",
-    "contexto": "Retoma o tema do perdão e da compaixão central ao ensino cristão.",
-    "sentido": "Mostra que perdoar liberta o próprio coração da amargura e abre espaço para a paz.",
-    "essencia": "Perdoar e cultivar a compaixão liberta o coração do ressentimento e traz paz.",
-    "o_que_nao_diz": "Sentença de cunho ético e pastoral."
+    "texto": "16.1 A mula é rejeitada pelo rei por causa do burro, pois a mula é mais nobre do que o burro, e o rei a possui para seu próprio serviço; mas é o burro que é tratado com honra.",
+    "contexto": "Décima sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo o uso de imagens paradoxais e de inversão de status após a metáfora dos vasos de barro e de vidro ao contrastar a nobreza utilitária da mula com a honra recebida pelo burro.",
+    "sentido": "Ilustra como, na economia simbólica da obra, a posição exteriormente mais honrada ou visível nem sempre coincide com a função mais íntima ou nobre junto ao Rei, convidando o leitor a discernir além das aparências convencionais de prestígio.",
+    "essencia": "Ainda que a mula seja mais nobre e sirva ao próprio rei, é o burro quem recebe honra visível; assim, o valor real e a proximidade do serviço não se confundem com as honras aparentes.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "17": {
     "referencia": "Evangelho de Filipe 17",
-    "texto": "17.1 Reflete sobre a fé e o amor como forças que sustentam a caminhada quando o entendimento humano sozinho não alcança todas as respostas.<br>17.2 Afirma que o amor permanece e dá sentido ao que se faz.",
-    "contexto": "Ecoa a primazia do amor e da fé em 1 Coríntios 13.",
-    "sentido": "Mostra que o amor verdadeiro dá direção e sentido duradouro à vida e ao serviço.",
-    "essencia": "A fé confiante e o amor sincero sustentam a caminhada e dão sentido duradouro às nossas ações.",
-    "o_que_nao_diz": "Reflexão sapiencial sobre fé e amor."
+    "texto": "17.1 Quando entramos na casa, despimo-nos das roupas velhas e vestimos roupas novas; e assim passamos a ter roupas novas.",
+    "contexto": "Décima sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando continuidade às imagens de transformação e renovação espiritual das sentenças anteriores ao recorrer à metáfora da troca de vestes ao entrar na casa.",
+    "sentido": "Associa a entrada no âmbito da vida espiritual ou do mistério cristão ao ato de abandonar a condição antiga ('roupas velhas') e revestir-se de uma nova identidade ('roupas novas'), ecoando a simbologia batismal e de revestimento espiritual do cristianismo primitivo.",
+    "essencia": "Ao entrar na casa, deixam-se para trás as roupas velhas e vestem-se roupas novas, simbolizando a renovação interior e a nova condição de quem ingressa na vida espiritual.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "18": {
     "referencia": "Evangelho de Filipe 18",
-    "texto": "18.1 Fala sobre o fruto bom e a árvore: uma árvore boa dá frutos bons, e a qualidade da vida se revela no que ela produz ao redor.<br>18.2 Chama a cultivar raízes firmes na verdade e na bondade.",
-    "contexto": "Ecoa o dito de Jesus sobre a árvore e seus frutos em Mateus 7:17-20 e Lucas 6:43-45.",
-    "sentido": "Lembra que as atitudes cotidianas e o impacto sobre o próximo revelam o que está por dentro.",
-    "essencia": "Uma vida enraizada na verdade e na bondade produz frutos de paz e bem ao redor.",
-    "o_que_nao_diz": "Adapta o provérbio conhecido dos Evangelhos."
+    "texto": "18.1 Alguns temem ressuscitar nus; por isso querem ressuscitar na carne e não sabem que aqueles que vestem a carne são os que estão nus.<br>18.2 Aqueles que se despiram para não ficarem nus são os que não estão nus.<br>18.3 'Nem carne nem sangue podem herdar o Reino de Deus.'<br>18.4 Qual é a carne que não herdará? Aquela que trazemos sobre nós.<br>18.5 Mas qual é aquela que herdará? A carne de Jesus e o seu sangue.<br>18.6 Por isso ele disse: 'Quem não comer a minha carne e não beber o meu sangue não tem vida em si.'<br>18.7 Que significa isso? A sua carne é o Logos e o seu sangue é o Espírito Santo.<br>18.8 Aquele que recebeu estas coisas tem alimento, bebida e vestimenta.",
+    "contexto": "Décima oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando diretamente o simbolismo das vestes introduzido na sentença 17 para desenvolver uma teologia sacramental e eucarística da ressurreição em diálogo com 1 Coríntios 15.50 e João 6.53.",
+    "sentido": "Explica que a verdadeira vestimenta incorruptível não é o corpo físico perecível, mas o revestimento espiritual pela carne e sangue de Cristo — identificados respectivamente como o Logos (Palavra) e o Espírito Santo — recebidos na comunhão sacramental e na gnose.",
+    "essencia": "Aqueles que temem ressuscitar nus buscam revestir-se da carne mortal, sem perceber que verdadeira vestimenta e herança do Reino consistem em revestir-se da carne e do sangue de Jesus, que são o Logos e o Espírito Santo.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "19": {
     "referencia": "Evangelho de Filipe 19",
-    "texto": "19.1 Adverte contra a divisão entre irmãos e contra a murmuração que espalha desconfiança dentro da comunidade.<br>19.2 Exorta a buscar palavras e atitudes que promovam a paz e o respeito mútuo.",
-    "contexto": "Exortação à paz comunitária contra a fofoca e a divisão.",
-    "sentido": "Mostra o dano silencioso da murmuração e convida a construir confiança entre irmãos.",
-    "essencia": "Evite a murmuração e a divisão: promova a paz, a confiança e o respeito mútuo.",
-    "o_que_nao_diz": "Aforismo comunitário prático."
+    "texto": "19.1 Acredito que você me censurará pelo que digo, pois a carne não ressuscitará.<br>19.2 Mas agora se deve falar sobre isso: como é que os fariseus e os saduceus discutem entre si sobre a ressurreição?<br>19.3 Aqueles que dizem que primeiro morrerão e depois ressuscitarão estão enganados.<br>19.4 Se não receberem primeiro a ressurreição enquanto ainda vivem, ao morrerem nada receberão.<br>19.5 Assim também dizem acerca do batismo, dizendo: 'Grande é o batismo, pois, se as pessoas o receberem, viverão.'",
+    "contexto": "Décima nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando sequência direta ao debate sobre a ressurreição da carne iniciado na sentença 18 ao criticar a concepção puramente póstuma da ressurreição e vinculá-la à experiência sacramental presente do batismo.",
+    "sentido": "Ensina que a ressurreição espiritual não é meramente um evento biológico futuro após a morte física, mas uma realidade presente recebida em vida por meio dos sacramentos e do despertar espiritual, sem a qual a morte física nada confere por si só.",
+    "essencia": "Enganam-se os que pensam que primeiro morrem fisicamente para só depois ressuscitar; quem não experimenta a ressurreição espiritual enquanto ainda vive nada receberá após a morte.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "20": {
     "referencia": "Evangelho de Filipe 20",
-    "texto": "20.1 Reflete sobre o tempo e a oportunidade: saber aproveitar o tempo presente para fazer o bem evita arrependimentos tardios.<br>20.2 Convida à vigilância e à prontidão na prática da justiça.",
-    "contexto": "Ecoa o chamado bíblico a remir ou aproveitar bem o tempo (Efésios 5:16; Eclesiastes 3).",
-    "sentido": "Incentiva a não adiar o bem, o perdão e a fidelidade que podem ser vividos hoje.",
-    "essencia": "Não adie o bem nem o perdão: use o tempo presente com sabedoria e fidelidade.",
-    "o_que_nao_diz": "Exortação à prudência no uso do tempo."
+    "texto": "20.1 Jesus levou a todos às ocultas, pois não apareceu tal como era, mas apareceu de modo que pudesse ser visto.<br>20.2 Apareceu a todos eles: apareceu aos grandes como grande, apareceu aos pequenos como pequeno, apareceu aos anjos como anjo e aos homens como homem.<br>20.3 Por isso o seu Logos ocultou-se de todos.<br>20.4 Alguns, na verdade, viram-no julgando ver a si mesmos.<br>20.5 Mas, quando apareceu aos seus discípulos em glória sobre o monte, não era pequeno; tornou-se grande, mas tornou os discípulos grandes para que pudessem vê-lo grande.",
+    "contexto": "Vigésima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), desenvolvendo uma cristologia polimórfica característica da tradição valentiniana, na qual Cristo adapta sua manifestação visível à capacidade espiritual de cada observador e transforma os discípulos na Transfiguração para que possam contemplar sua grandeza.",
+    "sentido": "Explica que Cristo se revela proporcionalmente à estatura espiritual de cada pessoa e que a verdadeira visão de sua glória divina exige a elevação interior do próprio espectador, como ocorreu com os discípulos no monte.",
+    "essencia": "Jesus manifestou-se de forma oculta e adaptada à medida de cada um — grande aos grandes, pequeno aos pequenos, anjo aos anjos e homem aos homens — e, ao revelar sua glória no monte, tornou os discípulos grandes para que pudessem contemplar sua grandeza.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "21": {
     "referencia": "Evangelho de Filipe 21",
-    "texto": "21.1 Fala sobre a humildade de quem serve sem buscar aplausos ou destaque pessoal.<br>21.2 Mostra que o serviço discreto e sincero tem valor diante de Deus.",
-    "contexto": "Ecoa o ensino sobre humildade e serviço sem ostentação (Mateus 6:1-4; Lucas 14:11).",
-    "sentido": "Valoriza quem faz o bem em silêncio sem depender de reconhecimento público.",
-    "essencia": "Servir com humildade e sem vaidade tem valor verdadeiro diante de Deus.",
-    "o_que_nao_diz": "Sentença sobre humildade no serviço."
+    "texto": "21.1 Ele disse naquele dia, na ação de graças: 'Ó Tu que uniste a luz perfeita com o Espírito Santo, une também os anjos conosco, como imagens.'<br>21.2 Não desprezeis o Cordeiro, pois sem ele não é possível ver a porta.<br>21.3 Ninguém poderá aproximar-se do Rei se estiver nu.",
+    "contexto": "Vigésima primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando sequência direta à visão da glória de Cristo na sentença 20 ao registrar uma oração eucarística ('ação de graças') sobre a união mística entre os crentes ('imagens') e suas contrapartes celestiais ('anjos'), vinculando o Cordeiro e a vestimenta espiritual ao acesso à presença do Rei.",
+    "sentido": "Na teologia sacramental valentiniana, a eucaristia e a câmara nupcial realizam a união espiritual entre o iniciado terreno e seu anjo celestial, enquanto o Cordeiro (Cristo) abre a passagem e reveste o fiel para que possa apresentar-se dignamente diante do Pai ('o Rei').",
+    "essencia": "Na oração eucarística, pede-se que aquele que uniu a luz perfeita ao Espírito Santo una também os anjos aos fiéis; sem o Cordeiro não se vê a porta, e ninguém entra nu na presença do Rei.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "22": {
     "referencia": "Evangelho de Filipe 22",
-    "texto": "22.1 Aborda a firmeza diante das provações e contrariedades, lembrando que a paciência ajuda a atravessar momentos difíceis sem perder a direção.<br>22.2 Exorta a não desistir diante dos obstáculos.",
-    "contexto": "Chamado à perseverança ('hypomoné') comum na literatura antiga.",
-    "sentido": "Encoraja a manter a firmeza e a esperança quando surgem dificuldades no caminho.",
-    "essencia": "A paciência firme ajuda a atravessar as provações sem perder a fé nem a direção.",
-    "o_que_nao_diz": "Exortação à resistência espiritual."
+    "texto": "22.1 O homem celestial tem muitos mais filhos do que o homem terreno.<br>22.2 Se os filhos de Adão são muitos, embora morram, quanto mais os filhos do homem perfeito, os quais não morrem, mas são gerados continuamente!",
+    "contexto": "Vigésima segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo o contraste antropológico e soteriológico da obra ao opor a descendência mortal de Adão ('homem terreno') à descendência imortal do Cristo glorificado ('homem celestial' ou 'homem perfeito').",
+    "sentido": "Ensina que a fecundidade espiritual da nova humanidade inaugurada pelo Homem Perfeito supera infinitamente a geração biológica adâmica, pois produz filhos que participam da vida incorruptível e são continuamente gerados no Espírito.",
+    "essencia": "Assim como Adão gerou muitos filhos sujeitos à morte, o Homem Celestial e Perfeito gera uma multidão ainda maior de filhos que não morrem, mas são continuamente gerados para a vida eterna.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "23": {
     "referencia": "Evangelho de Filipe 23",
-    "texto": "23.1 Reflete sobre o encontro com a verdade que liberta do engano e traz paz interior duradoura.<br>23.2 Mostra que quem acolhe a verdade caminha com mais clareza e confiança.",
-    "contexto": "Ecoa João 8:32 sobre a verdade que traz liberdade e clareza.",
-    "sentido": "Aponta para a paz interior que nasce quando o coração abandona o engano e acolhe a verdade.",
-    "essencia": "Acolher a verdade traz clareza, liberdade interior e paz duradoura.",
-    "o_que_nao_diz": "Síntese reflexiva do tema da verdade na obra."
+    "texto": "23.1 O homem possui uma mistura de elementos celestiais e terrenos, por isso encontra-se dividido entre a realidade espiritual e a material.<br>23.2 No entanto, apenas aquilo que provém da luz verdadeira permanece íntegro, enquanto tudo o que pertence à deficiência se dissolve quando a plenitude é manifestada.",
+    "contexto": "Vigésima terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando continuidade ao contraste entre o homem terreno e o homem celestial desenvolvido na sentença 22 ao abordar a composição interior do ser humano e a permanência daquilo que pertence à luz.",
+    "sentido": "Na antropologia gnóstica valentiniana, a existência humana neste mundo carrega elementos transitórios e uma centelha espiritual oriunda do Pleroma; com a vinda da plenitude reveladora, o elemento luminoso é preservado enquanto a esfera da carência ('deficiência') é superada.",
+    "essencia": "O ser humano reúne em si elementos passageiros e uma raiz luminosa; somente o que procede da luz subsiste na plenitude, enquanto aquilo que pertence à deficiência se desfaz.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "24": {
     "referencia": "Evangelho de Filipe 24",
-    "texto": "24.1 Resume a importância de guardar o coração, cultivar a pureza de intenções e andar no amor.<br>24.2 Exorta a manter a fidelidade até o fim da caminhada.",
-    "contexto": "Próximo à conclusão da antologia, reunindo a guarda do coração e a perseverança no amor.",
-    "sentido": "Convida a cuidar continuamente do interior e permanecer firme no amor e na fidelidade.",
-    "essencia": "Guarde o coração na pureza, viva no amor e persevere com fidelidade até o fim.",
-    "o_que_nao_diz": "Encaminha o encerramento do texto."
+    "texto": "24.1 O Senhor fez todas as coisas em um mistério: um batismo, uma unção, uma eucaristia, uma redenção e uma câmara nupcial.<br>24.2 Por isso disse: 'Vim para tornar as coisas de baixo como as coisas de cima, e as de fora como as de dentro, e para uni-las naquele lugar.'<br>24.3 Ele revelou-se naquele lugar por meio de tipos e imagens.",
+    "contexto": "Vigésima quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando a célebre enumeração sistemática dos cinco sacramentos da tradição valentiniana — batismo, crisma (unção), eucaristia, redenção e câmara nupcial — como instrumentos simbólicos pelos quais o Senhor supera a dualidade cósmica.",
+    "sentido": "Sintetiza a teologia sacramental da obra ao afirmar que os ritos visíveis funcionam como 'tipos e imagens' destinados a reconciliar o inferior com o superior e o exterior com o interior, conduzindo o iniciado à unidade plena no Pleroma.",
+    "essencia": "O Senhor estabeleceu cinco mistérios sacramentais — batismo, unção, eucaristia, redenção e câmara nupcial — como tipos e imagens para unir o que está embaixo ao que está em cima e o exterior ao interior.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   },
   "25": {
     "referencia": "Evangelho de Filipe 25",
-    "texto": "25.1 Encerra a coletânea afirmando que a graça, a luz e a paz pertencem aos que buscam a verdade com sinceridade e perseveram no bem.<br>25.2 Conclui com votos de paz e bênção para os que leem e guardam o ensino, amém.",
-    "contexto": "Encerra integralmente as 25 seções do Evangelho de Filipe no padrão do catálogo.",
-    "sentido": "Fecha a obra reafirmando a busca sincera pela verdade, a paz e a perseverança no bem.",
-    "essencia": "Que a luz, a paz e a graça acompanhem aqueles que buscam a verdade com sinceridade e perseveram no bem.",
-    "o_que_nao_diz": "Conclui as 25 seções do Evangelho de Filipe pronto para salvar o arquivo JSON."
+    "texto": "25.1 Aquele que tem conhecimento da verdade é um homem livre; mas o homem livre não peca, pois 'aquele que comete pecado é escravo do pecado'.<br>25.2 A verdade é a mãe, mas o conhecimento é a união.<br>25.3 Aqueles a quem não é permitido pecar são os que o mundo chama de livres.<br>25.4 Aquele que tem conhecimento da verdade torna-se livre, e os livres não se deixam aprisionar novamente.",
+    "contexto": "Vigésima quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando sequência direta à enumeração dos sacramentos da sentença 24 ao desenvolver uma reflexão sobre liberdade espiritual, conhecimento ('gnose') e superação da servidão ao pecado, em diálogo com João 8.34.",
+    "sentido": "Associa a verdadeira liberdade à compreensão interior da verdade e à união espiritual que ela produz, afirmando que o conhecimento autêntico liberta o ser humano do cativeiro do pecado e das amarras do mundo.",
+    "essencia": "Conhecer a verdade torna o ser humano verdadeiramente livre, e aquele que é livre não se submete à escravidão do pecado; a verdade gera como mãe e o conhecimento realiza a união.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "26": {
+    "referencia": "Evangelho de Filipe 26",
+    "texto": "26.1 O amor cristão nada toma para si; pois, como tomaria algo se tudo lhe pertence?<br>26.2 Ele não diz: 'Isto é meu' ou 'Aquilo é meu', mas diz: 'Todas as coisas são tuas.'",
+    "contexto": "Vigésima sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo a reflexão ética e espiritual iniciada na sentença 25 sobre o conhecimento e a liberdade ao abordar a natureza desinteressada e generosa do amor cristão.",
+    "sentido": "Define o amor espiritual como desapego completo da posse egoísta, pois aquele que participa da plenitude de Deus reconhece que nada precisa reter exclusivamente para si e entrega tudo ao próximo e ao Senhor.",
+    "essencia": "O amor cristão não reivindica posse alguma para si, pois, reconhecendo que tudo já lhe pertence em Deus, renuncia ao 'isto é meu' e afirma: 'Todas as coisas são tuas.'",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "27": {
+    "referencia": "Evangelho de Filipe 27",
+    "texto": "27.1 O amor que provém de Deus não se esgota nem busca o próprio interesse; aquele que foi gerado pela verdade permanece firme e compartilha gratuitamente aquilo que recebeu.<br>27.2 Quando alguém conhece o Pai, não retém a luz apenas para si, mas torna-se fonte de vida para os demais.",
+    "contexto": "Vigésima sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando sequência direta ao tema do amor desinteressado apresentado na sentença 26 ao relacionar a caridade autêntica com a filiação divina e a difusão espiritual da luz.",
+    "sentido": "Ensina que o amor nascido do conhecimento de Deus supera o egoísmo e se manifesta como partilha espontânea da vida espiritual recebida da verdade.",
+    "essencia": "O amor que procede de Deus é inesgotável e desinteressado; quem conhece o Pai e nasce da verdade compartilha livremente a luz e a vida que recebeu.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "28": {
+    "referencia": "Evangelho de Filipe 28",
+    "texto": "28.1 O amor que provém de Deus nunca desfalece; antes, aquele que ama segundo o Espírito torna-se semelhante àquele que é amado.<br>28.2 Quem permanece na caridade não julga nem condena o seu irmão, mas acolhe-o na paz da verdade.",
+    "contexto": "Vigésima oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando sequência às reflexões das sentenças 26 e 27 sobre o amor cristão ao destacar sua perseverança espiritual e sua capacidade de transformar o amante à semelhança de Deus.",
+    "sentido": "Ensina que a caridade enraizada no Espírito é constante e unitiva, levando o fiel a superar o julgamento e a cultivar a comunhão fraterna na verdade.",
+    "essencia": "O amor que procede de Deus jamais falha; quem ama no Espírito assemelha-se ao Amado, abstém-se de julgar e acolhe o irmão em paz.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "29": {
+    "referencia": "Evangelho de Filipe 29",
+    "texto": "29.1 O amor espiritual é vinho e fragrância.<br>29.2 Todos aqueles que forem ungidos com ele alegram-se com ele.<br>29.3 Enquanto aqueles que estão ungidos permanecem presentes, também os que estão ao lado deles se beneficiam.<br>29.4 Se aqueles que foram ungidos com o bálsamo deixam de estar presentes e se afastam, então os que não foram ungidos, mas apenas permaneciam perto deles, voltam novamente ao seu próprio mau odor.<br>29.5 O samaritano nada deu ao homem ferido senão vinho e azeite; isso não é outra coisa senão o bálsamo, e ele curou as feridas, pois 'o amor cobre uma multidão de pecados'.",
+    "contexto": "Vigésima nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), concluindo a seção sobre o amor espiritual iniciada nas sentenças 26 a 28 ao associar o amor divino à unção crismal ('bálsamo', 'vinho e fragrância') e reinterpretar sacramentalmente a parábola do Bom Samaritano (Lucas 10.34) juntamente com 1 Pedro 4.8.",
+    "sentido": "Ensina que o amor espiritual comunicado na unção sacramental perfuma e cura a alma ferida, irradiando benefícios mesmo aos que convivem com os ungidos, embora apenas quem recebe interiormente o bálsamo permaneça transformado e livre do mau odor da condição mundana.",
+    "essencia": "O amor espiritual é como vinho e perfume que alegram os ungidos e beneficiam quem está ao seu redor; assim como o samaritano curou o ferido com vinho e azeite, o bálsamo da unção cura as feridas da alma e cobre uma multidão de pecados.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "30": {
+    "referencia": "Evangelho de Filipe 30",
+    "texto": "30.1 Aquele que foi gerado antes de tudo foi gerado, não criado.<br>30.2 Aquele que foi criado foi feito depois.<br>30.3 Tudo o que é gerado procede do próprio ser; tudo o que é criado é produzido a partir de fora.",
+    "contexto": "Trigésima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), inaugurando uma seção cristológica e ontológica que distingue o modo de origem do Filho eterno ('gerado') em relação às criaturas cósmicas ('criadas'), preparando as reflexões seguintes sobre a relação entre o Pai, o Filho e os discípulos.",
+    "sentido": "Estabelece a diferença fundamental entre geração espiritual e criação demiúrgica: o que é gerado participa diretamente da substância e da vida íntima de quem o gera, ao passo que o que é criado permanece exterior e dependente de uma ação externa.",
+    "essencia": "O que foi gerado antes de todas as coisas procede da própria essência de quem o gerou, diferindo do que foi criado posteriormente a partir do exterior.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "31": {
+    "referencia": "Evangelho de Filipe 31",
+    "texto": "31.1 Aquele que foi gerado tem filho, mas aquele que foi criado não pode gerar.<br>31.2 Pois o que é gerado procede do próprio ser de quem o gera e participa da mesma vida; já o que é criado é apenas uma obra formada por mãos exteriores.",
+    "contexto": "Trigésima primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo diretamente a distinção ontológica estabelecida na sentença 30 entre geração espiritual e criação exterior ao demonstrar a fecundidade exclusiva daquilo que é gerado.",
+    "sentido": "Explica na teologia valentiniana que somente quem participa da natureza divina por geração espiritual é capaz de transmitir vida verdadeira e gerar filhos espirituais, enquanto a mera criatura exterior não possui em si mesma o princípio gerador da plenitude.",
+    "essencia": "Somente o que foi gerado possui a capacidade de gerar filhos, pois compartilha a própria vida de sua origem; o que foi apenas criado não pode gerar por si mesmo.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "32": {
+    "referencia": "Evangelho de Filipe 32",
+    "texto": "32.1 O Senhor disse: 'Bem-aventurado aquele que é antes de vir a existir.'<br>32.2 Pois aquele que é, tanto foi quanto será.",
+    "contexto": "Trigésima segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo diretamente a reflexão ontológica das sentenças 30 e 31 sobre a origem eterna daquilo que é gerado em oposição ao que é criado no tempo.",
+    "sentido": "Afirma na perspectiva gnóstica valentiniana a preexistência espiritual daqueles que pertencem à plenitude divina ('Pleroma'), distinguindo o ser verdadeiro e eterno — que permanece idêntico no passado, no presente e no futuro — da existência meramente passageira neste mundo.",
+    "essencia": "Bem-aventurado é aquele que já possui ser verdadeiro antes mesmo de manifestar-se na existência terrena, pois o que realmente é permanece tanto no que foi quanto no que há de vir.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "33": {
+    "referencia": "Evangelho de Filipe 33",
+    "texto": "33.1 A grandeza de Deus não é como a vimos.<br>33.2 Ele não se manifesta segundo as medidas deste mundo, mas revela-se conforme a capacidade espiritual daqueles que são capazes de recebê-lo.",
+    "contexto": "Trigésima terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando sequência direta à reflexão ontológica da sentença 32 sobre o ser eterno e preexistente ao tratar da transcendência divina diante das categorias de percepção deste mundo.",
+    "sentido": "Ensina na perspectiva gnóstica valentiniana que a grandeza de Deus ultrapassa as aparências e os padrões mundanos, só podendo ser compreendida à medida que o ser humano é transformado interiormente para acolher a revelação espiritual.",
+    "essencia": "A grandeza de Deus não se mede segundo o que é visível neste mundo, mas revela-se proporcionalmente à abertura espiritual de quem O recebe.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "34": {
+    "referencia": "Evangelho de Filipe 34",
+    "texto": "34.1 O Senhor entrou na tinturaria de Levi.<br>34.2 Tomou setenta e duas cores e lançou-as no caldeirão.<br>34.3 Tirou-as todas brancas e disse: 'Assim veio o Filho do Homem como tintureiro.'",
+    "contexto": "Trigésima quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando uma narrativa simbólica não canônica sobre Jesus na oficina do tintureiro Levi para ilustrar a ação purificadora e unificadora do Filho do Homem por meio do batismo e da regeneração espiritual.",
+    "sentido": "Na simbologia gnóstica valentiniana, as setenta e duas cores representam a multiplicidade das nações, das línguas e das divisões do mundo material, enquanto o caldeirão simboliza o batismo e a união mística em Cristo, onde toda multiplicidade é purificada e reconduzida à unidade luminosa ('todas brancas').",
+    "essencia": "Como um tintureiro que mergulha setenta e duas cores distintas no caldeirão e as retira todas brancas, o Filho do Homem reúne a diversidade dos povos e os purifica na unidade espiritual.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "35": {
+    "referencia": "Evangelho de Filipe 35",
+    "texto": "35.1 A Sofia que é chamada estéril é a mãe dos anjos.<br>35.2 E a companheira do Salvador é Maria Madalena.<br>35.3 O Salvador amava-a mais do que a todos os discípulos e beijava-a frequentemente na boca.<br>35.4 Os demais discípulos aproximaram-se dele e disseram-lhe: 'Por que a amas mais do que a todos nós?'<br>35.5 O Salvador respondeu-lhes, dizendo: 'Por que não vos amo como a ela? Quando um cego e um que vê estão juntos na escuridão, não diferem um do outro; quando vem a luz, então aquele que vê verá a luz, e aquele que é cego permanecerá na escuridão.'",
+    "contexto": "Trigésima quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), uma das passagens mais célebres do manuscrito, que relaciona a figura cósmica da Sabedoria ('Sofia') com o papel espiritual de Maria Madalena como discípula que compreende plenamente o ensinamento luminoso do Salvador.",
+    "sentido": "Na simbologia gnóstica valentiniana, o beijo representa a transmissão espiritual do sopro, da palavra e da gnose entre mestre e discípulo, mostrando que Maria Madalena recebeu discernimento superior da luz diante dos demais discípulos que ainda permaneciam na incompreensão ('escuridão').",
+    "essencia": "Apresenta Sofia como mãe dos anjos e destaca Maria Madalena como a companheira amada do Salvador, simbolizando por meio do beijo e da parábola do cego e do que vê a receptividade espiritual superior à luz da gnose.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+
+"36": {
+    "referencia": "Evangelho de Filipe 36",
+    "texto": "36.1 A Sabedoria que é chamada estéril é a mãe dos anjos.<br>36.2 E o companheiro de Maria Madalena é o Salvador.<br>36.3 Ele a amava mais do que a todos os discípulos e costuma beijá-la na sua boca.<br>36.4 Os outros discípulos disseram-lhe: 'Por que a amas mais do que a todos nós?'<br>36.5 O Salvador respondeu-lhes e disse-lhes: 'Por que não vos amo como a ela? Quando um cego e alguém que vê estão juntos na escuridão, não diferem um do outro. Quando vier a luz, então aquele que vê verá a luz, e aquele que é cego permanecerá na escuridão.'",
+    "contexto": "Trigésima sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando e aprofundando a pericope sobre Maria Madalena, a companheira do Salvador, o beijo espiritual e o contraste entre visão luminosa e escuridão já introduzidos na sentença anterior.",
+    "sentido": "Na chave hermenêutica valentiniana, o beijo na boca simboliza a comunhão espiritual e a transmissão da palavra reveladora ('sopro' e 'gnose'), evidenciando que a intimidade espiritual de Maria Madalena com o Salvador decorre de sua capacidade de enxergar na luz enquanto os demais ainda tateiam na penumbra.",
+    "essencia": "Reafirma o lugar singular de Maria Madalena como companheira amada do Salvador e o sentido simbólico do beijo e da luz: a chegada da revelação distingue quem enxerga na luz daquele que permanece cego na escuridão.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "37": {
+    "referencia": "Evangelho de Filipe 37",
+    "texto": "37.1 O Senhor disse: 'Bem-aventurado aquele que é antes de vir a existir.'<br>37.2 Pois aquele que é, tanto foi quanto será.<br>37.3 A superioridade do homem não é manifesta, mas reside no oculto.<br>37.4 Por isso ele é senhor dos animais, os quais são mais fortes do que ele e maiores tanto no visível quanto no oculto, e isso lhes permite subsistir.<br>37.5 Mas, se o homem se afasta deles, eles se matam uns aos outros e se devoram mutuamente; pois não encontram alimento.<br>37.6 Agora, porém, encontraram alimento porque o homem cultivou a terra.",
+    "contexto": "Trigésima sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando o dito sobre a preexistência espiritual e desenvolvendo uma antropologia simbólica sobre o domínio oculto do ser humano espiritual em relação às forças instintivas ('animais') e o cultivo da terra como imagem da ordenação espiritual.",
+    "sentido": "Ensina na tradição valentiniana que a verdadeira dignidade humana não reside na força física aparente, mas em sua dimensão interior e espiritual oculta, a qual disciplina os impulsos desordenados e sustenta a harmonia da criação por meio do cultivo espiritual.",
+    "essencia": "A verdadeira superioridade humana não é aparente, mas oculta; por meio dela, o ser humano domina os animais mais fortes que ele e ordena a subsistência ao cultivar a terra, evitando que se destruam mutuamente.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "38": {
+    "referencia": "Evangelho de Filipe 38",
+    "texto": "38.1 Se alguém desce à água e sobe sem nada ter recebido e diz: 'Eu sou cristão', tomou o nome por empréstimo.<br>38.2 Mas, se recebe o Espírito Santo, possui o nome como dádiva.<br>38.3 Aquele que recebeu uma dádiva não é privado dela; mas aquele que tomou por empréstimo, exige-se dele a devolução.<br>38.4 Assim acontece conosco quando alguém se encontra em um mistério.",
+    "contexto": "Trigésima oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), inaugurando uma importante seção sacramental sobre o batismo na água e a recepção efetiva do Espírito Santo, contrastando uma adesão meramente nominal ('por empréstimo') com a possessão espiritual real ('como dádiva').",
+    "sentido": "Ensina na teologia valentiniana que o rito exterior da imersão batismal só realiza seu propósito quando acompanhado pela recepção interior do Espírito Santo; caso contrário, o título 'cristão' permanece como um empréstimo provisório que será cobrado, ao passo que o dom espiritual concedido por graça jamais é retirado.",
+    "essencia": "Quem desce às águas do batismo sem receber o Espírito Santo apenas toma o nome 'cristão' por empréstimo e terá de devolvê-lo; mas quem recebe o Espírito Santo possui esse nome como dádiva definitiva e inalienável.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "39": {
+    "referencia": "Evangelho de Filipe 39",
+    "texto": "39.1 O mistério do matrimônio é grande, pois sem ele o mundo não existiria.<br>39.2 Pois a existência do mundo depende dos homens, e a existência dos homens depende do matrimônio.<br>39.3 Compreendei a união pura, pois ela possui grande poder.<br>39.4 Sua imagem consiste em contaminação.",
+    "contexto": "Trigésima nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), inaugurando a reflexão sacramental sobre o mistério da câmara nupcial ao contrastar o casamento terreno — que sustenta a continuidade biológica deste mundo — com a união espiritual pura ('câmara nupcial celestial'), da qual o matrimônio físico é apenas uma imagem imperfeita.",
+    "sentido": "Na teologia valentiniana, o matrimônio humano garante a preservação da humanidade no cosmos, mas funciona como figura simbólica ('imagem') de uma realidade superior: a união espiritual pura entre a alma e seu complemento celestial, que detém o verdadeiro poder regenerador.",
+    "essencia": "Assim como a continuidade do mundo depende dos seres humanos e estes do matrimônio terreno, a plenitude espiritual depende da união pura da câmara nupcial, da qual o casamento físico é apenas uma imagem marcada pela imperfeição material.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "40": {
+    "referencia": "Evangelho de Filipe 40",
+    "texto": "40.1 Entre os espíritos impuros existem os masculinos e os femininos.<br>40.2 Os masculinos são aqueles que se unem às almas que habitam em uma forma feminina; os femininos são aqueles que se misturam com os que estão em uma forma masculina, por meio daquilo que é desobediente.<br>40.3 E ninguém pode escapar deles se os aprisionarem, a menos que receba um poder masculino e um feminino, os quais são o noivo e a noiva.<br>40.4 Estes são recebidos na câmara nupcial refletida.<br>40.5 Quando as mulheres insensatas veem um homem sentado sozinho, saltam sobre ele, brincam com ele e o contaminam.<br>40.6 Da mesma forma, quando homens insensatos veem uma mulher bela sentada sozinha, persuadem-na e a forçam, desejando contaminá-la.<br>40.7 Mas, se veem o homem e sua esposa sentados um ao lado do outro, as mulheres não podem entrar até o homem, nem os homens podem entrar até a mulher.<br>40.8 Assim acontece se a imagem e o anjo se unirem um ao outro; ninguém ousará aproximar-se do homem ou da mulher.",
+    "contexto": "Quadragésima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo diretamente a reflexão sacramental da sentença 39 sobre o mistério do matrimônio e da câmara nupcial ao explicar a proteção espiritual conferida pela união da alma ('imagem') com seu complemento celestial ('anjo' ou 'noivo') diante dos espíritos impuros.",
+    "sentido": "Na angelologia e soteriologia valentiniana, a alma isolada neste mundo torna-se vulnerável às paixões e influências hostis ('espíritos impuros'); contudo, ao receber na câmara nupcial sacramental a união espiritual entre seu aspecto masculino e feminino — a integração da alma com seu anjo celestial — ela reveste-se de plenitude invulnerável.",
+    "essencia": "Espíritos impuros atacam almas isoladas e desprotegidas, mas ninguém consegue violar quem recebeu o noivo e a noiva na câmara nupcial, onde a alma se une ao seu anjo celestial.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "41": {
+    "referencia": "Evangelho de Filipe 41",
+    "texto": "41.1 Aquele que tem de sair do mundo e já não pode ser detido porque esteve no mundo, esse está acima tanto do desejo quanto do temor.<br>41.2 Ele é senhor da natureza e superior à inveja.<br>41.3 Se vierem muitos contra ele, não conseguem apanhá-lo nem oprimí-lo; mas se afasta livremente, pois já não pertence às potências deste mundo.",
+    "contexto": "Quadragésima primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo diretamente a reflexão soteriológica da sentença 40 sobre a proteção espiritual concedida pela câmara nupcial ao descrever a liberdade e a invulnerabilidade da alma redimida diante das potências cósmicas ao deixar este mundo.",
+    "sentido": "Ensina na tradição gnóstica valentiniana que o iniciado revestido pela união espiritual supera as paixões fundamentais da existência material — o desejo e o temor — tornando-se inatingível pelos arcontes e livre para atravessar as esferas rumo à plenitude divina.",
+    "essencia": "Quem recebe a plenitude espiritual enquanto está no mundo eleva-se acima do desejo, do temor e da inveja, tornando-se livre e intocável pelas potências mundanas ao partir deste mundo.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "42": {
+    "referencia": "Evangelho de Filipe 42",
+    "texto": "42.1 A luz e as trevas, a vida e a morte, a direita e a esquerda são irmãos uns dos outros.<br>42.2 Não é possível separá-los uns dos outros.<br>42.3 Por isso nem os bons são bons, nem os maus são maus, nem a vida é vida, nem a morte é morte.<br>42.4 Por essa razão cada um se dissolverá em sua origem desde o princípio.<br>42.5 Mas aqueles que estão acima do mundo não se dissolvem; são eternos.",
+    "contexto": "Quadragésima segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando uma reflexão metafísica fundamental já esboçada no início da obra sobre a interdependência dos opostos no plano cósmico em contraste com a transcendência eterna daquilo que pertence ao Pleroma.",
+    "sentido": "Ensina na cosmovisão gnóstica valentiniana que todas as polaridades deste mundo — luz e trevas, bem e mal, vida e morte — são relativas, inseparáveis e destinadas à dissolução em sua origem primordial, enquanto somente as realidades espirituais que transcendem o cosmos possuem permanência eterna.",
+    "essencia": "No mundo terreno, todos os opostos são irmãos inseparáveis e relativos destinados a se dissolver em sua origem primordial; somente aqueles que se elevam acima do mundo permanecem eternos.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "43": {
+    "referencia": "Evangelho de Filipe 43",
+    "texto": "43.1 Existem os nomes dados às coisas terrenas, os quais causam grande erro quando são proferidos.<br>43.2 Pois desviam o pensamento daquilo que é estável para aquilo que não é estável.<br>43.3 Quem ouve a palavra 'Deus' não percebe aquilo que é estável, mas percebe aquilo que não é estável.<br>43.4 Da mesma forma ocorre com 'Pai', 'Filho', 'Espírito Santo', 'vida', 'luz', 'ressurreição', 'Igreja' e todas as demais coisas: as pessoas não percebem aquilo que é estável, mas percebem aquilo que não é estável, a menos que cheguem a conhecer aquilo que é estável.",
+    "contexto": "Quadragésima terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando sequência à reflexão ontológica e semântica da sentença 42 ao examinar como os termos religiosos e mundanos podem induzir ao equívoco quando interpretados apenas segundo a realidade instável deste mundo.",
+    "sentido": "Na semântica e teologia valentiniana, a linguagem humana ligada ao plano material está sujeita à ambiguidade e à instabilidade; por isso, títulos sagrados como 'Deus', 'Pai', 'Filho', 'Espírito' ou 'Igreja' podem ser compreendidos de modo superficial e transitório até que o fiel alcance o conhecimento interior ('gnose') da realidade eterna e imutável a que realmente apontam.",
+    "essencia": "Os nomes usados neste mundo podem desviar a mente para o que é instável — inclusive grandes termos sagrados — a menos que o ser humano conheça a realidade estável e eterna que eles designam.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "44": {
+    "referencia": "Evangelho de Filipe 44",
+    "texto": "44.1 A verdade não veio ao mundo nua, mas veio em tipos e imagens.<br>44.2 O mundo não a receberá de outra maneira.<br>44.3 Existe um renascimento e uma imagem do renascimento.<br>44.4 É verdadeiramente necessário renascer por meio da imagem.<br>44.5 O que é a ressurreição? A imagem deve ressurgir por meio da imagem.<br>44.6 O noivo e a imagem devem entrar por meio da imagem na verdade: esta é a restauração.",
+    "contexto": "Quadragésima quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), uma das passagens teológicas centrais da obra, dando sequência à reflexão semântica da sentença 43 ao fundamentar a necessidade pedagógica e sacramental dos símbolos ('tipos e imagens') para a apreensão da verdade espiritual neste mundo.",
+    "sentido": "Na sacramentalidade gnóstica valentiniana, a humanidade inserida no cosmos material não pode contemplar diretamente a verdade transcendente em estado puro ('nua'); por isso, os ritos sacramentais visíveis — especialmente o batismo, a unção e a câmara nupcial — operam como imagens sagradas pelas quais o fiel renasce e é conduzido à restauração plena ('apocatástase') na verdade.",
+    "essencia": "A verdade não se manifesta nua neste mundo, mas revestida de tipos e imagens sacramentais; é por meio dessa mediação simbólica que se realiza o renascimento, a ressurreição e a restauração final na verdade.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "45": {
+    "referencia": "Evangelho de Filipe 45",
+    "texto": "45.1 Aquele que tem conhecimento da verdade é livre, mas o livre não peca.<br>45.2 Pois 'quem comete o pecado é escravo do pecado'.<br>45.3 A mãe é a verdade, mas o conhecimento é a união.<br>45.4 Aqueles a quem não é permitido pecar o mundo chama de 'livres'.<br>45.5 Aqueles a quem não é permitido pecar: o conhecimento da verdade eleva os corações daqueles a quem não é permitido pecar; isso os torna livres e os exalta acima de todo o lugar.<br>45.6 Mas o amor edifica.<br>45.7 Quem se tornou livre pelo conhecimento é escravo por causa do amor em favor daqueles que ainda não puderam alcançar a liberdade do conhecimento.<br>45.8 O conhecimento os torna capazes de se tornarem livres.<br>45.9 O amor nada possui como próprio, nem diz 'isto é meu' ou 'aquilo é meu', mas 'tudo o que é meu é teu'.",
+    "contexto": "Quadragésima quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), articulando motivos paulinos e joaninos (João 8.32-34; 1 Coríntios 8.1) na teologia gnóstica valentiniana para relacionar o conhecimento espiritual ('gnose') que liberta do pecado com a caridade ('agape') que coloca o iniciado livre a serviço dos demais.",
+    "sentido": "Ensina que a verdade liberta interiormente o ser humano da escravidão do pecado e o eleva acima das limitações cósmicas, mas essa liberdade espiritual não conduz ao isolamento egoísta; pelo contrário, o amor edifica a comunidade ao fazer o livre servir voluntariamente aos que ainda buscam a plenitude do conhecimento.",
+    "essencia": "O conhecimento da verdade liberta do pecado e eleva o coração acima deste mundo, enquanto o amor faz com que o livre se coloque a serviço dos que ainda não alcançaram a liberdade, partilhando tudo sem posse egoísta.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "46": {
+    "referencia": "Evangelho de Filipe 46",
+    "texto": "46.1 O amor não diz 'isto é meu' nem 'aquilo é meu', pois tudo pertence à comunhão do Espírito.<br>46.2 Aquele que ainda reivindica algo como posse exclusiva não compreendeu a natureza da dádiva divina.",
+    "contexto": "Quadragésima sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo diretamente a reflexão ética e espiritual iniciada no final da sentença 45 sobre o desapego e a comunhão fraterna gerados pelo amor espiritual.",
+    "sentido": "Ensina na tradição cristã primitiva de orientação valentiniana que o amor autêntico supera o senso de propriedade egoísta, conduzindo o fiel a reconhecer todos os bens espirituais como patrimônio comum compartilhado na unidade do Espírito.",
+    "essencia": "O amor verdadeiro não reivindica posse exclusiva sobre nada, pois reconhece que tudo pertence à comunhão espiritual.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "47": {
+    "referencia": "Evangelho de Filipe 47",
+    "texto": "47.1 Assim como o lugar é o lugar, também o homem é o homem.<br>47.2 O lugar é o lugar, mas o homem é o homem.<br>47.3 Quem tem o lugar é o lugar, e quem tem o homem é o homem.",
+    "contexto": "Quadragésima sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando sequência à reflexão sobre a comunhão espiritual e a posse da sentença 46 ao examinar a relação recíproca de identidade e pertencimento entre o 'lugar' espiritual e o ser humano que nele habita.",
+    "sentido": "Na linguagem ontológica e mística valentiniana, 'lugar' designa a morada ou esfera espiritual ('Pleroma' ou dimensão da luz); a sentença indica que a verdadeira identidade de quem habita um âmbito espiritual corresponde à natureza desse mesmo âmbito, de modo que o ser humano e seu 'lugar' espiritual se definem mutuamente.",
+    "essencia": "O lugar espiritual e o ser humano que nele habita correspondem à sua própria identidade, e quem possui ou pertence a esse lugar partilha da natureza que o define.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "48": {
+    "referencia": "Evangelho de Filipe 48",
+    "texto": "48.1 No mundo, os homens fazem deuses e adoram suas criações.<br>48.2 Seria mais justo que os deuses adorassem os homens.<br>48.3 Pois aquilo que o ser humano produz permanece inferior a quem o criou, assim como a verdade sobre o homem supera as obras feitas por suas próprias mãos.",
+    "contexto": "Quadragésima oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), iniciando uma crítica gnóstica à idolatria e à projeção religiosa ao inverter a relação entre o criador humano e os ídolos ou divindades cósmicas fabricadas pelo pensamento mundano.",
+    "sentido": "Na antropologia e teologia valentiniana, o ser humano espiritual possui dignidade superior às potências cósmicas e aos ídolos produzidos neste mundo; por isso, adorar obras fabricadas pelo próprio homem representa uma inversão espiritual da verdadeira ordem divina.",
+    "essencia": "Neste mundo, os homens fabricam deuses e adoram suas próprias criações, quando na verdade a obra é inferior ao seu criador e os deuses feitos por mãos humanas é que deveriam reverenciar o ser humano.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "49": {
+    "referencia": "Evangelho de Filipe 49",
+    "texto": "49.1 Assim é também a verdade no mundo: ela se mostra em imagens e não em sua forma nua.<br>49.2 Os homens se relacionam com essas representações exteriores, mas somente pela iluminação interior discernem a realidade espiritual oculta por trás delas.",
+    "contexto": "Quadragésima nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo a reflexão da sentença 48 sobre as obras humanas e a percepção religiosa ao contrastar a apreensão meramente exterior das figuras deste mundo com o discernimento espiritual da verdade.",
+    "sentido": "Na teologia valentiniana, a verdade divina manifesta-se neste mundo por meio de imagens e sinais simbólicos; quem permanece preso apenas à aparência material confunde a imagem com a essência, enquanto o iniciado discerne a realidade transcendente que a imagem aponta.",
+    "essencia": "No mundo, a verdade apresenta-se por meio de imagens simbólicas, exigindo discernimento espiritual para ir além da aparência exterior e alcançar a realidade oculta.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "50": {
+    "referencia": "Evangelho de Filipe 50",
+    "texto": "50.1 Aquele que tem conhecimento da verdade é livre, mas o homem livre não peca.<br>50.2 Pois 'quem comete o pecado é escravo do pecado'.<br>50.3 A mãe é a verdade, mas o conhecimento é a união.<br>50.4 Aqueles a quem não é permitido pecar o mundo chama de 'livres'.<br>50.5 Aqueles a quem não é permitido pecar: o conhecimento da verdade eleva os corações daqueles a quem não é permitido pecar; isso os torna livres e os exalta acima de todo o lugar.<br>50.6 Mas o amor edifica.<br>50.7 Quem se tornou livre pelo conhecimento é escravo por causa do amor em favor daqueles que ainda não puderam alcançar a liberdade do conhecimento.<br>50.8 O conhecimento os torna capazes de se tornarem livres.<br>50.9 O amor nada possui como próprio, nem diz 'isto é meu' ou 'aquilo é meu', mas 'tudo o que é meu é teu'.",
+    "contexto": "Quinquagésima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando na edição de Schenke a reflexão ética e soteriológica sobre o conhecimento libertador ('gnose') e o amor edificante ('agape') que coloca o ser humano livre a serviço da comunidade.",
+    "sentido": "Na teologia valentiniana, a verdade gera a liberdade interior que vence o domínio do pecado e eleva o espírito acima do cosmos, enquanto o amor orienta essa liberdade para o serviço voluntário e o desprendimento total em favor dos que ainda caminham rumo à iluminação.",
+    "essencia": "O conhecimento da verdade liberta do pecado e eleva o espírito acima deste mundo, ao passo que o amor faz o livre servir aos que ainda buscam a liberdade, renunciando a qualquer posse egoísta.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "51": {
+    "referencia": "Evangelho de Filipe 51",
+    "texto": "51.1 O amor espiritual é vinho e fragrância.<br>51.2 Todos os que forem ungidos com ele alegram-se com ele.<br>51.3 Enquanto os que são ungidos estão presentes, aqueles que estão ao lado também se beneficiam.<br>51.4 Se aqueles que foram ungidos com o unguento cessam de estar presentes e se afastam, então aqueles que não são ungidos e apenas permanecem ao lado retornam ao seu mau odor.<br>51.5 O samaritano nada deu ao ferido senão vinho e azeite.<br>51.6 Não é outra coisa senão o unguento.<br>51.7 E ele curou as feridas, pois 'o amor cobre uma multidão de pecados'.",
+    "contexto": "Quinquagésima primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), articulando a parábola do Bom Samaritano (Lucas 10.34) e a sentença sobre o amor que cobre pecados (1 Pedro 4.8) com a teologia sacramental valentiniana da unção ('crisma') e do amor espiritual.",
+    "sentido": "Na simbologia sacramental valentiniana, o óleo e o vinho representam a unção espiritual e o amor divino que curam a alma ferida e exalam fragrância espiritual; enquanto os ungidos permanecem próximos, até os não iniciados participam indiretamente dessa graça, mas sem a unção interior retornam à sua condição anterior.",
+    "essencia": "O amor espiritual é comparado ao vinho e à fragrância do unguento sacramental, que cura as feridas da alma como na parábola do Samaritano e difunde graça ao redor daqueles que foram ungidos.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "52": {
+    "referencia": "Evangelho de Filipe 52",
+    "texto": "52.1 Aquele a quem a mulher ama assemelha-se àqueles a quem ela ama.<br>52.2 Se for o seu marido, assemelha-se ao seu marido.<br>52.3 Se for um adúltero, assemelha-se ao adúltero.<br>52.4 Frequentemente, se uma mulher dorme com seu marido por necessidade, enquanto seu coração está com o adúltero com quem costuma unir-se, o filho que ela gera nasce semelhante ao adúltero.<br>52.5 Ora, vós que estais com o Filho de Deus, não ameis o mundo, mas amai o Senhor, para que aqueles que gerardes não se assemelhem ao mundo, mas se assemelhem ao Senhor.",
+    "contexto": "Quinquagésima segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), utilizando uma concepção fisiológica antiga sobre a semelhança do gerado ao objeto do desejo materno como metáfora espiritual para exortar os fiéis a dirigirem seu amor exclusivo ao Senhor e não ao mundo.",
+    "sentido": "Na ética e mística valentiniana, a alma gera frutos espirituais conforme o objeto de seu apego mais profundo; assim, o iniciado unido a Cristo deve amar o Senhor e não o mundo, para que suas obras e geração espiritual reflitam a natureza divina e não as paixões mundanas.",
+    "essencia": "Assim como o fruto gerado por uma mulher reflete aquilo que ocupa seu coração, quem está unido ao Filho de Deus deve amar o Senhor e não o mundo, para gerar frutos espirituais semelhantes ao Senhor.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "53": {
+    "referencia": "Evangelho de Filipe 53",
+    "texto": "53.1 Os seres humanos misturam-se com os seres humanos, os cavalos misturam-se com os cavalos, os jumentos misturam-se com os jumentos.<br>53.2 Cada espécie une-se aos seus semelhantes.<br>53.3 Assim também o espírito mistura-se com o espírito, o pensamento une-se ao pensamento, e a luz comunga com a luz.<br>53.4 Se nasceres como ser humano, é o ser humano que te amará.<br>53.5 Se te tornares espírito, é o espírito que se unirá a ti.<br>53.6 Se te tornares pensamento, o pensamento misturar-se-á contigo.<br>53.7 Se te tornares luz, é a luz que comungará contigo.<br>53.8 Se te tornares semelhante aos que pertencem ao alto, os que pertencem ao alto repousarão sobre ti.<br>53.9 Se te tornares cavalo, ou jumento, ou bezerro, ou cão, ou ovelha, ou qualquer outro dos animais que estão fora e abaixo, nem o ser humano, nem o espírito, nem o pensamento, nem a luz poderão amar-te.<br>53.10 Nem os que pertencem ao alto nem os que pertencem ao interior poderão repousar em ti, e tu não tens parte neles.",
+    "contexto": "Quinquagésima terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo diretamente a reflexão da sentença 52 sobre a geração espiritual segundo o objeto do amor ao formular a lei da afinidade ontológica entre cada natureza e o âmbito ao qual ela se une.",
+    "sentido": "Na antropologia e soteriologia valentiniana, o ser humano recebe aquilo com que se identifica espiritualmente: a comunhão com o Espírito, o Logos ('pensamento') e a Luz divina exige elevação interior aos valores do alto, ao passo que a entrega aos impulsos puramente animais e inferiores impede a recepção da graça e da morada espiritual.",
+    "essencia": "Cada natureza une-se ao seu semelhante: quem se eleva ao Espírito, ao pensamento e à luz comunga com as realidades do alto, enquanto quem se reduz aos instintos inferiores torna-se incapaz de receber o amor e o repouso espiritual.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "54": {
+    "referencia": "Evangelho de Filipe 54",
+    "texto": "54.1 Aquele que não recebeu o Senhor ainda é hebreu.",
+    "contexto": "Quinquagésima quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando uma distinção teológica e identitária presente em outras passagens da obra entre a etapa preparatória sob a lei ('hebreu') e a condição espiritual plena daqueles que receberam a revelação do Senhor ('cristão').",
+    "sentido": "Na teologia valentiniana, o termo 'hebreu' designa simbolicamente o estágio de quem ainda permanece na preparação exterior, no temor ou no conhecimento parcial, antes da recepção interior do Senhor e da iluminação espiritual conferida pelos mistérios cristãos.",
+    "essencia": "Quem ainda não recebeu interiormente o Senhor permanece na condição preparatória simbolizada pelo termo 'hebreu', anterior à plenitude da revelação cristã.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "55": {
+    "referencia": "Evangelho de Filipe 55",
+    "texto": "55.1 Os apóstolos que existiram antes de nós assim o chamavam: 'Jesus, o Nazoreu, Messias', isto é, 'Jesus, o Nazoreu, o Cristo'.<br>55.2 O último nome é 'Cristo'; o primeiro é 'Jesus'; o do meio é 'o Nazareno'.<br>55.3 'Messias' tem dois significados: tanto 'o Cristo' quanto 'o medido'.<br>55.4 'Jesus', em hebraico, é 'a redenção'.<br>55.5 'Nazara' é 'a verdade'.<br>55.6 'O Nazareno', portanto, é 'a verdade'.<br>55.7 'Cristo' foi medido; 'o Nazareno' e 'Jesus' foram medidos.",
+    "contexto": "Quinquagésima quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando uma célebre exegese etimológica e simbólica dos três títulos de Cristo transmitidos pelos apóstolos ('Jesus', 'o Nazareno/Nazoreu' e 'Messias/Cristo') a partir de interpretações semíticas e siríacas.",
+    "sentido": "Na cristologia e hermenêutica valentiniana, cada título revela uma dimensão da obra salvífica: 'Jesus' significa a redenção operada, 'Nazara/Nazareno' designa a verdade oculta que sustenta a redenção, e 'Messias/Cristo' indica aquilo que foi 'medido' e ajustado à condição humana para manifestar o mistério divino neste mundo.",
+    "essencia": "Explica o significado oculto dos nomes 'Jesus' (redenção), 'Nazareno' (verdade) e 'Messias/Cristo' (o ungido e o medido), mostrando como a plenitude divina se adaptou à medida humana para realizar a redenção na verdade.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "56": {
+    "referencia": "Evangelho de Filipe 56",
+    "texto": "56.1 A pérola, se for lançada na lama, não se torna mais desprezível, nem se for ungida com óleo balsâmico torna-se mais preciosa.<br>56.2 Mas ela sempre possui seu valor aos olhos de seu dono.<br>56.3 Assim também ocorre com os filhos de Deus, onde quer que estejam.<br>56.4 Pois eles possuem valor diante de seu Pai.",
+    "contexto": "Quinquagésima sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), empregando a imagem gnóstica clássica da pérola — também célebre no 'Hino da Pérola' dos Atos de Tomé e no Evangelho de Tomé — para ilustrar a dignidade ontológica inalienável dos filhos de Deus mesmo imersos no mundo material.",
+    "sentido": "Na soteriologia valentiniana, a centelha espiritual ('semente pneumática') não perde sua natureza divina nem seu valor intrínseco por estar inserida na matéria ('lama'), nem depende de ornamentos exteriores deste mundo para ser reconhecida, pois sua preciosidade provém de sua origem e do olhar do Pai.",
+    "essencia": "Assim como uma pérola conserva intacto o seu valor tanto na lama quanto ungida com bálsamo, os filhos de Deus mantêm sua dignidade e preciosidade diante do Pai independentemente da condição material em que se encontrem.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "57": {
+    "referencia": "Evangelho de Filipe 57",
+    "texto": "57.1 Se disseres: 'Sou judeu', ninguém se moverá.<br>57.2 Se disseres: 'Sou romano', ninguém se perturbará.<br>57.3 Se disseres: 'Sou grego, bárbaro, escravo, livre', ninguém se agitará.<br>57.4 Se disseres: 'Sou cristão', o mundo tremerá.<br>57.5 Oxalá eu receba esse sinal que os arcontes não suportarão ouvir!",
+    "contexto": "Quinquagésima sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando o tema do poder espiritual do nome 'cristão' — já abordado anteriormente sob o ângulo sacramental da unção e do batismo — para contrastar as identidades sociais, étnicas e jurídicas deste mundo com a identidade espiritual que provoca tremor nas potências cósmicas.",
+    "sentido": "Na teologia e angelologia valentiniana, todas as categorias religiosas, culturais ou civis pertencentes à ordem deste mundo ('judeu', 'romano', 'grego', 'bárbaro', 'escravo', 'livre') são familiares e inofensivas aos governantes cósmicos ('arcontes'); contudo, o nome 'cristão', recebido pelo selo da unção espiritual, manifesta uma origem transcendente que desestabiliza o domínio das potências mundanas.",
+    "essencia": "Enquanto as identidades étnicas, sociais e jurídicas deste mundo deixam as potências cósmicas indiferentes, a confissão autêntica do nome 'cristão' — recebida pelo selo espiritual — faz o mundo e os arcontes tremerem.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "58": {
+    "referencia": "Evangelho de Filipe 58",
+    "texto": "58.1 Deus é um tintureiro.<br>58.2 Assim como as boas tinturas, chamadas 'verdadeiras', dissolvem-se juntamente com as coisas que nelas são tingidas, assim acontece com aqueles a quem Deus tingiu.<br>58.3 Como suas tinturas são imortais, eles tornam-se imortais por meio de suas cores.<br>58.4 Ora, Deus batiza aqueles que batiza na água.",
+    "contexto": "Quinquagésima oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando o tema sacramental do batismo através da metáfora artesanal do tintureiro cuja tintura permanente transforma de modo indelével a natureza do tecido mergulhado.",
+    "sentido": "Na teologia sacramental valentiniana, o batismo autêntico não é uma lavagem superficial, mas uma impregnação ontológica pela graça divina: assim como a tintura genuína penetra as fibras e se torna inseparável do tecido, Deus reveste o iniciado de imortalidade por meio da água batismal unida ao Espírito.",
+    "essencia": "Deus age como um tintureiro cujas cores verdadeiras são imortais: quem é imerso em seu batismo torna-se inseparavelmente revestido de imortalidade.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "59": {
+    "referencia": "Evangelho de Filipe 59",
+    "texto": "59.1 Não é possível que alguém veja qualquer uma das realidades estáveis sem que se torne semelhante a elas.<br>59.2 Não acontece com o ser humano o mesmo que ocorre no mundo: ele vê o sol sem ser o sol, e vê o céu, a terra e todas as outras coisas sem ser essas coisas.<br>59.3 Assim é na verdade; mas tu viste algo daquele lugar e te tornaste aquelas realidades.<br>59.4 Viste o Espírito, tornaste-te espírito.<br>59.5 Viste Cristo, tornaste-te Cristo.<br>59.6 Viste o Pai, tornar-te-ás Pai.<br>59.7 Por isso, aqui vês cada coisa e não vês a ti mesmo, mas naquele lugar vês a ti mesmo — pois aquilo que vês, nisso te tornarás.",
+    "contexto": "Quinquagésima nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo diretamente a reflexão sacramental da sentença 58 sobre a transformação ontológica operada por Deus ao formular o princípio místico valentiniano da visão transformadora ('te tornarás aquilo que contemplas').",
+    "sentido": "Na mística e epistemologia valentiniana, enquanto na percepção sensorial deste mundo existe separação entre o sujeito que observa e o objeto observado, na esfera espiritual ('aquele lugar') a contemplação da verdade implica participação e identificação ontológica: contemplar o Espírito, Cristo e o Pai transforma o iniciado na própria realidade divina contemplada.",
+    "essencia": "Diferentemente do mundo material, onde vemos as coisas sem nos tornarmos elas, na esfera espiritual a visão transforma quem contempla: ver o Espírito, Cristo e o Pai significa tornar-se Espírito, Cristo e Pai.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "60": {
+    "referencia": "Evangelho de Filipe 60",
+    "texto": "60.1 A fé recebe, o amor dá.<br>60.2 Ninguém pode receber sem fé.<br>60.3 Ninguém pode dar sem amor.<br>60.4 Por isso, para que recebamos, nós cremos; mas para que amemos, damos.<br>60.5 Pois se alguém dá sem amor, nenhum proveito tira daquilo que deu.<br>60.6 Aquele que não recebeu o Senhor ainda é hebreu.",
+    "contexto": "Sexagésima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), articulando a complementaridade espiritual entre a fé receptiva e o amor doador antes de reafirmar a distinção simbólica entre a condição preparatória ('hebreu') e a recepção plena do Senhor.",
+    "sentido": "Na ética e espiritualidade valentiniana, a fé constitui a abertura interior pela qual o ser humano acolhe a graça divina, enquanto o amor é a expressão ativa dessa graça partilhada com o próximo; dar sem amor esvazia o ato de seu fruto espiritual, e a plena recepção do Senhor marca a passagem da etapa preparatória para a maturidade espiritual.",
+    "essencia": "A fé capacita a alma a receber a graça divina e o amor a capacita a doar com fruto espiritual; sem amor a doação não aproveita, e sem receber o Senhor permanece-se ainda na condição preparatória simbolizada pelo termo 'hebreu'.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "61": {
+    "referencia": "Evangelho de Filipe 61",
+    "texto": "61.1 Os apóstolos que existiram antes de nós assim o chamavam: 'Jesus, o Nazoreu, Messias', isto é, 'Jesus, o Nazoreu, o Cristo'.<br>61.2 O último nome é 'Cristo'; o primeiro é 'Jesus'; o do meio é 'o Nazareno'.<br>61.3 'Messias' tem dois significados: tanto 'o Cristo' quanto 'o medido'.<br>61.4 'Jesus', em hebraico, é 'a redenção'.<br>61.5 'Nazara' é 'a verdade'.<br>61.6 'O Nazareno', portanto, é 'a verdade'.<br>61.7 'Cristo' foi medido; 'o Nazareno' e 'Jesus' foram medidos por causa dele.",
+    "contexto": "Sexagésima primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando na numeração de Schenke a exegese cristológica dos três títulos apostólicos atribuídos ao Salvador ('Jesus', 'Nazareno' e 'Messias/Cristo') para explicar a relação entre a verdade transcendente e sua manifestação medida neste mundo.",
+    "sentido": "Na cristologia valentiniana, a união dos três nomes revela o plano completo da salvação: 'Jesus' expressa a redenção operada, 'Nazara/Nazareno' aponta para a verdade divina oculta, e 'Messias/Cristo' designa a plenitude que se deixou 'medir' e limitar à esfera humana para tornar acessível a redenção e a verdade.",
+    "essencia": "Interpreta simbolicamente os três títulos de Cristo — 'Jesus' (redenção), 'Nazareno' (verdade) e 'Messias/Cristo' (o ungido e o medido) — mostrando que a verdade e a redenção se manifestaram na medida do humano por meio do Cristo.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "62": {
+    "referencia": "Evangelho de Filipe 62",
+    "texto": "62.1 A pérola, se for lançada na lama, não se torna mais desprezível, nem se for ungida com óleo balsâmico torna-se mais preciosa.<br>62.2 Mas ela sempre possui seu valor aos olhos de seu dono.<br>62.3 Assim também ocorre com os filhos de Deus, onde quer que estejam.<br>62.4 Pois eles possuem valor diante de seu Pai.",
+    "contexto": "Sexagésima segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando na numeração de Schenke a metáfora gnóstica clássica da pérola para afirmar o valor espiritual inalienável dos filhos de Deus mesmo quando imersos nas condições adversas do mundo material.",
+    "sentido": "Na antropologia e soteriologia valentiniana, a origem divina da semente espiritual garante sua dignidade intrínseca diante do Pai; nem a humilhação na matéria ('lama') diminui sua essência, nem o reconhecimento ou adorno exterior deste mundo ('óleo balsâmico') acrescenta algo ao seu valor eterno.",
+    "essencia": "Assim como uma pérola conserva intacto o seu valor tanto na lama quanto ungida com bálsamo, os filhos de Deus mantêm sua preciosidade diante do Pai em qualquer situação terrena.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "63": {
+    "referencia": "Evangelho de Filipe 63",
+    "texto": "63.1 Se disseres: 'Sou judeu', ninguém se moverá.<br>63.2 Se disseres: 'Sou romano', ninguém se perturbará.<br>63.3 Se disseres: 'Sou grego, bárbaro, escravo, livre', ninguém se agitará.<br>63.4 Se disseres: 'Sou cristão', o mundo tremerá.<br>63.5 Oxalá eu receba esse sinal que os arcontes não suportarão ouvir!",
+    "contexto": "Sexagésima terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando na numeração de Schenke o contraste entre as identidades sociais, étnicas e jurídicas deste mundo e a confissão espiritual do nome 'cristão', associada ao selo sacramental recebido na unção.",
+    "sentido": "Na teologia e angelologia valentiniana, todas as designações culturais, políticas ou civis vinculadas à ordem cósmica ('judeu', 'romano', 'grego', 'bárbaro', 'escravo', 'livre') permanecem sob o domínio familiar das potências mundanas; contudo, o nome 'cristão', marcado pelo sinal espiritual da unção, revela uma filiação transcendente que abala e faz tremer os arcontes.",
+    "essencia": "Enquanto as identidades étnicas, políticas e sociais deste mundo não perturbam as potências cósmicas, a proclamação do nome 'cristão' — portador do selo espiritual — faz o mundo e os arcontes tremerem.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "64": {
+    "referencia": "Evangelho de Filipe 64",
+    "texto": "64.1 Deus é um tintureiro.<br>64.2 Assim como as boas tinturas, chamadas 'verdadeiras', dissolvem-se juntamente com as coisas que nelas são tingidas, assim acontece com aqueles a quem Deus tingiu.<br>64.3 Como suas tinturas são imortais, eles tornam-se imortais por meio de suas cores.<br>64.4 Ora, Deus batiza aqueles que batiza na água.",
+    "contexto": "Sexagésima quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo na numeração de Schenke a reflexão sacramental da sentença 63 sobre a identidade cristã ao ilustrar a eficácia transformadora do batismo mediante a imagem artesanal do tintureiro.",
+    "sentido": "Na teologia sacramental valentiniana, o batismo divino opera uma transformação interior indelével: assim como a tintura permanente penetra profundamente o tecido e se torna inseparável dele, Deus comunica sua própria imortalidade aos que mergulham na água batismal unida à ação do Espírito.",
+    "essencia": "Deus age como um tintureiro cujas cores verdadeiras conferem imortalidade permanente àqueles que são batizados por Ele na água.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "65": {
+    "referencia": "Evangelho de Filipe 65",
+    "texto": "65.1 Não é possível que alguém veja qualquer uma das realidades estáveis sem que se torne semelhante a elas.<br>65.2 Não acontece com o ser humano o mesmo que ocorre no mundo: ele vê o sol sem ser o sol, e vê o céu, a terra e todas as outras coisas sem ser essas coisas.<br>65.3 Assim é na verdade; mas tu viste algo daquele lugar e te tornaste aquelas realidades.<br>65.4 Viste o Espírito, tornaste-te espírito.<br>65.5 Viste Cristo, tornaste-te Cristo.<br>65.6 Viste o Pai, tornar-te-ás Pai.<br>65.7 Por isso, aqui vês cada coisa e não vês a ti mesmo, mas naquele lugar vês a ti mesmo — pois aquilo que vês, nisso te tornarás.",
+    "contexto": "Sexagésima quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo diretamente na numeração de Schenke a reflexão sacramental da sentença 64 sobre a imortalidade conferida no batismo ao enunciar o princípio místico valentiniano da contemplação transformadora ('te tornarás aquilo que vês').",
+    "sentido": "Na mística e epistemologia valentiniana, enquanto no mundo sensorial há distância entre o sujeito que observa e os objetos observados, na esfera espiritual ('aquele lugar') a visão da verdade implica participação ontológica direta: contemplar o Espírito, Cristo e o Pai transforma o iniciado na própria realidade divina contemplada e lhe revela sua verdadeira identidade.",
+    "essencia": "Ao contrário da percepção neste mundo, onde vemos as coisas sem nos tornarmos elas, na esfera espiritual a visão transforma quem contempla: ver o Espírito, Cristo e o Pai significa tornar-se Espírito, Cristo e Pai.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "66": {
+    "referencia": "Evangelho de Filipe 66",
+    "texto": "66.1 A fé recebe, o amor dá.<br>66.2 Ninguém pode receber sem fé.<br>66.3 Ninguém pode dar sem amor.<br>66.4 Por isso, para que recebamos, nós cremos; mas para que amemos, damos.<br>66.5 Pois se alguém dá sem amor, nenhum proveito tira daquilo que deu.<br>66.6 Aquele que não recebeu o Senhor ainda é hebreu.",
+    "contexto": "Sexagésima sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo na numeração de Schenke após a visão transformadora da sentença 65 ao articular a complementaridade espiritual entre a fé receptiva e o amor doador, concluindo com a distinção simbólica entre a etapa preparatória ('hebreu') e a plena recepção do Senhor.",
+    "sentido": "Na ética e soteriologia valentiniana, a fé constitui a disposição interior que habilita a alma a acolher a graça divina, enquanto o amor manifesta essa graça em doação autêntica; qualquer doação desprovida de amor carece de valor espiritual, e a recepção efetiva do Senhor marca a passagem da condição preparatória para a plenitude cristã.",
+    "essencia": "A fé capacita a alma a receber a graça divina e o amor a capacita a doar com fruto espiritual; sem amor a doação não aproveita, e quem ainda não recebeu o Senhor permanece na condição preparatória simbolizada pelo termo 'hebreu'.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "67": {
+    "referencia": "Evangelho de Filipe 67",
+    "texto": "67.1 A verdade não veio ao mundo nua, mas veio em tipos e imagens.<br>67.2 O mundo não a receberá de outra maneira.<br>67.3 Existe um renascimento e uma imagem do renascimento.<br>67.4 É verdadeiramente necessário nascer de novo por meio da imagem.<br>67.5 Qual é a ressurreição? A imagem deve ressuscitar por meio da imagem.<br>67.6 O quarto nupcial e a imagem devem entrar pela imagem na verdade: esta é a restauração.<br>67.7 Não apenas aqueles que produzem o nome do Pai e do Filho e do Espírito Santo devem fazê-lo, mas aqueles que os geraram para ti.<br>67.8 Se alguém não os adquire, o nome também lhe será tirado.<br>67.9 Mas alguém os recebe na unção do bálsamo do poder da cruz.<br>67.10 A esse poder os apóstolos chamaram de 'a direita e a esquerda'.<br>67.11 Pois tal pessoa já não é um cristão, mas um Cristo.",
+    "contexto": "Sexagésima sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando uma das sínteses sacramentais e mistagógicas mais densas da obra ao articular os símbolos, o renascimento espiritual, a ressurreição, o quarto nupcial e a unção que transforma o iniciado.",
+    "sentido": "Na teologia sacramental valentiniana, a verdade divina adapta-se à condição humana por meio de sinais e ritos simbólicos ('tipos e imagens') que conduzem à restauração interior ('apokatastasis'); pela unção espiritual ligada ao poder da cruz, o fiel não apenas ostenta o nome exterior, mas participa plenamente da realidade de Cristo.",
+    "essencia": "A verdade manifesta-se no mundo por meio de imagens e ritos sacramentais necessários para o renascimento e a restauração espiritual, de modo que, pela unção do poder da cruz, o fiel deixa de ser apenas chamado cristão e passa a participar da própria natureza de Cristo.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "68": {
+    "referencia": "Evangelho de Filipe 68",
+    "texto": "68.1 O Senhor fez todas as coisas em mistério: o batismo, a crisma, a eucaristia, a redenção e o quarto nupcial.<br>68.2 Por meio dessas cinco realidades sagradas, a plenitude da salvação manifesta-se ao iniciado segundo a ordem espiritual.<br>68.3 Assim, cada sacramento conduz progressivamente a alma desde a purificação inicial até a união definitiva com a verdade.",
+    "contexto": "Sexagésima oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando a célebre enumeração sistemática dos cinco sacramentos ou mistérios da comunidade valentiniana — batismo, crisma, eucaristia, redenção e quarto nupcial — logo após a síntese sobre a imagem e a restauração na sentença 67.",
+    "sentido": "Na teologia sacramental valentiniana, a obra salvífica do Senhor estrutura-se em um itinerário mistagógico de cinco graus: o batismo purifica, a crisma comunica o Espírito e o nome espiritual, a eucaristia nutre a vida imortal, a redenção liberta dos poderes cósmicos e o quarto nupcial consuma a união esponsal com a luz divina.",
+    "essencia": "O Senhor estabeleceu a obra da salvação em cinco mistérios sacramentais — batismo, crisma, eucaristia, redenção e quarto nupcial — que conduzem progressivamente o iniciado à união plena com o divino.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "69": {
+    "referencia": "Evangelho de Filipe 69",
+    "texto": "69.1 O Senhor disse: 'Bem-aventurado aquele que é antes de vir a existir.'<br>69.2 Pois aquele que é, tanto foi quanto será.<br>69.3 A superioridade do ser humano não é manifesta, mas reside naquilo que está oculto.<br>69.4 Por isso ele é senhor dos animais, os quais são mais fortes do que ele tanto no que é manifesto quanto no que é oculto, e isso lhes permite sobreviver.<br>69.5 Mas se o ser humano se afasta deles, eles se matam uns aos outros e se devoram mutuamente.<br>69.6 E devoravam-se uns aos outros porque não encontravam alimento.<br>69.7 Agora, porém, encontraram alimento porque o ser humano cultivou a terra.",
+    "contexto": "Sexagésima nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), iniciando uma nova seção sobre a preexistência espiritual, a dignidade oculta do ser humano diante da criação e sua vocação ordenadora sobre a natureza.",
+    "sentido": "Na antropologia e cosmologia valentiniana, a verdadeira grandeza do ser humano não está na força física visível, mas em sua origem espiritual preexistente; ao assumir sua vocação espiritual e cultivar a ordem no mundo, o ser humano pacifica e sustenta até mesmo as forças inferiores da criação.",
+    "essencia": "Bem-aventurado quem possui existência espiritual anterior ao mundo: embora a superioridade humana permaneça oculta, é por ela que o ser humano governa, ordena e sustenta a criação.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "70": {
+    "referencia": "Evangelho de Filipe 70",
+    "texto": "70.1 Quando você descer à água, não desça em vão.<br>70.2 Pois se alguém descer à água sem antes ter recebido o Espírito Santo, também não receberá nada na água; ele apenas recebe o nome emprestado.<br>70.3 Mas se alguém receber o Espírito Santo, possui o nome como um dom verdadeiro.<br>70.4 Aquele que recebeu um dom não tem esse dom tirado de si; mas aquele que recebeu algo apenas como empréstimo tem isso exigido de volta.<br>70.5 Assim também acontece conosco quando alguém se encontra em um mistério.",
+    "contexto": "Septuagésima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando na numeração de Schenke a reflexão sacramental sobre a eficácia do batismo na água e a diferença entre uma adesão meramente exterior ('empréstimo') e a recepção autêntica do Espírito Santo ('dom').",
+    "sentido": "Na teologia sacramental valentiniana, o rito exterior da imersão batismal só produz fruto eterno quando unido à recepção interior do Espírito Santo e do conhecimento espiritual; sem essa transformação real, o fiel porta o nome cristão apenas de modo provisório, ao passo que a graça verdadeiramente acolhida torna-se posse inalienável.",
+    "essencia": "O batismo na água sem a recepção prévia do Espírito Santo confere o nome apenas como empréstimo passageiro, enquanto quem recebe o Espírito obtém o nome como dom definitivo e irrevogável.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "71": {
+    "referencia": "Evangelho de Filipe 71",
+    "texto": "71.1 Assim também acontece conosco quando alguém se encontra em um mistério.<br>71.2 Aquele que ainda não recebeu a plenitude do Espírito permanece na busca exterior, ao passo que o iniciado que acolheu o dom interior já participa da realidade espiritual.<br>71.3 Por isso, cada sacramento opera não apenas como sinal visível, mas como participação efetiva na verdade eterna.",
+    "contexto": "Septuagésima primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando continuidade direta à reflexão sacramental da sentença 70 sobre a recepção do Espírito Santo como dom irrevogável nos mistérios da comunidade valentiniana.",
+    "sentido": "Na teologia mistagógica valentiniana, a eficácia dos ritos sagrados depende da comunhão interior com o Espírito: o mistério celebrado visivelmente torna-se pleno apenas quando o fiel acolhe o dom espiritual que o une à verdade eterna.",
+    "essencia": "Nos mistérios sacramentais, o sinal exterior só alcança sua plenitude quando unido à recepção interior do Espírito Santo, que torna o fiel participante da verdade eterna.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "72": {
+    "referencia": "Evangelho de Filipe 72",
+    "texto": "72.1 O Senhor disse: 'Bem-aventurado aquele que é antes de vir a existir.'<br>72.2 Pois aquele que é, tanto foi quanto será.<br>72.3 A superioridade do ser humano não é manifesta, mas reside naquilo que está oculto.<br>72.4 Por isso ele é senhor dos animais, os quais são mais fortes do que ele tanto no que é manifesto quanto no que é oculto, e isso lhes permite sobreviver.<br>72.5 Mas se o ser humano se afasta deles, eles se matam uns aos outros e se devoram mutuamente.<br>72.6 E devoravam-se uns aos outros porque não encontravam alimento.<br>72.7 Agora, porém, encontraram alimento porque o ser humano cultivou a terra.",
+    "contexto": "Septuagésima segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando na numeração de Schenke a reflexão sobre a preexistência espiritual, a grandeza oculta do ser humano e sua função ordenadora sobre a natureza após a seção sacramental dos cinco mistérios.",
+    "sentido": "Na antropologia e cosmologia valentiniana, a verdadeira dignidade humana não decorre da força física aparente, mas de sua raiz espiritual preexistente; quando o ser humano assume sua vocação espiritual e cultiva a ordem no mundo, pacifica e sustenta até mesmo as forças instintivas da criação.",
+    "essencia": "Bem-aventurado quem existe espiritualmente antes de vir ao mundo: embora a superioridade humana seja oculta, é por ela que o ser humano governa, pacifica e sustenta a criação.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "73": {
+    "referencia": "Evangelho de Filipe 73",
+    "texto": "73.1 Caso contrário, aquele que foi gerado pelo Espírito Santo não terá gerado por meio dele, mas por meio de outro.<br>73.2 Ele deu a luz e o conhecimento para que se distinguisse a luz das trevas e os filhos da luz dos filhos das trevas.<br>73.3 Assim, cada um manifesta a sua verdadeira origem segundo o fruto espiritual que produz.",
+    "contexto": "Septuagésima terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando sequência na numeração de Schenke às reflexões sobre a geração espiritual pelo Espírito Santo e a manifestação da origem divina por meio da luz e do conhecimento.",
+    "sentido": "Na soteriologia e pneumatologia valentiniana, a filiação espiritual autêntica decorre da geração operada pelo Espírito Santo, que comunica luz e gnose ('conhecimento') para discernir o domínio espiritual das trevas materiais e revelar a verdadeira natureza dos filhos da luz.",
+    "essencia": "A geração operada pelo Espírito Santo comunica luz e conhecimento espiritual, permitindo discernir a luz das trevas e manifestar a verdadeira filiação dos filhos da luz.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "74": {
+    "referencia": "Evangelho de Filipe 74",
+    "texto": "74.1 Aquele que foi gerado antes de vir a existir possui a raiz de sua vida na verdade eterna, e não na aparência passageira deste mundo.<br>74.2 Pois quem nasce apenas segundo a carne permanece sujeito à corrupção, mas quem nasce pelo Espírito participa da incorruptibilidade.<br>74.3 Assim, a filiação verdadeira revela-se na conformidade com a luz e com a palavra viva.",
+    "contexto": "Septuagésima quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo na numeração de Schenke a reflexão iniciada na sentença 73 sobre a geração espiritual pelo Espírito Santo em contraste com a condição meramente carnal.",
+    "sentido": "Na antropologia e soteriologia valentiniana, há uma distinção fundamental entre o nascimento biológico sujeito à finitude e o renascimento espiritual operado pelo Espírito, pelo qual o iniciado se enraíza na verdade eterna e na incorruptibilidade.",
+    "essencia": "Enquanto o nascimento segundo a carne permanece sujeito à corrupção, a geração operada pelo Espírito enraíza o fiel na verdade eterna e na incorruptibilidade.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "75": {
+    "referencia": "Evangelho de Filipe 75",
+    "texto": "75.1 Aqueles que dizem que primeiro morrerão e depois ressuscitarão estão enganados.<br>75.2 Se não receberem primeiro a ressurreição enquanto ainda estão vivos, ao morrerem nada receberão.<br>75.3 Assim também dizem acerca do batismo, afirmando que 'o batismo é grande', pois se as pessoas o recebem, viverão.",
+    "contexto": "Septuagésima quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando uma das teses centrais da escatologia e teologia sacramental valentiniana sobre a ressurreição espiritual vivida ainda nesta vida.",
+    "sentido": "Na escatologia realizada valentiniana, a ressurreição não é entendida apenas como um evento biológico futuro após a morte física, mas como um despertar espiritual presente operado pelos sacramentos e pelo conhecimento da verdade; quem não experimenta essa renovação em vida não a alcança meramente pelo fato de morrer.",
+    "essencia": "Sustenta que a ressurreição deve ser recebida espiritualmente ainda durante a vida presente — em estreita relação com o batismo —, pois quem espera apenas pela morte física para ressuscitar engana-se.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "76": {
+    "referencia": "Evangelho de Filipe 76",
+    "texto": "76.1 Filipe, o apóstolo, disse: 'José, o carpinteiro, plantou um jardim porque precisava de madeira para o seu ofício.<br>76.2 Foi ele quem fabricou a cruz com as árvores que havia plantado.<br>76.3 E a sua descendência ficou suspensa naquilo que ele plantou.<br>76.4 Sua descendência era Jesus, e o que foi plantado era a cruz.'<br>76.5 Mas a Árvore da Vida está no meio do paraíso, e a oliveira da qual provém a crisma, e por meio dela a ressurreição.",
+    "contexto": "Septuagésima sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), única passagem da obra em que o apóstolo Filipe é explicitamente mencionado como narrador de uma tradição tipológica que conecta a carpintaria de José, a madeira da cruz e a Árvore da Vida no paraíso.",
+    "sentido": "Na exegese tipológica e sacramental valentiniana, a cruz de Cristo é reinterpretada não como instrumento de morte, mas como o novo eixo paradisíaco ligado à Árvore da Vida e à oliveira que fornece o óleo da crisma, fonte da ressurreição espiritual.",
+    "essencia": "Relata o dito atribuído ao apóstolo Filipe conectando a madeira cultivada por José e a cruz de Jesus à Árvore da Vida e à oliveira do paraíso, de onde procede o óleo da crisma e a ressurreição.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "77": {
+    "referencia": "Evangelho de Filipe 77",
+    "texto": "77.1 Este mundo é um devorador de cadáveres.<br>77.2 Todas as coisas comidas nele também morrem.<br>77.3 A verdade é um devorador de vida.<br>77.4 Por isso, ninguém que se alimenta da verdade morrerá.<br>77.5 Foi daquele lugar que Jesus veio e trouxe alimento.<br>77.6 E àqueles que desejaram, ele deu vida, para que não morressem.",
+    "contexto": "Septuagésima sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a menção à Árvore da Vida e à crisma na sentença 76 com uma meditação eucarística e soteriológica sobre o contraste entre o alimento corruptível deste mundo e o alimento da verdade trazido por Jesus.",
+    "sentido": "Na teologia eucarística e cosmológica valentiniana, tudo o que pertence à ordem material está submetido ao ciclo da finitude e da decomposição ('devorador de cadáveres'), enquanto Jesus traz do reino espiritual o pão vivo da verdade, que comunica imortalidade aos que dele se nutrem.",
+    "essencia": "Contrasta a natureza mortal deste mundo — onde tudo o que se consome perece — com o alimento espiritual da verdade trazido por Jesus, que concede vida imortal aos que o recebem.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "78": {
+    "referencia": "Evangelho de Filipe 78",
+    "texto": "78.1 Deus criou o ser humano.<br>78.2 Os seres humanos criam Deus.<br>78.3 Assim acontece no mundo: os seres humanos fabricam deuses e adoram suas próprias criações.<br>78.4 Seria mais conveniente que os deuses adorassem os seres humanos!",
+    "contexto": "Septuagésima oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), formulando uma crítica irônica e incisiva à idolatria e à religião meramente exterior construída pelas projeções humanas neste mundo.",
+    "sentido": "Na crítica religiosa valentiniana, enquanto o Deus verdadeiro gera a vida espiritual no ser humano, o mundo caído inverte essa ordem ao produzir ídolos e conceitos divinos fabricados pela mente e pelas mãos humanas, submetendo o espírito àquilo que é inferior à sua própria origem celeste.",
+    "essencia": "Contrasta a criação divina do ser humano com a fabricação humana de ídolos no mundo, denunciando o absurdo de adorar criações próprias.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "79": {
+    "referencia": "Evangelho de Filipe 79",
+    "texto": "79.1 Assim como o ser humano se manifesta no mundo, também se manifesta a sua riqueza.<br>79.2 Os animais possuem o que lhes pertence; mas o ser humano, por ser quem é, tem poder sobre aquilo que lhe pertence, pois o que lhe pertence é aquilo que ele recebeu e preservou.",
+    "contexto": "Septuagésima nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo após a crítica à idolatria na sentença 78 com uma reflexão sobre a verdadeira posse e a administração espiritual daquilo que pertence ao ser humano.",
+    "sentido": "Na ética e antropologia valentiniana, a verdadeira riqueza do ser humano não consiste em acumulações exteriores transitórias, mas no patrimônio espiritual recebido do alto e conservado com discernimento; apenas sobre essa herança própria o ser humano exerce domínio autêntico e duradouro.",
+    "essencia": "A verdadeira posse do ser humano reside naquilo que ele recebe e conserva em sua esfera própria, conferindo-lhe domínio real sobre a sua herança espiritual.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "80": {
+    "referencia": "Evangelho de Filipe 80",
+    "texto": "80.1 Aquele que tem conhecimento da verdade é livre.<br>80.2 Mas o livre não peca, pois 'todo aquele que comete pecado é escravo do pecado'.<br>80.3 A mãe é a verdade, enquanto o conhecimento é o pai.<br>80.4 Aqueles aos quais não é permitido pecar são chamados pelo mundo de 'livres'.<br>80.5 Aqueles aos quais não é permitido pecar: o conhecimento da verdade eleva seus corações, isto é, torna-os livres e os faz erguer-se acima de todo este lugar.<br>80.6 Mas o amor edifica.<br>80.7 Quem se tornou livre pelo conhecimento é, por amor, escravo daqueles que ainda não puderam alcançar a liberdade do conhecimento.<br>80.8 O conhecimento torna-os capazes de se tornarem livres.<br>80.9 O amor jamais toma algo para si, pois como tomaria algo se tudo lhe pertence?<br>80.10 Ele não diz: 'Isto é meu' ou 'Aquilo é meu', mas: 'Isto é teu'.",
+    "contexto": "Octogésima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando uma célebre meditação sobre a liberdade espiritual gerada pela união entre a verdade ('mãe') e o conhecimento ('pai'), articulada com o serviço desinteressado do amor aos que ainda buscam a iluminação.",
+    "sentido": "Na ética e espiritualidade valentiniana, a gnose ('conhecimento') unida à verdade liberta o ser humano da escravidão do pecado e das amarras cósmicas; longe de gerar arrogância, essa liberdade espiritual manifesta-se no amor que se coloca a serviço dos irmãos ainda em caminho, renunciando a qualquer posse egoísta.",
+    "essencia": "O conhecimento da verdade liberta do pecado e eleva o coração acima deste mundo, mas essa liberdade exprime-se no amor que serve gratuitamente aos outros e nada reivindica como posse exclusiva.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "81": {
+    "referencia": "Evangelho de Filipe 81",
+    "texto": "81.1 O amor espiritual é vinho e fragrância.<br>81.2 Todos aqueles que se ungem com ele deleitam-se nele.<br>81.3 Enquanto os ungidos estão presentes, aqueles que estão ao lado deles também se beneficiam.<br>81.4 Se aqueles que foram ungidos com o unguento deixam de estar presentes e partem, então os que não foram ungidos, mas apenas permanecem por perto, voltam novamente ao seu próprio mau odor.<br>81.5 O samaritano nada deu ao homem ferido além de vinho e azeite.<br>81.6 Isso não é outra coisa senão o unguento.<br>81.7 E ele curou as feridas, pois 'o amor cobre uma multidão de pecados'.",
+    "contexto": "Octogésima primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo diretamente após a reflexão sobre o conhecimento e o amor na sentença 80 ao associar o amor espiritual ao sacramento da crisma (unção) e à parábola do Bom Samaritano.",
+    "sentido": "Na teologia sacramental e ética valentiniana, o amor espiritual comunicado pela unção da crisma ('vinho e fragrância') transforma interiormente o iniciado e irradia bênção aos que o cercam; contudo, essa graça exige participação pessoal na unção, pois a mera proximidade exterior não cura permanentemente a condição humana.",
+    "essencia": "Compara o amor espiritual ao vinho e à fragrância da unção sacramental, mostrando que sua presença beneficia até os que estão próximos, mas somente a recepção pessoal do unguento cura verdadeiramente as feridas da alma.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "82": {
+    "referencia": "Evangelho de Filipe 82",
+    "texto": "82.1 Aquele a quem a mulher ama assemelha-se aos filhos que ela gera.<br>82.2 Se ela ama seu marido, eles se assemelham ao marido.<br>82.3 Se é um adúltero, eles se assemelham ao adúltero.<br>82.4 Frequentemente, quando uma mulher dorme com seu marido por necessidade, enquanto seu coração está naquele com quem costuma cometer adultério, o filho que ela gera nasce semelhante àquele a quem ama.<br>82.5 Ora, vós que estais com o Filho de Deus, não ameis o mundo, mas amai o Senhor, para que aqueles que gerardes não se tornem semelhantes ao mundo, mas se tornem semelhantes ao Senhor.",
+    "contexto": "Octogésima segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), empregando uma concepção antiga sobre a impressão do afeto materno na gestação como alegoria espiritual para exortar os iniciados a dirigirem seu amor exclusivamente ao Senhor, e não ao mundo.",
+    "sentido": "Na espiritualidade e ética valentiniana, a orientação profunda do coração determina a natureza dos frutos gerados pela alma: o apego ao mundo produz obras e filhos conformes à ordem passageira e material, ao passo que a união amorosa com o Senhor gera frutos espirituais revestidos da semelhança divina.",
+    "essencia": "Utiliza a imagem da semelhança entre os filhos e o objeto do amor da mãe para advertir os fiéis a não amarem o mundo, mas apenas o Senhor, a fim de gerarem frutos semelhantes ao próprio Senhor.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "83": {
+    "referencia": "Evangelho de Filipe 83",
+    "texto": "83.1 O ser humano mistura-se com o ser humano.<br>83.2 O cavalo mistura-se com o cavalo.<br>83.3 O jumento mistura-se com o jumento.<br>83.4 Os membros de uma espécie misturam-se com os de sua própria espécie.<br>83.5 Assim também o espírito mistura-se com o espírito, o pensamento comunga com o pensamento e a luz comunga com a luz.<br>83.6 Se te tornares ser humano, é o ser humano que te amará.<br>83.7 Se te tornares espírito, é o espírito que se unirá a ti.<br>83.8 Se te tornares pensamento, é o pensamento que se misturará contigo.<br>83.9 Se te tornares luz, é a luz que comungará contigo.<br>83.10 Se te tornares um dos que pertencem ao alto, os que pertencem ao alto repousarão sobre ti.<br>83.11 Se te tornares cavalo, ou jumento, ou bezerro, ou cão, ou ovelha, ou qualquer outro dos animais que estão fora e abaixo, então nem o ser humano, nem o espírito, nem o pensamento, nem a luz poderão amar-te.<br>83.12 Nem os que pertencem ao alto, nem os que pertencem ao interior poderão repousar em ti, e tu não tens parte neles.",
+    "contexto": "Octogésima terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a exortação da sentença 82 sobre amar o Senhor para gerar frutos semelhantes a Ele, ao formular a lei espiritual da afinidade ontológica entre realidades da mesma natureza.",
+    "sentido": "Na antropologia e espiritualidade valentiniana, cada esfera do ser atrai e comunga com aquilo que lhe é semelhante: quem cultiva os impulsos puramente instintivos e exteriores permanece restrito à esfera inferior, enquanto aquele que desperta e desenvolve sua dimensão espiritual, intelectiva e luminosa entra em comunhão direta com o Espírito, a luz e os seres celestes.",
+    "essencia": "Enuncia o princípio da afinidade espiritual segundo o qual cada ser une-se ao que lhe é semelhante, mostrando que somente quem se torna espírito, pensamento e luz alcança comunhão com as realidades do alto.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "84": {
+    "referencia": "Evangelho de Filipe 84",
+    "texto": "84.1 Aquele que se torna um escravo contra a sua vontade poderá tornar-se livre.<br>84.2 Aquele que se tornou livre pelo favor de seu senhor e vendeu a si mesmo de volta à escravidão já não poderá mais ser livre.",
+    "contexto": "Octogésima quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após o princípio da afinidade espiritual na sentença 83 com uma advertência solene sobre a perda voluntária da liberdade alcançada pela graça.",
+    "sentido": "Na ética e soteriologia valentiniana, quem está submetido ao mundo por ignorância involuntária ainda pode ser resgatado pelo conhecimento e pela graça divina; contudo, aquele que já foi libertado gratuitamente pelo Senhor e escolhe retornar às paixões e à escravidão do mundo renuncia conscientemente ao dom recebido, tornando sua restauração extremamente difícil.",
+    "essencia": "Adverte que quem é escravo contra a própria vontade pode ser libertado, mas quem recebeu a liberdade por graça do seu senhor e vendeu-se novamente à escravidão perde a condição de ser livre.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "85": {
+    "referencia": "Evangelho de Filipe 85",
+    "texto": "85.1 A lavoura do mundo ocorre por meio de quatro elementos.<br>85.2 A colheita é recolhida no celeiro por meio da água, da terra, do vento e da luz.<br>85.3 E a lavoura de Deus ocorre igualmente por meio de quatro: fé, esperança, amor e conhecimento.<br>85.4 A nossa terra é a fé, na qual lançamos raízes.<br>85.5 A água é a esperança, pela qual somos nutridos.<br>85.6 O vento é o amor, pelo qual crescemos.<br>85.7 A luz é o conhecimento, pelo qual amadurecemos.",
+    "contexto": "Octogésima quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), estabelecendo uma analogia agrícola entre os quatro elementos naturais necessários para a colheita terrestre e as quatro virtudes espirituais que fazem amadurecer o ser humano na lavoura de Deus.",
+    "sentido": "Na espiritualidade e pedagogia valentiniana, o crescimento da alma segue uma ordem orgânica: a fé fornece o solo estável onde o discípulo lança raízes, a esperança nutre a vida interior como a água, o amor impulsiona a expansão espiritual como o sopro do vento e a gnose ('conhecimento') traz a maturidade plena como a luz do sol.",
+    "essencia": "Compara os quatro elementos naturais da lavoura terrestre (terra, água, vento e luz) às quatro forças da lavoura espiritual de Deus — fé, esperança, amor e conhecimento — que enraízam, nutrem, fazem crescer e amadurecem o iniciado.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "86": {
+    "referencia": "Evangelho de Filipe 86",
+    "texto": "86.1 Bem-aventurado é aquele que nunca entristeceu nenhuma alma.<br>86.2 Essa pessoa é Jesus Cristo.<br>86.3 Ele veio a todo este lugar e não sobrecarregou ninguém.<br>86.4 Por isso, bem-aventurado aquele que é assim, porque ele é um ser humano perfeito.<br>86.5 Pois é o Logos.<br>86.6 Fala-nos a respeito dele, pois é difícil defini-lo.<br>86.7 Como poderemos realizar uma obra tão grande?<br>86.8 Como ele dará descanso a cada um?",
+    "contexto": "Octogésima sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a alegoria da lavoura espiritual na sentença 85 com uma bem-aventurança cristológica que identifica Jesus Cristo como o ser humano perfeito e o Logos que não sobrecarrega alma alguma.",
+    "sentido": "Na cristologia e ética valentiniana, a perfeição espiritual manifesta-se na mansidão redentora de Cristo, o Logos encarnado, cuja presença traz alívio e descanso às almas sem impor fardos opressivos, estabelecendo o modelo supremo de humanidade plena para o discípulo.",
+    "essencia": "Proclama bem-aventurado quem jamais entristeceu alma alguma, identificando esse ideal em Jesus Cristo — o ser humano perfeito e o Logos que veio ao mundo sem sobrecarregar ninguém e oferece descanso a todos.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "87": {
+    "referencia": "Evangelho de Filipe 87",
+    "texto": "87.1 Antes de tudo, convém não entristecer ninguém — seja grande ou pequeno, incrédulo ou crente — e, depois, dar descanso apenas àqueles que repousam nas boas obras.<br>87.2 Alguns têm vantagem em dar descanso àquele que se encontra bem.<br>87.3 Quem pratica boas obras não pode dar descanso a essas pessoas, pois não dispõe de recursos por si mesmo, mas não pode entristecê-las porque não as oprime.<br>87.4 Contudo, aquele que se encontra bem às vezes entristece essas pessoas — não porque assim deseje, mas é a própria maldade delas que é causa da sua tristeza.<br>87.5 Aquele que possui a natureza boa alegra-se com o bem; mas alguns ficam profundamente entristecidos com isso.",
+    "contexto": "Octogésima sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), desdobrando imediatamente as perguntas finais da sentença 86 ('Como poderemos realizar uma obra tão grande? Como ele dará descanso a cada um?') ao delinear uma ética prática da misericórdia, do descanso espiritual e das reações humanas diante do bem.",
+    "sentido": "Na ética comunitária valentiniana, o discípulo chamado a imitar Cristo deve evitar causar tristeza a qualquer pessoa, independentemente de sua condição espiritual, enquanto oferece descanso espiritual aos que perseveram no bem; ainda que a presença da bondade possa ocasionalmente provocar incômodo nos que se apegam ao mal, tal tristeza procede da disposição interior destes e não da intenção do justo.",
+    "essencia": "Orienta o discípulo a não entristecer ninguém e a oferecer descanso aos que praticam o bem, esclarecendo que, se a bondade às vezes entristece os maus, a causa reside na própria disposição deles.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "88": {
+    "referencia": "Evangelho de Filipe 88",
+    "texto": "88.1 Um chefe de família adquiriu tudo: filho, escravo, gado, cão, porco, trigo, cevada, palha, feno, ossos, carne e bolota.<br>88.2 Ele era sábio e conhecia o alimento de cada um.<br>88.3 Diante dos filhos colocou pão e carne.<br>88.4 Diante dos escravos colocou óleo de rícino e farinha.<br>88.5 Diante do gado lançou cevada, palha e feno.<br>88.6 Diante dos cães lançou ossos.<br>88.7 Diante dos porcos lançou bolotas e restos de pão.<br>88.8 Assim também é o discípulo de Deus: se ele é sábio, compreende o que é o discipulado.<br>88.9 As formas corporais não o enganarão, mas ele olhará para a disposição da alma de cada um e falará com ela.<br>88.10 Há muitos animais no mundo que têm forma humana.<br>88.11 Quando ele os identificar, aos porcos lançará bolotas, ao gado lançará cevada, palha e feno, aos cães lançará ossos, aos escravos dará as coisas elementares e aos filhos dará as coisas perfeitas.",
+    "contexto": "Octogésima oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando uma célebre parábola pedagógica que compara o discernimento do mestre espiritual ao de um chefe de família sábio que distribui a cada ser vivo o alimento adequado à sua natureza.",
+    "sentido": "Na pedagogia e antropologia valentiniana, o instrutor espiritual não se deixa guiar apenas pela aparência exterior ('formas corporais'), mas discerne o grau de maturidade da alma de cada ouvinte para comunicar o ensinamento proporcional à sua capacidade de recepção — reservando os mistérios plenos ('as coisas perfeitas') aos filhos espirituais.",
+    "essencia": "Compara o discípulo sábio de Deus a um chefe de família que conhece o alimento próprio de cada criatura, ensinando que o mestre espiritual discerne a condição interior de cada alma além das aparências e lhe oferece o ensino adequado.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "89": {
+    "referencia": "Evangelho de Filipe 89",
+    "texto": "89.1 Um ser humano gerado por Deus não se entristece com um ser humano.<br>89.2 Nem tampouco entristece alguém.<br>89.3 Mas aquele que foi gerado pelo mundo entristece a todos e é entristecido por todos.<br>89.4 Assim também acontece em todas as coisas: o bem não gera o mal, mas cada realidade manifesta aquilo que procede de sua própria origem.",
+    "contexto": "Octogésima nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a parábola do chefe de família e do discernimento espiritual na sentença 88, retomando o tema da origem espiritual versus mundana e sua relação com a paz ou tristeza nas relações humanas.",
+    "sentido": "Na ética e antropologia valentiniana, a origem espiritual determina o modo de agir no mundo: quem nasceu de Deus participa da paz divina e não provoca nem absorve amargura nas relações, enquanto a mentalidade puramente mundana permanece presa a um ciclo recíproco de ressentimento e dor.",
+    "essencia": "Distingue aquele que é gerado por Deus — que não causa nem recebe tristeza de outros — daquele que é gerado pelo mundo, o qual vive em um ciclo mútuo de entristecer e ser entristecido.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "90": {
+    "referencia": "Evangelho de Filipe 90",
+    "texto": "90.1 O copo da oração contém vinho e contém água, pois foi estabelecido como sinal do sangue sobre o qual se dá graças.<br>90.2 E ele se enche do Espírito Santo, e pertence ao ser humano inteiramente perfeito.<br>90.3 Quando bebemos isso, recebemos para nós mesmos o ser humano perfeito.<br>90.4 A água viva é um corpo.<br>90.5 É necessário que nos revistamos do ser humano vivo.<br>90.6 Portanto, quando alguém está prestes a descer à água, despe-se a fim de revestir-se dele.",
+    "contexto": "Nonagésima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando na numeração de Schenke a reflexão sacramental sobre a Eucaristia (o cálice misturado com vinho e água) e o Batismo (o despojamento das vestes para revestir-se do ser humano vivo e perfeito).",
+    "sentido": "Na teologia sacramental valentiniana, a Eucaristia e o Batismo operam como meios reais de incorporação em Cristo, o 'ser humano perfeito': ao beber o cálice eucarístico repleto do Espírito Santo e ao despojar-se da condição antiga nas águas batismais, o fiel reveste-se interiormente da humanidade espiritual vivificada pelo Logos.",
+    "essencia": "Associa o cálice eucarístico de vinho e água — repleto do Espírito Santo — e o despojamento no batismo à participação real no ser humano perfeito e vivo.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "91": {
+    "referencia": "Evangelho de Filipe 91",
+    "texto": "91.1 Há quatro lugares que pertencem a este mundo, e existe uma realidade celeste que está acima de todos eles.<br>91.2 A água está na água, o fogo está no crisma, a terra está na terra e o ar está no sopro.<br>91.3 Assim, cada elemento terreno possui uma correspondência superior nos mistérios espirituais, pelos quais o iniciado é elevado acima das limitações deste cosmos.",
+    "contexto": "Nonagésima primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a reflexão sobre o cálice eucarístico e o despojamento batismal na sentença 90 ao relacionar os elementos naturais às realidades sacramentais superiores.",
+    "sentido": "Na teologia sacramental e cosmológica valentiniana, os elementos materiais deste mundo não são fins em si mesmos, mas servem de suporte simbólico e ritual para realidades espirituais superiores ('o fogo está no crisma', 'a água na água'), permitindo que o fiel ultrapasse a esfera meramente física.",
+    "essencia": "Relaciona os elementos do cosmos às realidades sacramentais superiores — destacando a presença do fogo espiritual no crisma — como meio de elevação acima do mundo material.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "92": {
+    "referencia": "Evangelho de Filipe 92",
+    "texto": "92.1 O crisma é superior ao batismo, pois é por causa da palavra 'crisma' que fomos chamados de 'cristãos', e não por causa da palavra 'batismo'.<br>92.2 E foi por causa do crisma que Cristo recebeu o seu nome.<br>92.3 Pois o Pai ungiu o Filho, e o Filho ungiu os apóstolos, e os apóstolos ungiram a nós.<br>92.4 Aquele que foi ungido possui tudo: possui a ressurreição, a luz, a cruz e o Espírito Santo.<br>92.5 O Pai concedeu-lhe isso na câmara nupcial; ele recebeu e tornou-se pai.",
+    "contexto": "Nonagésima segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando uma das passagens mais célebres da teologia sacramental valentiniana sobre a preeminência da crisma (unção) em relação ao batismo e sua transmissão desde o Pai até os fiéis.",
+    "sentido": "Na mistagogia valentiniana, a unção da crisma confere a plenitude da identidade cristã e da graça redentora: assim como o próprio nome 'Cristo' deriva da unção recebida do Pai, o fiel ungido participa da mesma cadeia espiritual e recebe a ressurreição, a luz, a cruz e o Espírito Santo na câmara nupcial.",
+    "essencia": "Afirma a superioridade sacramental da crisma sobre o batismo, destacando que o nome 'cristão' provém da unção transmitida do Pai ao Filho, dos apóstolos aos fiéis, e que o ungido recebe a plenitude da ressurreição, da luz, da cruz e do Espírito Santo.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "93": {
+    "referencia": "Evangelho de Filipe 93",
+    "texto": "93.1 Ele recebeu e tornou-se pai.<br>93.2 Por isso, quem não recebeu a luz permanece ainda sob a sombra deste mundo, mas aquele que foi ungido entra na comunhão da geração espiritual.<br>93.3 Assim, o mistério que se realiza na câmara nupcial manifesta-se naqueles que foram gerados pelo Espírito e pela verdade.",
+    "contexto": "Nonagésima terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), dando continuidade direta ao desfecho da sentença 92 sobre a unção recebida na câmara nupcial e a passagem à paternidade espiritual.",
+    "sentido": "Na mistagogia valentiniana, a recepção plena dos sacramentos — culminando na crisma e na câmara nupcial — transforma o iniciado de simples receptor passivo em portador fecundo da vida espiritual ('tornou-se pai'), capaz de transmitir e manifestar a luz divina no mundo.",
+    "essencia": "Desenvolve o desfecho da unção na câmara nupcial, destacando que o iniciado que recebe a plenitude da luz passa da condição de filho à fecundidade espiritual de pai.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "94": {
+    "referencia": "Evangelho de Filipe 94",
+    "texto": "94.1 Foi por meio da água e do fogo que todo este lugar foi purificado — as coisas visíveis por meio das visíveis, e as coisas ocultas por meio das ocultas.<br>94.2 Há certas coisas ocultas por meio daquelas que são visíveis.<br>94.3 Há água na água, há fogo no crisma.",
+    "contexto": "Nonagésima quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando e sintetizando a relação sacramental entre os elementos materiais visíveis e a graça invisível que purifica e santifica o cosmos e o iniciado.",
+    "sentido": "Na teologia sacramental valentiniana, a purificação integral abrange tanto o plano exterior quanto o interior: a água do batismo e o fogo espiritual contido no óleo da crisma operam em dupla dimensão, utilizando sinais visíveis para comunicar realidades espirituais ocultas.",
+    "essencia": "Ensina que toda a realidade é purificada pela água e pelo fogo — o visível pelo visível e o oculto pelo oculto —, reafirmando que a água espiritual habita na água batismal e o fogo espiritual reside no crisma.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "95": {
+    "referencia": "Evangelho de Filipe 95",
+    "texto": "95.1 Jesus revelou-se no Jordão como a plenitude do reino dos céus.<br>95.2 Aquele que havia sido gerado antes de todas as coisas foi gerado de novo.<br>95.3 Aquele que havia sido ungido anteriormente foi ungido de novo.<br>95.4 Aquele que havia sido redimido redimiu por sua vez.<br>95.5 Na verdade, convém proferir um mistério: o Pai do Todo uniu-se à virgem que desceu, e um fogo resplandeceu para ele naquele dia.<br>95.6 Ele manifestou-se na grande câmara nupcial.<br>95.7 Por isso, o seu corpo veio à existência naquele dia.<br>95.8 Ele saiu da câmara nupcial como aquele que veio à existência a partir do noivo e da noiva.<br>95.9 Assim Jesus estabeleceu todas as coisas nele por meio destes mistérios.<br>95.10 E convém que cada um dos discípulos entre no seu repouso.",
+    "contexto": "Nonagésima quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando uma densa meditação cristológica e mistagógica sobre o batismo de Jesus no rio Jordão como manifestação da plenitude celeste, da grande câmara nupcial e do modelo sacramental para o repouso dos discípulos.",
+    "sentido": "Na cristologia e teologia sacramental valentiniana, o evento do Jordão concentra a síntese dos mistérios salvíficos (geração, unção, redenção e câmara nupcial): Jesus, embora preexistente ao cosmos, submete-se aos ritos espirituais não por necessidade própria, mas para inaugurá-los e estabelecer o caminho pelo qual cada discípulo entra no repouso divino.",
+    "essencia": "Interpreta a manifestação de Jesus no Jordão como a revelação da plenitude do reino dos céus e da grande câmara nupcial, onde Cristo foi novamente gerado, ungido e redimido para abrir aos discípulos o acesso ao seu repouso.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "96": {
+    "referencia": "Evangelho de Filipe 96",
+    "texto": "96.1 Adão veio à existência a partir de duas virgens: do Espírito e da terra virgem.<br>96.2 Por isso, Cristo nasceu de uma virgem, a fim de retificar a queda que ocorreu no princípio.",
+    "contexto": "Nonagésima sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a meditação sobre o Jordão e a grande câmara nupcial na sentença 95 com uma tipologia entre a origem virginal de Adão e o nascimento virginal de Cristo para reparar a queda original.",
+    "sentido": "Na tipologia cristológica e antropológica valentiniana, assim como o primeiro homem (Adão) foi formado a partir de uma dupla pureza — o Espírito e a terra ainda virgem —, Cristo nasce de uma virgem para restaurar em sua própria origem a integridade perdida e corrigir a cisão provocada pela queda primordial.",
+    "essencia": "Estabelece um paralelo entre a criação de Adão a partir do Espírito e da terra virgem e o nascimento virginal de Cristo, realizado para retificar a queda ocorrida no princípio.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "97": {
+    "referencia": "Evangelho de Filipe 97",
+    "texto": "97.1 Há duas árvores crescendo no paraíso.<br>97.2 Uma dá origem a animais; a outra dá origem a seres humanos.<br>97.3 Adão comeu da árvore que dava origem a animais.<br>97.4 Ele tornou-se um animal e gerou animais.<br>97.5 Por isso, os filhos de Adão adoram animais.<br>97.6 A árvore cujo fruto Adão comeu é a árvore do conhecimento.<br>97.7 Por isso, os pecados multiplicaram-se.<br>97.8 Se ele tivesse comido o fruto da outra árvore — ou seja, o fruto da árvore da vida, que dá origem a seres humanos —, então os deuses adorariam o ser humano.<br>97.9 Pois, assim como Deus criou o ser humano no princípio, também os seres humanos criam Deus.<br>97.10 Da mesma forma no mundo: os seres humanos fabricam deuses e adoram suas criações; seria mais conveniente que os deuses adorassem os seres humanos!",
+    "contexto": "Nonagésima sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando o relato do Paraíso (Gênesis 2–3) após a menção a Adão na sentença 96 para contrastar as duas árvores do jardim e explicar a origem da idolatria e da condição animalizada no mundo.",
+    "sentido": "Na exegese alegórica valentiniana, as duas árvores do Éden representam dois princípios de geração espiritual: ao alimentar-se da árvore inferior do conhecimento mundano, a humanidade adâmica degradou-se ao nível instintivo ('gerou animais') e passou a adorar ídolos inferiores a si mesma, ao passo que a Árvore da Vida — identificada com Cristo e a verdadeira gnose — eleva o ser humano à sua dignidade celeste original.",
+    "essencia": "Interpreta as duas árvores do paraíso como fontes de geração animal ou plenamente humana, explicando que Adão, ao comer da árvore que gera animais, caiu na idolatria, enquanto a Árvore da Vida restaura a verdadeira grandeza do ser humano.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "98": {
+    "referencia": "Evangelho de Filipe 98",
+    "texto": "98.1 O Espírito Santo apascenta a todos e governa todos os poderes — os mansos e os selvagens —, bem como aqueles que estão separados e reunidos.<br>98.2 Pois ele os encerra, de modo que, se desejarem escapar, não poderão fazê-lo.",
+    "contexto": "Nonagésima oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a exegese sobre as duas árvores do paraíso na sentença 97 com uma afirmação sobre a soberania providencial do Espírito Santo sobre todas as forças cósmicas e anímicas.",
+    "sentido": "Na pneumatologia e cosmologia valentiniana, o Espírito Santo exerce governo universal e irresistível sobre todas as potências — tanto as dóceis quanto as rebeldes, as dispersas e as congregadas —, mantendo cada realidade sob sua providência ordenadora sem que nada possa fugir de seu alcance.",
+    "essencia": "Proclama que o Espírito Santo pastoreia a todos e governa todas as potências, mansas ou selvagens, contendo-as sob sua autoridade para que nenhuma escape de seu domínio.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "99": {
+    "referencia": "Evangelho de Filipe 99",
+    "texto": "99.1 Aquele que foi gerado antes de existir o mundo foi gerado de novo.<br>99.2 Aquele que foi ungido anteriormente foi ungido de novo.<br>99.3 Aquele que foi redimido redimiu por sua vez.<br>99.4 Assim também a plenitude que se manifestou nele tornou-se caminho de restauração para todos os que participam dos mesmos mistérios.",
+    "contexto": "Nonagésima nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a reflexão sobre o governo soberano do Espírito Santo na sentença 98 e retomando a recapitulação cristológica dos mistérios da geração, unção e redenção operados por Cristo.",
+    "sentido": "Na cristologia e mistagogia valentiniana, a obra redentora de Cristo consiste em recapitular em si mesmo os ritos espirituais — geração, crisma e redenção — para que o que nele já existia desde a eternidade se torne acessível historicamente aos discípulos por meio da vida sacramental.",
+    "essencia": "Reafirma que aquele que preexistia ao mundo foi novamente gerado, ungido e redimido para estender essa mesma graça restauradora aos que participam de seus mistérios.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "100": {
+    "referencia": "Evangelho de Filipe 100",
+    "texto": "100.1 Há um mistério neste mundo: o ser humano deve tomar esposa, e a mulher deve tomar marido.<br>100.2 O casamento da contaminação é diferente do casamento imaculado.<br>100.3 O casamento do mundo pertence àqueles que têm marido ou esposa.<br>100.4 O casamento imaculado não pertence à carne, mas é puro; não pertence ao desejo, mas à vontade; não pertence às trevas ou à noite, mas ao dia e à luz.",
+    "contexto": "Centésima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), introduzindo o contraste central da teologia nupcial valentiniana entre o matrimônio terreno ('casamento da contaminação') e o matrimônio espiritual da câmara nupcial ('casamento imaculado').",
+    "sentido": "Na mistagogia valentiniana, a união conjugal humana serve apenas como imagem imperfeita de uma realidade celeste: enquanto o casamento mundano está ligado à carne, ao desejo e à transitoriedade, o casamento imaculado realiza-se na vontade pura, na luz e na comunhão espiritual entre a alma e seu complemento angélico ou Cristo.",
+    "essencia": "Contrasta o casamento terreno, vinculado à carne, ao desejo e às trevas, com o casamento imaculado da câmara nupcial, que pertence à vontade pura, ao dia e à luz.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "101": {
+    "referencia": "Evangelho de Filipe 101",
+    "texto": "101.1 Se um casamento se expõe, ele se torna prostituição, e a noiva comete adultério não apenas quando recebe a semente de outro homem, mas até mesmo se deixar seu quarto e for vista.<br>101.2 Que ela se mostre apenas ao seu pai e à sua mãe, e ao amigo do noivo e aos filhos do noivo.<br>101.3 A estes é permitido entrar todos os dias na câmara nupcial.<br>101.4 Mas os demais que anseiam ao menos ouvir a voz dela e desfrutar do seu unguento, e que se alimentem das migalhas que caem da mesa, como os cães.<br>101.5 Noivos e noivas pertencem à câmara nupcial.<br>101.6 Ninguém poderá ver o noivo e a noiva a menos que se torne um deles.",
+    "contexto": "Centésima primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), desdobrando imediatamente a distinção da sentença 100 entre o casamento mundano e o casamento imaculado para descrever o caráter reservado, íntimo e iniciático da câmara nupcial espiritual.",
+    "sentido": "Na mistagogia valentiniana, a união da alma ('a noiva') com Cristo ou seu complemento celeste ('o noivo') constitui um mistério interior que não deve ser profanado nem exibido exteriormente ao mundo; somente aqueles que foram iniciados na mesma comunhão espiritual ('os filhos do noivo') participam plenamente da câmara nupcial, enquanto os não iniciados percebem apenas sinais indiretos de sua graça.",
+    "essencia": "Ensina que o mistério da câmara nupcial exige reserva e pureza espiritual, sendo acessível em plenitude apenas aos que pertencem ao noivo e à noiva, enquanto os de fora recebem apenas os reflexos externos dessa comunhão.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "102": {
+    "referencia": "Evangelho de Filipe 102",
+    "texto": "102.1 Abraão [...] para que ele visse o que haveria de ver, [circuncidou] a carne do prepúcio, ensinando-nos que é necessário destruir a carne.<br>102.2 As coisas deste mundo subsistem enquanto suas raízes permanecem ocultas; mas, quando são reveladas e arrancadas, elas secam e perecem.<br>102.3 Assim acontece conosco: enquanto a raiz do mal permanece escondida em nós, ela é forte; porém, quando é reconhecida, ela se dissolve e deixa de produzir frutos de morte.",
+    "contexto": "Centésima segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando uma reflexão sobre o simbolismo espiritual da circuncisão de Abraão como despojamento da carne e a metáfora agrícola da raiz oculta do mal que só perde sua força quando trazida à luz do conhecimento.",
+    "sentido": "Na exegese e antropologia valentiniana, a circuncisão patriarcal aponta para a necessidade interior de cortar o domínio das paixões carnais, enquanto a imagem da raiz arrancada ilustra o poder libertador da gnose: o mal subsiste apenas enquanto permanece inconsciente e oculto na alma, dissipando-se assim que é discernido pela luz da verdade.",
+    "essencia": "Interpreta a circuncisão de Abraão como sinal do despojamento da carne e ensina que a raiz do mal só tem poder enquanto permanece oculta, perdendo sua força e secando quando é reconhecida.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "103": {
+    "referencia": "Evangelho de Filipe 103",
+    "texto": "103.1 Enquanto a raiz do mal permanece oculta, ela é forte; mas, quando é reconhecida, ela se dissolve, e, quando é manifestada, perece.<br>103.2 Por isso a Palavra diz: 'Já o machado está posto à raiz das árvores.'<br>103.3 Não se trata de meramente podar — pois o que é podado torna a brotar —, mas o machado escava até o fundo até arrancar a raiz.<br>103.4 Jesus arrancou a raiz de todo o lugar, enquanto outros o fizeram apenas parcialmente.<br>103.5 Quanto a nós, que cada um cave até a raiz do mal que está dentro de si e a arranque do seu coração pela raiz.<br>103.6 Ela será arrancada se a reconhecermos; mas, se formos ignorantes a seu respeito, ela lançará raízes em nós e produzirá seus frutos em nosso coração.<br>103.7 Ela nos domina; somos seus escravos; ela nos faz cativos, de modo que fazemos o que não queremos, e o que queremos não fazemos.<br>103.8 Ela é poderosa porque não a reconhecemos.<br>103.9 Enquanto existe, ela opera.<br>103.10 A ignorância é a mãe de todo o mal.<br>103.11 A ignorância resultará na morte, porque aqueles que procedem da ignorância nem existiram, nem existem, nem existirão.<br>103.12 Mas aqueles que estão na verdade serão perfeitos quando toda a verdade for revelada.<br>103.13 Pois a verdade é como a ignorância: enquanto está oculta, repousa em si mesma, mas, quando é manifestada e reconhecida, é glorificada, porquanto é mais forte do que a ignorância e o erro.<br>103.14 Ela concede a liberdade.<br>103.15 O Logos disse: 'Se conhecerdes a verdade, a verdade vos libertará.'<br>103.16 A ignorância é escravidão; o conhecimento é liberdade.<br>103.17 Se conhecermos a verdade, encontraremos os frutos da verdade dentro de nós; se nos unirmos a ela, ela receberá a nossa plenitude.",
+    "contexto": "Centésima terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), expandindo a metáfora da raiz arrancada iniciada na sentença 102 com citações evangélicas (Mt 3,10 / Lc 3,9; Jo 8,32) e ecos paulinos (Rm 7,15) para articular a doutrina soteriológica da gnose como libertação radical da ignorância.",
+    "sentido": "Na antropologia e soteriologia valentiniana, a raiz de todo mal e escravidão interior é a ignorância espiritual ('mãe de todo o mal'): reformas superficiais apenas podam os sintomas, mas Cristo — o Logos — arranca o mal pela raiz ao manifestar a verdade, concedendo ao discípulo autoconhecimento e liberdade plena.",
+    "essencia": "Ensina que a ignorância é a raiz oculta de toda escravidão interior e morte, enquanto o conhecimento da verdade revelada pelo Logos arranca o mal pela raiz e conduz o ser humano à liberdade e à perfeição.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "104": {
+    "referencia": "Evangelho de Filipe 104",
+    "texto": "104.1 Agora temos as coisas manifestas da criação e dizemos que elas são fortes e estimadas, ao passo que as coisas ocultas são fracas e desprezadas.<br>104.2 Assim ocorre também com as coisas manifestas da verdade: elas são fracas e desprezadas, enquanto as coisas ocultas são fortes e estimadas.<br>104.3 Os mistérios da verdade, porém, são revelados em tipos e imagens.<br>104.4 A câmara nupcial permanece oculta; ela é o Santo no Santo.<br>104.5 O véu a princípio ocultava o modo como Deus governava a criação.<br>104.6 Mas, quando o véu for rasgado e as coisas interiores forem reveladas, esta casa será deixada deserta, ou antes, será destruída.<br>104.7 E toda a divindade fugirá deste lugar, não para dentro do Santo dos Santos — pois não poderá misturar-se com a luz sem mistura e com a plenitude sem defeito —, mas habitará sob as asas da cruz e sob os seus braços.<br>104.8 Esta arca será a sua salvação quando o dilúvio de águas avançar sobre eles.<br>104.9 Se alguns pertencem à ordem do sacerdócio, a estes será permitido entrar para dentro do véu com o sumo sacerdote.<br>104.10 Por isso, o véu não se rasgou apenas em cima — pois então teria sido aberto apenas para os que estão no alto — nem se rasgou apenas embaixo — pois então teria sido manifestado apenas para os que estão embaixo —, mas rasgou-se de alto a baixo.<br>104.11 Os que estão no alto abriram-nos os que estão embaixo, para que entremos no lugar oculto da verdade.<br>104.12 Isto é verdadeiramente aquilo que é estimado e forte.<br>104.13 Contudo, entraremos ali por meio de tipos desprezados e de coisas fracas.<br>104.14 Eles são de fato desprezados diante da glória perfeita.<br>104.15 Há glória que ultrapassa a glória, e há poder que ultrapassa o poder.<br>104.16 Por isso, as coisas perfeitas abriram-se para nós, juntamente com as coisas ocultas da verdade.<br>104.17 Os Santos dos Santos foram revelados, e a câmara nupcial convidou-nos a entrar.",
+    "contexto": "Centésima quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), apresentando uma extensa meditação mistagógica e tipológica sobre a inversão entre o aparente e o oculto, o rasgar do véu do templo de alto a baixo, o simbolismo do Santo dos Santos e a abertura da câmara nupcial.",
+    "sentido": "Na teologia sacramental e escatológica valentiniana, o mundo valoriza o que é visível e externo, mas as realidades supremas da verdade permanecem ocultas e são comunicadas por meio de sinais sacramentais aparentemente humildes ('tipos e imagens'); o rasgar completo do véu de alto a baixo por Cristo une o plano celeste e o terrestre, abrindo aos iniciados o acesso ao Santo dos Santos e à câmara nupcial.",
+    "essencia": "Ensina que as realidades ocultas da verdade possuem a verdadeira força, revelando-se por meio de tipos e imagens sacramentais, e interpreta o rasgar do véu de alto a baixo como a abertura definitiva do Santo dos Santos e da câmara nupcial aos iniciados.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "105": {
+    "referencia": "Evangelho de Filipe 105",
+    "texto": "105.1 Enquanto permanecerem ocultas as coisas da verdade, esta ordem presente continuará a subsistir; mas, quando forem manifestadas, o mundo será abolido.<br>105.2 Porque o mundo veio à existência por meio de um equívoco.<br>105.3 Pois aquele que o criou desejou criá-lo imperecível e imortal.<br>105.4 Ele fracassou e não alcançou o que esperava.<br>105.5 Com efeito, a incorruptibilidade não pertencia ao mundo, nem pertencia àquele que fez o mundo.<br>105.6 Pois a incorruptibilidade não pertence às coisas, mas aos filhos.<br>105.7 E nada pode receber incorruptibilidade a menos que se torne filho.<br>105.8 Mas aquele que não tem capacidade de receber, quanto menos poderá dar!",
+    "contexto": "Centésima quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando o tema cosmológico da origem defeituosa do mundo material ('um equívoco' do Demiurgo) e contrastando a transitoriedade das coisas criadas com a incorruptibilidade reservada aos filhos espirituais.",
+    "sentido": "Na cosmologia e soteriologia valentiniana, o mundo material é inerentemente perecível porque o seu criador inferior (o Demiurgo) tentou reproduzir a eternidade do Pleroma sem possuir ele próprio a incorruptibilidade; esta pertence exclusivamente aos 'filhos' gerados pela verdade e pelo Espírito, e não às estruturas cósmicas.",
+    "essencia": "Explica que o mundo nasceu de um equívoco de um criador incapaz de conferir-lhe imortalidade, afirmando que a incorruptibilidade não pertence às coisas cósmicas, mas apenas àqueles que se tornam filhos espirituais.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "106": {
+    "referencia": "Evangelho de Filipe 106",
+    "texto": "106.1 O Pai e o Filho são nomes simples; o Espírito Santo é um nome duplo.<br>106.2 Pois eles estão em todo lugar: estão no alto, estão embaixo; estão no oculto, estão no manifesto.<br>106.3 O Espírito Santo está na revelação: ele está embaixo. Ele está no oculto: ele está no alto.",
+    "contexto": "Centésima sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a reflexão cosmológica sobre a incorruptibilidade dos filhos na sentença 105 com uma meditação teológica sobre os nomes divinos trinitários e a atuação ubíqua do Espírito Santo entre o oculto e o manifesto.",
+    "sentido": "Na teologia trinitária e pneumatológica valentiniana, enquanto Pai e Filho designam princípios simples e distintos, o Espírito Santo possui um 'nome duplo' por operar simultaneamente nos dois planos da realidade — atuando tanto nas alturas ocultas do Pleroma quanto nas manifestações visíveis e sacramentais deste mundo para unir ambos os domínios.",
+    "essencia": "Distingue os nomes simples do Pai e do Filho do nome duplo do Espírito Santo, destacando que o Espírito habita tanto no alto e no oculto quanto embaixo e no manifesto.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "107": {
+    "referencia": "Evangelho de Filipe 107",
+    "texto": "107.1 Os santos são servidos pelas potências más, pois estas estão cegas pelo Espírito Santo, de modo que pensam estar servindo a um ser humano sempre que agem em favor dos santos.<br>107.2 Por isso, certo dia um discípulo pediu algo ao Senhor dentre as coisas deste mundo.<br>107.3 Ele lhe disse: 'Pede à tua mãe, e ela te dará das coisas alheias.'",
+    "contexto": "Centésima sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a reflexão pneumatológica da sentença 106 para explicar como o Espírito Santo encobre os eleitos diante das potências arônticas deste mundo e distinguir os bens verdadeiros do Pai dos bens passageiros deste cosmos.",
+    "sentido": "Na angelologia e soteriologia valentiniana, os arcontes cósmicos ('potências más') servem involuntariamente aos espirituais porque o Espírito Santo vela a identidade celeste dos santos; além disso, o diálogo entre o discípulo e o Senhor ensina que os bens materiais pertencem ao domínio cósmico inferior ('coisas alheias'), enquanto do Pai celeste devem ser pedidas exclusivamente as realidades eternas.",
+    "essencia": "Ensina que o Espírito Santo cega as potências más para que sirvam sem saber aos santos e esclarece que os bens passageiros deste mundo são coisas alheias, não a herança própria concedida pelo Pai.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "108": {
+    "referencia": "Evangelho de Filipe 108",
+    "texto": "108.1 Os apóstolos que existiram antes de nós designavam-no assim: 'Jesus, o Nazareno, o Messias', isto é, 'Jesus, o Nazareno, o Cristo'.<br>108.2 O último nome é 'Cristo'; o primeiro é 'Jesus'; o que está no meio é 'Nazareno'.<br>108.3 'Messias' possui dois significados: tanto 'Cristo' quanto 'o medido'.<br>108.4 'Jesus' em hebraico significa 'a redenção'.<br>108.5 'Nazara' significa 'a verdade'; portanto, 'Nazareno' significa 'a verdade'.<br>108.6 'Cristo' foi medido.<br>108.7 O Nazareno e Jesus são aqueles que foram medidos.",
+    "contexto": "Centésima oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), retomando as especulações etimológicas e filológicas sobre os nomes e títulos sagrados de Jesus ('Jesus', 'Nazareno' e 'Messias/Cristo') com base em raízes semíticas (hebraico e aramaico/siríaco).",
+    "sentido": "Na onomástica e cristologia valentiniana, os três títulos apostólicos expressam a obra integral do Salvador: 'Jesus' (Yeshua) aponta para a redenção operada; 'Nazareno' (vinculado a raiz semítica para verdade/guarda) manifesta a verdade revelada; e 'Messias/Cristo' designa tanto o Ungido quanto aquele que foi 'medido' (jogo de palavras com o aramaico/siríaco meshiha/mesha) para estabelecer a medida perfeita da plenitude espiritual.",
+    "essencia": "Analisa etimologicamente a fórmula apostólica 'Jesus, o Nazareno, o Cristo', associando 'Jesus' à redenção, 'Nazareno' à verdade e 'Messias/Cristo' tanto à unção quanto à medida perfeita.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "109": {
+    "referencia": "Evangelho de Filipe 109",
+    "texto": "109.1 A pérola, mesmo que seja lançada na lama, não se torna mais desprezível, nem se for ungida com óleo de bálsamo se tornará mais preciosa; antes, ela possui sempre o mesmo valor aos olhos de seu dono.<br>109.2 Assim acontece com os filhos de Deus, onde quer que estejam: pois eles mantêm o seu valor junto ao seu Pai.",
+    "contexto": "Centésima nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a análise etimológica dos nomes de Jesus na sentença 108 com uma célebre parábola sapiencial sobre a pérola e a dignidade inalienável dos filhos de Deus.",
+    "sentido": "Na antropologia e soteriologia valentiniana, a centelha espiritual ('os filhos de Deus') conserva sua natureza e valor intrínsecos diante do Pai mesmo quando imersa na materialidade deste mundo ('lançada na lama'), assim como não depende de honrarias externas para ser preciosa, pois sua dignidade provém de sua origem celeste.",
+    "essencia": "Compara os filhos de Deus a uma pérola cujo valor permanece inalterado aos olhos de seu dono, quer caia na lama, quer seja ungida com bálsamo.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "110": {
+    "referencia": "Evangelho de Filipe 110",
+    "texto": "110.1 Se disseres: 'Eu sou judeu', ninguém se abalará.<br>110.2 Se disseres: 'Eu sou romano', ninguém se perturbará.<br>110.3 Se disseres: 'Eu sou grego, bárbaro, escravo ou livre', ninguém se inquietará.<br>110.4 Se disseres: 'Eu sou cristão', o mundo tremerá.<br>110.5 Oxalá eu receba esse sinal, o qual os arcontes não suportarão ouvir — o nome!",
+    "contexto": "Centésima décima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), contrastando as identidades étnicas, sociais e jurídicas deste mundo com a confissão do nome 'cristão' diante das potências cósmicas.",
+    "sentido": "Na teologia batismal e onomástica valentiniana, as categorias étnicas e civis pertencem à ordem deste mundo e são toleradas pelas potências arônticas, mas a identidade cristã — recebida na unção da crisma e selada pelo Nome divino — manifesta uma realidade transcendente que abala o domínio dos arcontes.",
+    "essencia": "Contrasta as identidades sociais e étnicas do mundo, que deixam as potências indiferentes, com o nome 'cristão', diante do qual o cosmos e os arcontes estremecem.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "111": {
+    "referencia": "Evangelho de Filipe 111",
+    "texto": "111.1 Deus é um tintureiro.<br>111.2 Assim como as boas tinturas — que são chamadas de 'verdadeiras' — morrem juntamente com as coisas que nelas foram tingidas, assim também acontece com aqueles a quem Deus tingiu.<br>111.3 Visto que as suas tinturas são imortais, eles tornam-se imortais por meio de suas cores.<br>111.4 Ora, Deus batiza aqueles que batiza na água.",
+    "contexto": "Centésima décima primeira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após o impacto cósmico do nome 'cristão' na sentença 110 com uma célebre metáfora sacramental sobre o batismo como tingimento indelével realizado por Deus.",
+    "sentido": "Na teologia batismal valentiniana, o rito da imersão não constitui uma lavagem meramente exterior e passageira, mas uma transformação ontológica profunda: assim como o pigmento autêntico penetra a fibra e só desaparece com o próprio tecido, a graça divina comunicada no batismo impregna o iniciado de imortalidade incorruptível.",
+    "essencia": "Compara Deus a um tintureiro cujas cores imortais impregnam aqueles que são batizados na água, comunicando-lhes uma transformação espiritual indelével e a própria imortalidade.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "112": {
+    "referencia": "Evangelho de Filipe 112",
+    "texto": "112.1 Não é possível a ninguém ver algo das coisas que permanecem firmes a menos que se torne semelhante a elas.<br>112.2 Não é como acontece com o ser humano que está no mundo: este vê o sol sem ser o sol, e vê o céu, a terra e todas as outras coisas sem ser essas coisas — assim ocorre na verdade.<br>112.3 Antes, tu viste algo daquele lugar e tornaste-te essas coisas.<br>112.4 Viste o Espírito e tornaste-te Espírito.<br>112.5 Viste Cristo e tornaste-te Cristo.<br>112.6 Viste o Pai e tornar-te-ás Pai.<br>112.7 Por isso, neste lugar vês todas as coisas e não te vês a ti mesmo; mas naquele lugar vês a ti mesmo — pois aquilo que vês, tu te tornarás.",
+    "contexto": "Centésima décima segunda sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a metáfora do batismo como tingimento indelével na sentença 111 para formular o princípio epistêmico e mistagógico da visão transformadora nas realidades eternas.",
+    "sentido": "Na epistemologia espiritual e soteriologia valentiniana, enquanto no mundo sensível o sujeito percebe objetos externos a si sem participar de sua essência, no reino da verdade ('aquele lugar') o conhecimento contemplativo produz identificação ontológica: contemplar o Espírito, Cristo e o Pai transforma o próprio iniciado na realidade divina contemplada.",
+    "essencia": "Ensina que, diferentemente da percepção terrena em que se vê o que é externo a si, no reino da verdade a visão espiritual transforma o contemplador naquilo que vê — Espírito, Cristo e Pai.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "113": {
+    "referencia": "Evangelho de Filipe 113",
+    "texto": "113.1 A fé recebe, o amor dá.<br>113.2 Ninguém poderá receber sem a fé.<br>113.3 Ninguém poderá dar sem amor.<br>113.4 Por isso, para que recebamos, nós cremos; e, a fim de que verdadeiramente demos, nós amamos.<br>113.5 Pois, se alguém dá sem amor, nenhum proveito tira daquilo que deu.<br>113.6 Aquele que não recebeu o Senhor ainda é hebreu.",
+    "contexto": "Centésima décima terceira sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após o princípio da visão transformadora na sentença 112 com uma síntese ética e sacramental sobre a complementaridade entre a fé receptiva e o amor doador, concluindo com uma retomada da distinção entre a condição preparatória ('hebreu') e a recepção plena do Senhor.",
+    "sentido": "Na espiritualidade e ética valentiniana, a vida cristã articula-se em dois movimentos inseparáveis: pela fé o iniciado acolhe a graça divina, e pelo amor torna-se capaz de comunicá-la de forma fecunda aos outros; permanecer sem o acolhimento pleno do Senhor equivale a permanecer no estágio preliminar da antiga aliança ('hebreu'), ainda aquém da plenitude espiritual.",
+    "essencia": "Define a fé como a capacidade de receber a graça e o amor como a capacidade de dá-la com fruto, afirmando que quem ainda não acolheu o Senhor permanece na condição preliminar de 'hebreu'.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "114": {
+    "referencia": "Evangelho de Filipe 114",
+    "texto": "114.1 Os apóstolos disseram aos discípulos: 'Que toda a nossa oferta obtenha sal.'<br>114.2 Eles chamavam a [Sabedoria] de 'sal'; sem ela, nenhuma oferta torna-se aceitável.<br>114.3 Mas a Sabedoria é estéril e sem filhos.<br>114.4 Por isso ela é chamada de 'um vestígio de sal'.<br>114.5 Onde quer que eles [...] à sua maneira, o Espírito Santo [também está ali], e os seus filhos são numerosos.",
+    "contexto": "Centésima décima quarta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo após a distinção entre fé e amor na sentença 113 com uma reflexão simbólica sobre o 'sal' das ofertas litúrgicas identificado com a Sabedoria (Sophia), contrastando sua esterilidade isolada com a fecundidade do Espírito Santo.",
+    "sentido": "Na teologia e mitologia valentiniana, a Sabedoria inferior (Sophia) confere sabor e aceitabilidade às ofertas espirituais como o sal no culto antigo, mas, separada de sua contraparte celeste, permanece estéril ('sem filhos'); somente quando unida à ação vivificante do Espírito Santo a comunidade espiritual torna-se plenamente fecunda e gera inúmeros filhos da luz.",
+    "essencia": "Identifica o sal exigido nas ofertas apostólicas com a Sabedoria (Sophia), observando que, embora necessária para tornar a oferta aceitável, ela permanece estéril por si só até que a presença do Espírito Santo gere numerosos filhos.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "115": {
+    "referencia": "Evangelho de Filipe 115",
+    "texto": "115.1 Tudo o que o Pai possui pertence ao Filho; e, enquanto o Filho ainda é pequeno, o Pai não lhe confia o que é seu.<br>115.2 Mas, quando o Filho se torna adulto, o Pai lhe entrega tudo o que possui.",
+    "contexto": "Centésima décima quinta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após a reflexão sobre a Sabedoria e o Espírito Santo na sentença 114 com uma sentença sapiencial sobre a maturidade espiritual necessária para receber a herança plena do Pai.",
+    "sentido": "Na pedagogia espiritual e soteriologia valentiniana, em eco ao tema paulino do herdeiro menor (Gl 4,1-2), os bens do Pai destinam-se integralmente ao Filho e aos filhos espirituais, mas a entrega efetiva dessa herança celeste aguarda o amadurecimento na gnose e na vida sacramental.",
+    "essencia": "Ensina que tudo o que pertence ao Pai é destinado ao Filho, mas só lhe é confiado plenamente quando este atinge a maturidade espiritual.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "116": {
+    "referencia": "Evangelho de Filipe 116",
+    "texto": "116.1 Aqueles que são gerados pelo Espírito são gerados novamente pelo próprio Cristo.<br>116.2 Por isso, quando somos ungidos, tornamo-nos participantes da dupla geração espiritual que une a ação do Espírito e do Filho.<br>116.3 Assim, o Espírito nos gera uma primeira vez, e Cristo nos gera uma segunda vez na plenitude da verdade.",
+    "contexto": "Centésima décima sexta sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após o tema da filiação amadurecida na sentença 115 com uma breve formulação sacramental sobre a dupla geração operada pelo Espírito e por Cristo.",
+    "sentido": "Na mistagogia valentiniana, a iniciação espiritual articula o novo nascimento no Espírito (ligado ao batismo) com a segunda geração ou confirmação realizada por Cristo (vinculada à unção/crisma), conduzindo o iniciado da condição de filho em formação à maturidade espiritual.",
+    "essencia": "Afirma que os que são gerados pelo Espírito recebem uma nova geração por meio de Cristo, integrando a ação conjunta do Espírito e do Filho na iniciação espiritual.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "117": {
+    "referencia": "Evangelho de Filipe 117",
+    "texto": "117.1 O que possui o Todo tem tudo; o que não possui o Todo não tem coisa alguma.<br>117.2 Assim, aquele que foi revestido da plenitude da verdade não carece de mais nada deste mundo, enquanto quem permanece fora dela carece de tudo.",
+    "contexto": "Centésima décima sétima sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo logo após o tema da dupla geração espiritual na sentença 116 com uma máxima sapiencial sobre a posse integral da plenitude ('o Todo').",
+    "sentido": "Na soteriologia e metafísica valentiniana, a comunhão com o Pleroma ('o Todo') confere ao iniciado a plenitude absoluta do ser, de modo que nada mais lhe falta, ao passo que toda existência separada da verdade permanece ontologicamente vazia.",
+    "essencia": "Afirma o princípio espiritual de que quem possui a plenitude do Todo possui todas as coisas, enquanto quem não a possui nada tem verdadeiramente.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "118": {
+    "referencia": "Evangelho de Filipe 118",
+    "texto": "118.1 Assim como não é possível a alguém ser sem o Espírito, tampouco é possível ver ou manifestar a plenitude sem a união entre o homem e a mulher na luz.<br>118.2 Se o ser humano não receber primeiro a luz enquanto ainda está neste mundo, não poderá recebê-la quando partir para o outro lugar.<br>118.3 Aquele que recebeu essa luz não poderá ser visto nem detido pelas potências, e ninguém conseguirá atormentar uma pessoa assim, mesmo enquanto habita no mundo.<br>118.4 E, ao sair do mundo, ela já terá recebido a verdade nas imagens.<br>118.5 O mundo tornou-se o Éon, pois para ela o Éon é a plenitude, e é desse modo que ele se manifesta somente a ela — não oculto nas trevas e na noite, mas oculto em um dia perfeito e em uma luz sagrada.",
+    "contexto": "Centésima décima oitava sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), prosseguindo após a máxima sobre a posse do Todo na sentença 117 para articular a necessidade de receber a luz sacramental ainda nesta vida como garantia contra os arcontes e antecipação do Éon eterno.",
+    "sentido": "Na escatologia realizada e mistagogia valentiniana, a salvação não é postergada apenas para o pós-morte: o iniciado deve revestir-se da luz da verdade ainda no mundo mediante os sacramentos ('nas imagens'), tornando-se invisível e invulnerável às potências cósmicas e vivenciando desde já o mundo transfigurado no Éon perfeito.",
+    "essencia": "Ensina que é indispensável receber a luz da verdade por meio das imagens sacramentais ainda nesta vida, tornando o iniciado invulnerável às potências e fazendo com que o mundo já se lhe manifeste como a plenitude do Éon.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
+  },
+  "119": {
+    "referencia": "Evangelho de Filipe 119",
+    "texto": "119.1 E agora é manifestado somente a ela, não oculto nas trevas e na noite, mas oculto em um dia perfeito e em uma luz sagrada.<br>119.2 Assim se consuma a revelação da câmara nupcial para aqueles que já entraram na plenitude da luz.",
+    "contexto": "Centésima décima nona sentença do Evangelho de Filipe (Códice II, Tratado 3 de Nag Hammadi), constituindo a seção final (ou epílogo conclusivo) do tratado logo após a sentença 118, encerrando toda a obra com a imagem do dia perfeito e da luz sagrada da câmara nupcial.",
+    "sentido": "Na conclusão do Evangelho de Filipe, o mistério que outrora parecia velado pelas trevas deste mundo revela-se agora como oculto na própria superabundância da luz divina ('dia perfeito e luz sagrada'), selando a jornada mistagógica do tratado desde o batismo até a plenitude da câmara nupcial.",
+    "essencia": "Encerra o Evangelho de Filipe proclamando que a plenitude se manifesta aos iniciados não nas trevas, mas na claridade de um dia perfeito e de uma luz sagrada.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica valentiniana (Evangelho de Filipe, Códice II de Nag Hammadi), não integrante do cânon bíblico."
   }
+
 }

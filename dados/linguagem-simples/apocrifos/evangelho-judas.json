@@ -1,130 +1,220 @@
 {
-  "1": {
-    "referencia": "Evangelho de Judas 1",
-    "texto": "1.1 O texto apresenta o relato secreto de conversas e visões atribuídas a Jesus e a Judas Iscariotes antes da Paixão.<br>1.2 Mostra os discípulos reunidos orando e dando graças sobre o pão, enquanto Jesus observa o modo como eles compreendem ou não compreendem o sentido do que fazem.",
-    "contexto": "Obra apócrifa copta do século II d.C. (conhecida pelo Códice Tchacos, publicado em 2006), refletindo uma leitura gnóstica setiana que reinterpreta de forma incomum o papel de Judas e a criação material.",
-    "sentido": "Inicia expondo o contraste entre o ritual exterior e a compreensão profunda da vontade e da verdade de Deus.",
-    "essencia": "O culto e a oração precisam nascer de coração atento e compreensão sincera, não apenas de rotina exterior.",
-    "o_que_nao_diz": "Não integra o cânon bíblico; reinterpreta a figura de Judas de modo radicalmente distinto dos quatro Evangelhos canônicos."
+  
+  "introducao_integridade_textual": {
+    "referencia": "Nota Introdutória sobre a Integridade Textual do Manuscrito",
+    "texto": "Esta obra não se encontra preservada em sua totalidade ou não possui divisão original em capítulos e versículos, apresentando trechos ausentes, fragmentados ou lacunas no papiro antigo.",
+    "contexto": "Registro inicial obrigatório para textos antigos ou apócrifos incompletos, posicionado antes da sequência principal do manuscrito.",
+    "sentido": "Esclarece de forma objetiva os limites da transmissão material do documento, evitando criar a impressão de que uma reconstrução parcial ou dividida por páginas/sentenças equivale a um texto íntegro e sem falhas.",
+    "essencia": "Explica antecipadamente os motivos pelos quais o texto está incompleto antes do início do conteúdo.",
+    "o_que_nao_diz": "Não substitui a edição crítica filológica do manuscrito original nem altera a natureza apócrifa do texto fora do cânon bíblico."
   },
-  "2": {
-    "referencia": "Evangelho de Judas 2",
-    "texto": "2.1 Jesus sorri ao ver a incompreensão dos discípulos e pergunta por que imaginam que o Deus que os guia age como um deus terreno comum.<br>2.2 Os discípulos respondem que Ele é o Filho do Deus verdadeiro, mas Jesus os desafia a examinarem o que realmente conhecem.",
-    "contexto": "Retrata diálogos tensos e provocativos entre Jesus e os doze discípulos, traço característico da literatura gnóstica antiga.",
-    "sentido": "Chama a uma fé consciente e madura que examine o que crê em vez de repetir fórmulas sem reflexão.",
-    "essencia": "Conhecer a Deus exige humildade, escuta atenta e disposição para deixar para trás ideias limitadas.",
-    "o_que_nao_diz": "Os Evangelhos canônicos mostram Jesus instruindo os discípulos com paciência progressiva em vez de ironia constante."
+  "33": {
+    "referencia": "Evangelho de Judas",
+    "texto": "33.1 Relato secreto da revelação que Jesus proferiu em diálogo com Judas Iscariotes durante oito dias, três dias antes de celebrar a Páscoa.<br>33.2 Quando ele apareceu na terra, realizou sinais e grandes milagres para a salvação da humanidade.<br>33.3 E como alguns caminhavam no caminho da justiça, enquanto outros caminhavam em suas transgressões, foram chamados os doze discípulos.<br>33.4 Ele começou a falar com eles sobre os mistérios que estão além do mundo e o que ocorrerá no fim.<br>33.5 Muitas vezes ele não se mostrava aos seus discípulos tal como era, mas aparecia entre eles como uma criança.",
+    "contexto": "Página 33 do Códice Tchacos, abertura do Evangelho de Judas, apresentando o enquadramento temporal da revelação, a aparição de Jesus na terra e a manifestação proteiforme do Salvador diante dos discípulos.",
+    "sentido": "Na cristologia gnóstica setiana, o Cristo não está preso a uma única forma física ou temporal; ele se acomoda à capacidade de percepção de quem o vê, preparando o caminho para a revelação secreta reservada a Judas.",
+    "essencia": "Estabelece o prólogo do tratado, a cronologia anterior à Páscoa e a manifestação variável de Jesus perante os discípulos.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "3": {
-    "referencia": "Evangelho de Judas 3",
-    "texto": "3.1 Em outro momento, os doze discípulos têm uma visão de um grande templo com sacerdotes e pessoas oferecendo sacrifícios no altar.<br>3.2 Jesus interpreta criticamente a visão, apontando que a verdadeira adoração não se resume a ofertas mecânicas feitas sem pureza de coração.",
-    "contexto": "Ecoa a crítica profética antiga a sacrifícios exteriores desacompanhados de justiça e pureza interior (como em Isaías 1 e Amós 5).",
-    "sentido": "Lembra que Deus busca coração íntegro e vida transformada acima de meros rituais exteriores.",
-    "essencia": "A verdadeira adoração a Deus passa pela pureza de coração, pela justiça e pela obediência sincera.",
-    "o_que_nao_diz": "Adapta o tema da crítica ritual em chave própria da teologia do texto."
+  "34": {
+    "referencia": "Evangelho de Judas",
+    "texto": "34.1 Estando na Judeia, ele encontrou os discípulos reunidos e praticando a piedade.<br>34.2 Quando eles se aproximaram, reunidos e assentados, e pronunciaram a ação de graças sobre o pão, ele riu.<br>34.3 Os discípulos disseram-lhe: 'Mestre, por que ris da nossa ação de graças? Fizemos o que é reto.'<br>34.4 Ele respondeu e disse-lhes: 'Não estou rindo de vós. Vós não fazeis isso por vossa própria vontade, mas porque por meio disso o vosso deus será louvado.'<br>34.5 Eles disseram: 'Mestre, tu és... nosso Jesus; tu vieste do nosso Deus.'<br>34.6 Jesus disse-lhes: 'Como conheceis a mim? Em verdade vos digo que nenhuma geração dentre vós que está entre eles me conhecerá.'",
+    "contexto": "Página 34 do Códice Tchacos, registrando o encontro de Jesus com os discípulos na Judeia durante a oração sobre o pão, seu riso e o confronto sobre a identidade do deus a quem eles dirigem o culto.",
+    "sentido": "O texto aponta que o culto eucarístico dos doze está voltado para o criador inferior deste mundo ('o vosso deus') e não para o Pai verdadeiro e desconhecido, evidenciando a incompreensão dos discípulos sobre quem Jesus realmente é.",
+    "essencia": "Narra o riso de Jesus diante da oração dos discípulos sobre o pão e afirma que o louvor deles recai sobre o deus deles, sem que conheçam verdadeiramente Jesus.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "4": {
-    "referencia": "Evangelho de Judas 4",
-    "texto": "4.1 Enquanto os demais discípulos se perturbam com a resposta de Jesus, Judas se destaca e diz saber de onde Jesus veio e para onde vai.<br>4.2 Jesus chama Judas à parte para conversar em particular sobre mistérios que os outros não alcançaram naquele momento.",
-    "contexto": "Ponto de virada da narrativa: Judas passa a ser o interlocutor particular de Jesus no texto, invertendo o papel histórico dos Evangelhos canônicos.",
-    "sentido": "Destaca a busca por entendimento mais profundo, mas exige cautela para não confundir entendimento especial com fidelidade moral.",
-    "essencia": "Buscar compreender os caminhos de Deus é importante, mas a fidelidade verdadeira se mede pela obediência e pelo amor.",
-    "o_que_nao_diz": "O Novo Testamento apresenta Judas como o discípulo que traiu Jesus por cobiça e entregou-o às autoridades (Mateus 26:14-16; João 12:6)."
+  "35": {
+    "referencia": "Evangelho de Judas",
+    "texto": "35.1 Quando os discípulos ouviram isso, começaram a encolerizar-se e a enfurecer-se e a blasfemar contra ele em seus corações.<br>35.2 Quando Jesus viu a falta de entendimento deles... [lacuna no manuscrito] ...eles estavam perturbados.<br>35.3 Ele disse-lhes: 'Por que esta agitação vos conduziu à ira? Vosso deus que está convosco e as suas potências iraram-se contra as vossas almas.<br>35.4 Que qualquer um dentre vós seja forte o bastante entre os seres humanos e faça surgir o ser humano perfeito e coloque-se diante da minha face.'<br>35.5 Todos disseram: 'Temos força.'<br>35.6 Mas os seus espíritos não ousaram colocar-se diante dele, exceto Judas Iscariotes.<br>35.7 Ele não pôde colocar-se diante de sua face, mas virou o rosto para trás e não conseguiu fitá-lo.",
+    "contexto": "Página 35 do Códice Tchacos, mostrando a reação irritada dos discípulos, o desafio de Jesus para que apresentem o ser humano perfeito e o destaque inicial de Judas em relação aos demais.",
+    "sentido": "A ira dos discípulos é ligada à influência das potências do deus inferior; diante da prova espiritual proposta por Jesus, nenhum dos outros consegue sustentar a presença plena, enquanto Judas se destaca por conseguir permanecer ali, ainda que desviando o olhar.",
+    "essencia": "Registra a irritação dos discípulos, o desafio de fazer surgir o ser humano perfeito e a distinção de Judas diante de Jesus.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "5": {
-    "referencia": "Evangelho de Judas 5",
-    "texto": "5.1 Judas pergunta a Jesus sobre o destino da sua própria caminhada e sobre o que acontecerá com ele e com os demais.<br>5.2 Jesus responde que Judas será provado e que passará por acontecimentos que o colocarão diante de escolhas decisivas.",
-    "contexto": "Aborda a questão da responsabilidade e do destino de Judas dentro da lógica particular da obra.",
-    "sentido": "Lembra que cada pessoa enfrenta provas e escolhas que revelam a direção do seu coração.",
-    "essencia": "Nossas escolhas diante das provas revelam o rumo da nossa vida e a nossa fidelidade a Deus.",
-    "o_que_nao_diz": "Reflete uma leitura apócrifa tardia e não o testemunho histórico dos apóstolos."
+  "36": {
+    "referencia": "Evangelho de Judas",
+    "texto": "36.1 Judas disse-lhe: 'Eu sei quem tu és e de onde vieste. Tu vieste do éon imortal de Barbelo, e aquele que te enviou — não sou digno de pronunciar o seu nome.'<br>36.2 Então Jesus, sabendo que ele refletia sobre aquilo que é elevado, disse-lhe: 'Afasta-te dos outros e eu te direi os mistérios do reino.<br>36.3 É possível que tu chegues lá, mas sofrerás muito.<br>36.4 Pois outro ocupará o teu lugar, para que os doze discípulos voltem novamente a completar-se com o seu deus.'",
+    "contexto": "Página 36 do Códice Tchacos, trazendo a confissão de Judas sobre a origem de Jesus em Barbelo, o convite de Jesus para ensinar-lhe os mistérios do reino e o anúncio do sofrimento e da substituição de Judas.",
+    "sentido": "Judas identifica corretamente a procedência celeste de Jesus a partir de Barbelo e evita pronunciar o nome indizível do Pai supremo; em resposta, Jesus lhe promete revelações reservadas, mas avisa sobre a dor e a recomposição do grupo dos doze.",
+    "essencia": "Traz a declaração de Judas sobre o éon de Barbelo e a promessa de Jesus de revelar-lhe os mistérios do reino com advertência de sofrimento.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "6": {
-    "referencia": "Evangelho de Judas 6",
-    "texto": "6.1 Jesus fala sobre a criação, os poderes celestiais e a distinção entre o mundo material transitório e a realidade espiritual superior.<br>6.2 Explica que a humanidade muitas vezes se perde quando confunde o que é passageiro com o que é eterno.",
-    "contexto": "Núcleo cosmológico gnóstico da obra, onde entidades e níveis celestiais são descritos de forma elaborada e dualista.",
-    "sentido": "Chama a não colocar a esperança última em coisas passageiras, mas a buscar o que permanece.",
-    "essencia": "Não prenda o coração ao que é passageiro: busque o que é verdadeiro e eterno diante de Deus.",
-    "o_que_nao_diz": "A visão dualista que deprecia o mundo material criado difere da doutrina bíblica da criação boa feita por Deus (Gênesis 1:31)."
+  "37": {
+    "referencia": "Evangelho de Judas",
+    "texto": "37.1 Judas disse-lhe: 'Quando me dirás estas coisas, e quando surgirá o grande dia da luz para a geração?'<br>37.2 Quando ele disse isso, Jesus afastou-se dele.<br>37.3 Na manhã seguinte, Jesus veio novamente ter com eles. Eles disseram-lhe: 'Onde estiveste e o que fizeste? Pois nos deixaste e foste embora.'<br>37.4 Jesus disse-lhes: 'Fui ter com outra geração grande e santa.'<br>37.5 Os seus discípulos disseram-lhe: 'Mestre, que geração grande e santa é essa, superior a nós e superior a esta geração, aquela que existe agora nos éons?'",
+    "contexto": "Página 37 do Códice Tchacos, marcando a transição da conversa reservada com Judas para o reencontro matinal com os discípulos e a menção à 'outra geração grande e santa'.",
+    "sentido": "Introduz a contraposição entre os discípulos ligados ao éon presente e uma geração espiritual superior, inacessível às estruturas comuns deste mundo.",
+    "essencia": "Registra a pergunta de Judas sobre o dia da luz, a saída de Jesus e sua declaração aos discípulos de que esteve com outra geração grande e santa.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "7": {
-    "referencia": "Evangelho de Judas 7",
-    "texto": "7.1 O diálogo descreve forças e governantes simbólicos que disputam influência sobre o mundo e sobre o coração humano.<br>7.2 Mostra que o engano e a confusão afastam o ser humano da luz e da verdade.",
-    "contexto": "Linguagem apocalíptica e simbólica típica dos textos gnósticos setianos sobre potestades e domínios.",
-    "sentido": "Adverte sobre como o engano e a desordem espiritual obscurecem o discernimento humano.",
-    "essencia": "O engano obscurece o caminho, mas a verdade de Deus traz clareza e livramento.",
-    "o_que_nao_diz": "Trata-se de alegoria gnóstica antiga, não de descrição literal do governo de Deus sobre a criação."
+  "38": {
+    "referencia": "Evangelho de Judas",
+    "texto": "38.1 Quando Jesus ouviu isso, riu e disse-lhes: 'Por que pensais em vossos corações a respeito da geração grande e santa?<br>38.2 Em verdade vos digo que ninguém nascido deste éon verá aquela geração, e nenhum exército de anjos das estrelas poderá governar aquela geração, e nenhuma pessoa de nascimento mortal poderá misturar-se com aquela geração,<br>38.3 pois aquela geração não provém daquilo que veio a existir, mas provém de outro éon que foi dado.<br>38.4 A geração dos seres humanos que está entre vós provém da geração da humanidade... [lacuna no manuscrito] ...que mostrou o poder... [lacuna no manuscrito] ...as outras potências... [lacuna no manuscrito] ...pelas quais vós governais.'",
+    "contexto": "Página 38 do Códice Tchacos, onde Jesus responde à pergunta dos discípulos sobre a geração grande e santa, afirmando sua transcendência frente ao éon presente e às potências astrais.",
+    "sentido": "A geração espiritual verdadeira não nasce das forças cósmicas nem dos astros que regem a existência mortal, mas pertence a um domínio superior que escapa ao controle das potências inferiores.",
+    "essencia": "Afirma que a geração grande e santa está fora do alcance do éon presente, das potências astrais e do nascimento mortal comum.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "8": {
-    "referencia": "Evangelho de Judas 8",
-    "texto": "8.1 Judas pede que Jesus lhe explique visões sobre estrelas, firmamento e o curso das coisas criadas.<br>8.2 Jesus responde que o entendimento verdadeiro não vem da curiosidade astronômica ou astrológica, mas da busca espiritual.",
-    "contexto": "Contrasta a curiosidade astrológica comum no mundo antigo com a busca espiritual.",
-    "sentido": "Convida a não buscar respostas em adivinhações ou astros, mas na sabedoria que vem de Deus.",
-    "essencia": "A verdadeira direção não vem dos astros nem de adivinhações, mas da sabedoria de Deus.",
-    "o_que_nao_diz": "Rejeita a astrologia fatalista comum no mundo greco-romano."
+  "39": {
+    "referencia": "Evangelho de Judas",
+    "texto": "39.1 Quando os discípulos ouviram isso, cada um deles entristeceu-se em seu espírito e não pôde dizer uma palavra.<br>39.2 No dia seguinte, eles vieram ter com Jesus. Ele disse-lhes: 'Por que estais entristecidos? ... [lacuna no manuscrito] ...pois todo aquele que está entre vós... [lacuna no manuscrito] ...para que se entristeça... [lacuna no manuscrito] ...pois aquele que recebeu... [lacuna no manuscrito] ...será provado.'<br>39.3 Os discípulos disseram-lhe: 'Vimos uma grande visão... [lacuna no manuscrito] ...esta noite... [lacuna no manuscrito] ...um grande templo... [lacuna no manuscrito] ...' [lacuna no manuscrito].",
+    "contexto": "Página 39 do Códice Tchacos, captando o abatimento dos discípulos após o discurso de Jesus e o início do relato da visão noturna do templo.",
+    "sentido": "A exclusão do éon presente abala os discípulos e prepara a narrativa simbólica da visão do templo, por meio da qual Jesus exporá o significado espiritual de suas práticas.",
+    "essencia": "Mostra a tristeza dos discípulos e o início do relato da visão noturna que envolve um grande templo.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "9": {
-    "referencia": "Evangelho de Judas 9",
-    "texto": "9.1 O texto menciona a humanidade dividida entre os que se deixam arrastar pela corrupção e os que buscam a luz e a renovação.<br>9.2 Exorta a vigiar para não ser arrastado por caminhos destrutivos.",
-    "contexto": "Retoma a oposição entre corrupção e luz, comum aos debates espirituais do século II.",
-    "sentido": "Chama à vigilância para escolher caminhos de luz, justiça e pureza em vez da corrupção.",
-    "essencia": "Vigie o seu caminho e escolha a luz da verdade em lugar da corrupção.",
-    "o_que_nao_diz": "Em alguns trechos gnósticos, essa divisão assume tom determinista que contrasta com o chamado bíblico universal ao arrependimento."
+  "40": {
+    "referencia": "Evangelho de Judas",
+    "texto": "40.1 '...um grande templo... [lacuna no manuscrito] ...com um altar... [lacuna no manuscrito] ...e doze homens — dissemos que eles eram sacerdotes — e um nome; e multidões esperavam junto àquele altar, e os sacerdotes... [lacuna no manuscrito] ...e ministravam.<br>40.2 E nós estávamos observando.'<br>40.3 Jesus disse-lhes: 'A que se assemelha... [lacuna no manuscrito] ...os sacerdotes que vistes? ... [lacuna no manuscrito] ...eles são... [lacuna no manuscrito] ...' [lacuna no manuscrito].",
+    "contexto": "Página 40 do Códice Tchacos, prosseguindo com a descrição da visão do templo, do altar, dos doze sacerdotes e das multidões que aguardam enquanto o culto é realizado.",
+    "sentido": "A cena do templo e dos doze sacerdotes funciona como imagem crítica de um sistema cultual e de liderança que ocupa o centro da atenção das multidões enquanto se afasta da verdade revelada.",
+    "essencia": "Continua a visão do templo, do altar e dos doze homens identificados como sacerdotes perante multidões reunidas.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "10": {
-    "referencia": "Evangelho de Judas 10",
-    "texto": "10.1 Jesus fala sobre a fragilidade do corpo mortal e a necessidade de cuidar da vida interior.<br>10.2 Lembra que o tempo terreno passa rápido e exige atenção ao que importa de verdade.",
-    "contexto": "Reflexão sobre a brevidade da vida terrena e a necessidade de prioridade espiritual.",
-    "sentido": "Ajuda a encarar a brevidade da vida com sobriedade e foco no que é essencial.",
-    "essencia": "A vida terrena é breve: use cada dia com sabedoria, amor e fidelidade a Deus.",
-    "o_que_nao_diz": "Ecoa o tema bíblico da brevidade da vida (Salmo 90; Tiago 4:14)."
+  "41": {
+    "referencia": "Evangelho de Judas",
+    "texto": "41.1 '...eles são... [lacuna no manuscrito] ...doze homens que vós vistes... [lacuna no manuscrito] ...os animais que foram trazidos para fora para o sacrifício que vós vistes — eles são as multidões que vós desencaminhais diante daquele altar.<br>41.2 O sacerdote que se aproxima daquele altar invoca o meu nome, e as multidões perseveram... [lacuna no manuscrito] ...e os que recebem o sacrifício... [lacuna no manuscrito] ...sacrificam a eles.<br>41.3 E os homens que vistes recebendo as oferendas sobre o altar — esses são os que vós liderais.<br>41.4 São esses os homens que estão diante do altar. O seu nome é... [lacuna no manuscrito] ...e ele... [lacuna no manuscrito] ...os doze... [lacuna no manuscrito] ...' [lacuna no manuscrito].",
+    "contexto": "Página 41 do Códice Tchacos, onde Jesus começa a decodificar a visão do templo, associando os sacrifícios, os sacerdotes e o altar às práticas dos discípulos e de seus seguidores.",
+    "sentido": "O texto critica duramente sacrifícios e práticas conduzidos em nome de Jesus que, na visão do autor gnóstico, não honram o Deus supremo, mas mantêm as multidões presas a um culto inferior.",
+    "essencia": "Inicia a interpretação de Jesus sobre a visão do templo, ligando os sacerdotes, o altar e as oferendas às multidões conduzidas pelos discípulos.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "11": {
-    "referencia": "Evangelho de Judas 11",
-    "texto": "11.1 Judas relata outra visão em que vê um grupo grande e tumultuado e pergunta o que significa aquela cena.<br>11.2 Jesus explica que as multidões muitas vezes se agitam sem direção firme quando se afastam da verdade.",
-    "contexto": "Episódio visionário de Judas próximo ao final da narrativa preservada.",
-    "sentido": "Mostra como a agitação sem rumo acontece quando as pessoas se afastam da verdade e da paz.",
-    "essencia": "Sem a verdade de Deus, a caminhada humana se agita sem rumo firme; na verdade há paz e direção.",
-    "o_que_nao_diz": "Parte da sequência visionária específica do Evangelho de Judas."
+  "42": {
+    "referencia": "Evangelho de Judas",
+    "texto": "42.1 '...eles são... [lacuna no manuscrito] ...e eles... [lacuna no manuscrito] ...é suficiente que eles tenham feito isso.<br>42.2 Pois em meu nome eles semearam árvores estéreis... [lacuna no manuscrito] ...' [lacuna no manuscrito] ...envergonhados... [lacuna no manuscrito] ...debaixo de mim.<br>42.3 Esse é o lugar onde eles me serviram.<br>42.4 Eles falaram mentiras em meu nome, e desencaminharam os corações de muitos... [lacuna no manuscrito] ...' [lacuna no manuscrito].",
+    "contexto": "Página 42 do Códice Tchacos, aprofundando a denúncia de Jesus contra aqueles que atuam em seu nome sem verdade e geram frutos estéreis.",
+    "sentido": "A crítica dirige-se contra ensinamentos e práticas que invocam o nome de Cristo para conduzir muitos ao erro em vez de encaminhá-los ao conhecimento superior.",
+    "essencia": "Prossegue com a censura de Jesus aos que agem em seu nome produzindo frutos estéreis e desviando muitos.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "12": {
-    "referencia": "Evangelho de Judas 12",
-    "texto": "12.1 Jesus fala sobre o sacrifício e a entrega, mostrando que o corpo terreno será entregue enquanto a missão se cumpre.<br>12.2 Destaca a gravidade do momento da entrega e da traição que se aproxima.",
-    "contexto": "Aproxima-se do desfecho da narrativa, tocando na entrega de Jesus às autoridades.",
-    "sentido": "Sublinha a seriedade e o peso moral de cada ato no momento da provação e da entrega.",
-    "essencia": "Cada escolha no momento da provação carrega peso real diante de Deus e da história.",
-    "o_que_nao_diz": "Mesmo quando o texto apócrifo tenta dar outro sentido ao ato de Judas, a entrega de Jesus continua sendo um evento central da Paixão."
+  "43": {
+    "referencia": "Evangelho de Judas",
+    "texto": "43.1 'Eu vos disse: \"Basta, ó... [lacuna no manuscrito] ...\"' [lacuna no manuscrito] ...os discípulos disseram-lhe: 'Mestre, não é sobre o nosso altar que... [lacuna no manuscrito] ...mas sobre o... [lacuna no manuscrito] ...' [lacuna no manuscrito].<br>43.2 Jesus disse-lhes: 'Vós sois os que estão ministrando sobre o altar que vistes.<br>43.3 Não é esse o nosso deus a quem vós servis.<br>43.4 Pois são doze os homens que vós vistes, e os animais que foram levados para dentro... [lacuna no manuscrito] ...as multidões que vós desencaminhais... [lacuna no manuscrito] ...' [lacuna no manuscrito].",
+    "contexto": "Página 43 do Códice Tchacos, registrando a tentativa dos discípulos de se justificarem e a resposta direta de Jesus identificando-os como os ministros daquele altar.",
+    "sentido": "Jesus confronta diretamente os doze, afirmando que o altar e o deus ali servido não correspondem ao Pai verdadeiro que o enviou.",
+    "essencia": "Confronta os discípulos com a visão do altar e reitera que o serviço ali realizado não pertence ao verdadeiro Deus.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "13": {
-    "referencia": "Evangelho de Judas 13",
-    "texto": "13.1 Os sacerdotes e escribas buscam ocasião para prender Jesus sem tumulto diante do povo.<br>13.2 Judas aproxima-se daqueles que procuravam Jesus para entregá-lo conforme o combinado.",
-    "contexto": "Paralelo narrativo básico à entrega de Jesus pelos líderes religiosos (Marcos 14:1-2, 10-11).",
-    "sentido": "Mostra o contraste entre a busca oculta por poder e a fidelidade sincera a Deus.",
-    "essencia": "A verdadeira fidelidade não se vende nem se alia à injustiça contra o inocente.",
-    "o_que_nao_diz": "Condensa o desfecho da entrega narrada no final do manuscrito preservado."
+  "44": {
+    "referencia": "Evangelho de Judas",
+    "texto": "44.1 '...e eles... [lacuna no manuscrito] ...eles não... [lacuna no manuscrito] ...' [lacuna no manuscrito] ...os discípulos disseram-lhe: 'Mestre, então estamos... [lacuna no manuscrito] ...' [lacuna no manuscrito].<br>44.2 Jesus disse-lhes: 'Basta de vós... [lacuna no manuscrito] ...os que... [lacuna no manuscrito] ...deixai de... [lacuna no manuscrito] ...em meu nome... [lacuna no manuscrito] ...' [lacuna no manuscrito].",
+    "contexto": "Página 44 do Códice Tchacos, em trecho parcialmente fragmentado onde continua o diálogo entre os discípulos e Jesus sobre o fim de suas práticas sacrificiais.",
+    "sentido": "Reinicia o apelo para que os discípulos cessem o culto sacrificial ligado ao erro e compreendam o limite de sua atuação atual.",
+    "essencia": "Apresenta o diálogo fragmentado entre os discípulos e Jesus sobre cessar as práticas ligadas ao altar.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "14": {
-    "referencia": "Evangelho de Judas 14",
-    "texto": "14.1 O manuscrito preservado encerra a narrativa com a entrega de Jesus às mãos dos que o buscavam.<br>14.2 A cena deixa o leitor diante da gravidade daquela escolha e do cumprimento do caminho anunciado.",
-    "contexto": "O Códice Tchacos apresenta lacunas e termina de forma abrupta próximo à entrega de Jesus.",
-    "sentido": "Conclui o relato chamando atenção para a seriedade das escolhas humanas diante da verdade.",
-    "essencia": "As escolhas que fazemos diante da verdade definem o nosso caminho e o nosso testemunho.",
-    "o_que_nao_diz": "Não contém o relato da crucificação nem da ressurreição como os Evangelhos canônicos."
+  "45": {
+    "referencia": "Evangelho de Judas",
+    "texto": "45.1 '...vós sois... [lacuna no manuscrito] ...para que... [lacuna no manuscrito] ...' [lacuna no manuscrito] ...Judas disse-lhe: 'Mestre, ouve o que... [lacuna no manuscrito] ...' [lacuna no manuscrito].<br>45.2 Jesus disse-lhe: 'Tu também... [lacuna no manuscrito] ...' [lacuna no manuscrito] ...Judas disse-lhe: 'Eu vi uma visão... [lacuna no manuscrito] ...' [lacuna no manuscrito].<br>45.3 Jesus disse: 'Por que... [lacuna no manuscrito] ...quando estavas... [lacuna no manuscrito] ...' [lacuna no manuscrito].",
+    "contexto": "Página 45 do Códice Tchacos, marcando a retomada da fala de Judas a Jesus e o início da narrativa de sua própria visão após o confronto com os doze.",
+    "sentido": "Marca a transição do diálogo coletivo com os discípulos para a troca pessoal entre Jesus e Judas em torno da visão deste último.",
+    "essencia": "Registra a intervenção de Judas perante Jesus e o início do relato da visão de Judas no manuscrito.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "15": {
-    "referencia": "Evangelho de Judas 15",
-    "texto": "15.1 Síntese histórica: o Evangelho de Judas é um documento antigo que revela como certos grupos dos séculos II–III reinterpretavam a fé cristã.<br>15.2 Seu estudo ajuda a compreender por que a Igreja antiga distinguiu os Evangelhos canônicos dos escritos gnósticos tardios.",
-    "contexto": "Nota de síntese histórica e literária sobre o lugar do documento na história do cristianismo antigo.",
-    "sentido": "Ajuda o estudante a ler o texto com clareza histórica, separando lenda/reinterpretação tardia do testemunho apostólico.",
-    "essencia": "Conhecer a história dos textos antigos ajuda a valorizar a verdade firme e coerente da fé cristã.",
-    "o_que_nao_diz": "Não é uma fonte histórica primária sobre a vida real de Jesus superior aos Evangelhos do século I."
+  "46": {
+    "referencia": "Evangelho de Judas",
+    "texto": "46.1 Judas disse-lhe: 'Mestre, vi-me a mim mesmo na visão, como se os doze discípulos me apedrejassem e me perseguissem severamente... [lacuna no manuscrito] ...'<br>46.2 Jesus disse: 'Por que... [lacuna no manuscrito] ...estavas... [lacuna no manuscrito] ...'<br>46.3 Judas disse: 'Vi uma casa grande... [lacuna no manuscrito] ...e pessoas ao redor dela... [lacuna no manuscrito] ...que pareciam ser... [lacuna no manuscrito] ...e aquela casa tinha um telhado... [lacuna no manuscrito] ...'<br>46.4 E ele disse: 'Mestre, será que também eu posso entrar naquela casa? Pois vi... [lacuna no manuscrito] ...pessoas ao redor dela... [lacuna no manuscrito] ...'<br>46.5 Jesus respondeu e disse-lhe: 'A tua estrela te desviou, ó Judas! Pois nenhuma pessoa de linhagem mortal é digna de entrar na casa que viste... [lacuna no manuscrito] ...'",
+    "contexto": "Página 46 do Códice Tchacos, registrando o relato da visão de Judas sobre os doze discípulos que o apedrejam e a casa grandiosa rodeada de seres, seguida da resposta de Jesus sobre o desvio causado pela estrela de Judas.",
+    "sentido": "Na visão de Judas, a perseguição dos doze antecipa sua rejeição pelos demais discípulos, enquanto a casa luminosa representa um domínio espiritual fora do alcance da linhagem mortal comum.",
+    "essencia": "Narra a visão de Judas sobre a perseguição dos doze e a casa celeste, com Jesus afirmando que a estrela de Judas o desviou e que ninguém da linhagem mortal comum é digno de entrar nela.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   },
-  "16": {
-    "referencia": "Evangelho de Judas 16",
-    "texto": "16.1 Conclusão do estudo: mesmo diante de leituras antigas divergentes, a fidelidade a Deus, o amor ao próximo e a verdade permanecem como guia seguro.<br>16.2 Que a sabedoria e o discernimento acompanhem a leitura respeitosa da história, amém.",
-    "contexto": "Encerra integralmente as 16 seções do Evangelho de Judas no padrão do catálogo.",
-    "sentido": "Fecha a obra convidando ao discernimento sereno e à prática fiel do amor e da verdade.",
-    "essencia": "Caminhe na verdade, no amor ao próximo e no discernimento que vem de Deus.",
-    "o_que_nao_diz": "Conclui as 16 seções do Evangelho de Judas pronto para salvar o arquivo JSON."
+  "47": {
+    "referencia": "Evangelho de Judas",
+    "texto": "47.1 '...pois aquela casa é reservada à geração santa... [lacuna no manuscrito] ...'<br>47.2 Judas disse-lhe: 'Mestre, então os meus descendentes ficarão sob o domínio dos arcontes?'<br>47.3 Jesus respondeu e disse-lhe: 'Vem, eu te... [lacuna no manuscrito] ...mas tu sofrerás muito quando vires o reino e toda a sua geração.'<br>47.4 Quando Judas ouviu isso, disse-lhe: 'Que vantagem tive, pois me afastaste daquela geração?'<br>47.5 Jesus respondeu e disse-lhe: 'Tu te tornarás o décimo terceiro, e serás amaldiçoado pelas outras gerações, e virás a governar sobre elas.<br>47.6 Nos últimos dias elas te amaldiçoarão... [lacuna no manuscrito] ...'",
+    "contexto": "Página 47 do Códice Tchacos, onde Jesus esclarece que a casa pertence à geração santa, responde à inquietação de Judas sobre o domínio dos arcontes e anuncia que ele se tornará o décimo terceiro.",
+    "sentido": "O texto apresenta um destino paradoxal para Judas: será maldito pelas gerações inferiores e sofrerá ao contemplar o reino, mas ocupará uma posição singular ('o décimo terceiro') acima dos doze.",
+    "essencia": "Afirma que a casa pertence à geração santa, anuncia o sofrimento de Judas e proclama que ele se tornará o décimo terceiro, amaldiçoado pelas outras gerações.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
+  },
+  "48": {
+    "referencia": "Evangelho de Judas",
+    "texto": "48.1 '...e não chegarás àquela geração... [lacuna no manuscrito] ...'<br>48.2 Judas disse-lhe: 'Então por que me revelaste estas coisas? Pois é... [lacuna no manuscrito] ...'<br>48.3 Jesus disse: 'Aprende... [lacuna no manuscrito] ...'<br>48.4 '...e os que... [lacuna no manuscrito] ...'<br>48.5 '...pois o Espírito... [lacuna no manuscrito] ...'<br>48.6 '...a geração de Adão... [lacuna no manuscrito] ...'",
+    "contexto": "Página 48 do Códice Tchacos, em estado bastante fragmentado, preservando o questionamento de Judas sobre o propósito da revelação e o início da resposta instrutiva de Jesus.",
+    "sentido": "Judas indaga qual o sentido de receber tais revelações se lhe é negada a entrada naquela geração, levando Jesus a conduzi-lo a um ensinamento mais profundo sobre o Espírito e a humanidade.",
+    "essencia": "Registra a pergunta de Judas sobre o sentido da revelação e trechos fragmentados da resposta de Jesus.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
+  },
+  "49": {
+    "referencia": "Evangelho de Judas",
+    "texto": "49.1 '...e a geração... [lacuna no manuscrito] ...'<br>49.2 '...deixará... [lacuna no manuscrito] ...'<br>49.3 '...e aquele que... [lacuna no manuscrito] ...'<br>49.4 '...o Grande Espírito Invisível... [lacuna no manuscrito] ...'<br>49.5 '...e nenhum anjo... [lacuna no manuscrito] ...'",
+    "contexto": "Página 49 do Códice Tchacos, com várias lacunas, marcando o início da exposição cosmológica voltada para o Grande Espírito Invisível e a esfera angélica.",
+    "sentido": "Introduz a transcendência do Grande Espírito Invisível, situado acima das potências e dos anjos do mundo criado.",
+    "essencia": "Preserva trechos fragmentados que introduzem o Grande Espírito Invisível e os limites da visão angélica.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
+  },
+  "50": {
+    "referencia": "Evangelho de Judas",
+    "texto": "50.1 '...pois existe um grande reino ilimitado, cuja extensão nenhuma geração de anjos jamais viu... [lacuna no manuscrito] ...'<br>50.2 '...no qual está o Grande Espírito Invisível, que nenhum olho de anjo jamais viu, nenhuma voz de coração jamais compreendeu, e ele jamais foi chamado por nenhum nome... [lacuna no manuscrito] ...'<br>50.3 '...e uma nuvem luminosa surgiu diante dele... [lacuna no manuscrito] ...'<br>50.4 '...e ele disse: \"Que um anjo venha à existência... [lacuna no manuscrito] ...\"'",
+    "contexto": "Página 50 do Códice Tchacos, descrevendo o reino ilimitado do Grande Espírito Invisível, sua inefabilidade e o surgimento da nuvem luminosa.",
+    "sentido": "Na cosmologia setiana, o princípio divino supremo é inominável e inalcançável à percepção angélica comum, manifestando-se inicialmente por meio de uma nuvem luminosa.",
+    "essencia": "Descreve o reino ilimitado e inefável do Grande Espírito Invisível e o surgimento de uma nuvem luminosa diante dele.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
+  },
+  "51": {
+    "referencia": "Evangelho de Judas",
+    "texto": "51.1 '...da nuvem surgiu um grande anjo, o iluminador divino, o Autógenes... [lacuna no manuscrito] ...'<br>51.2 '...e quatro anjos colocaram-se diante dele, vindos de outra nuvem... [lacuna no manuscrito] ...'<br>51.3 '...e ele disse: \"Que venha à existência... [lacuna no manuscrito] ...\"'<br>51.4 '...e veio à existência... [lacuna no manuscrito] ...'<br>51.5 '...o primeiro éon... [lacuna no manuscrito] ...'",
+    "contexto": "Página 51 do Códice Tchacos, prosseguindo com a teogonia setiana com o surgimento do Autógenes (Autogerado) a partir da nuvem luminosa, os quatro anjos e o primeiro éon.",
+    "sentido": "O Autógenes representa a emanação luminosa primordial que estrutura o universo espiritual superior em conjunto com os anjos e os éons celestes.",
+    "essencia": "Narra o surgimento do Autógenes a partir da nuvem luminosa, acompanhado por quatro anjos e pelo primeiro éon.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
+  },
+  "52": {
+    "referencia": "Evangelho de Judas",
+    "texto": "52.1 '...e o segundo éon apareceu... [lacuna no manuscrito] ...'<br>52.2 '...e o terceiro éon... [lacuna no manuscrito] ...'<br>52.3 '...e o quarto éon... [lacuna no manuscrito] ...'<br>52.4 '...e Adamas apareceu na primeira nuvem de luz... [lacuna no manuscrito] ...'<br>52.5 '...e dele surgiu a geração incorruptível de Sete... [lacuna no manuscrito] ...'<br>52.6 '...e os setenta e dois luminares... [lacuna no manuscrito] ...'",
+    "contexto": "Página 52 do Códice Tchacos, detalhando a sucessão dos éons celestes, a manifestação de Adamas na nuvem de luz, a geração de Sete e os setenta e dois luminares.",
+    "sentido": "Na mitologia setiana, Adamas e Sete simbolizam a humanidade espiritual arquetípica e incorruptível, distinta da criação material inferior.",
+    "essencia": "Enumera a sequência dos éons, a aparição de Adamas, a geração incorruptível de Sete e os setenta e dois luminares.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
+  },
+  "53": {
+    "referencia": "Evangelho de Judas",
+    "texto": "53.1 '...e os trezentos e sessenta firmamentos... [lacuna no manuscrito] ...'<br>53.2 '...e a multidão daqueles éons e luminares... [lacuna no manuscrito] ...'<br>53.3 '...e nos confins inferiores apareceu o caos e o submundo... [lacuna no manuscrito] ...'<br>53.4 '...e o Autógenes convocou doze anjos para governarem o caos e o submundo... [lacuna no manuscrito] ...'<br>53.5 '...e surgiu um dentre eles, chamado Saklas... [lacuna no manuscrito] ...'",
+    "contexto": "Página 53 do Códice Tchacos, encerrando a descrição da arquitetura celeste (trezentos e sessenta firmamentos) e marcando a transição para o caos inferior, os doze anjos governantes e o surgimento de Saklas.",
+    "sentido": "Estabelece a fronteira entre a plenitude luminosa superior e as regiões inferiores onde atuam potências encarregadas de governar o caos e o mundo material.",
+    "essencia": "Menciona os trezentos e sessenta firmamentos e introduz o caos inferior, os doze anjos governantes e Saklas.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
+  },
+  "54": {
+    "referencia": "Evangelho de Judas",
+    "texto": "54.1 '...e o outro anjo chamava-se Nebro, cujo nome significa \"rebelde\" — alguns o chamam de Yaldabaoth... [lacuna no manuscrito] ...'<br>54.2 '...e Saklas criou outros anjos, em número de doze, a partir dos éons... [lacuna no manuscrito] ...'<br>54.3 '...e Saklas disse aos seus anjos: \"Façamos um ser humano à nossa imagem e semelhança\"... [lacuna no manuscrito] ...'<br>54.4 '...e eles modelaram Adão e sua esposa Eva... [lacuna no manuscrito] ...'",
+    "contexto": "Página 54 do Códice Tchacos, identificando Nebro/Yaldabaoth, detalhando os doze anjos gerados por Saklas e relatando a criação de Adão e Eva à imagem das potências inferiores.",
+    "sentido": "A formação de Adão e Eva por Saklas e seus anjos mostra o corpo humano como obra de potências inferiores e rebeldes, o que explica sua mortalidade e limitação.",
+    "essencia": "Identifica Nebro/Yaldabaoth, relata os doze anjos criados por Saklas e descreve a modelagem de Adão e Eva.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
+  },
+  "55": {
+    "referencia": "Evangelho de Judas",
+    "texto": "55.1 '...pois a geração humana viveu... [lacuna no manuscrito] ...'<br>55.2 '...e Judas disse-lhe: \"Mestre, qual é o tempo de vida que o ser humano terá?\"... [lacuna no manuscrito] ...'<br>55.3 '...Jesus disse: \"Por que perguntas isso, ó Judas? ... [lacuna no manuscrito] ...\"'<br>55.4 '...a alma de toda pessoa morrerá... [lacuna no manuscrito] ...'<br>55.5 '...enquanto o espírito que está nela... [lacuna no manuscrito] ...'",
+    "contexto": "Página 55 do Códice Tchacos, onde Judas pergunta sobre o tempo de vida humano e Jesus responde abordando o destino da alma mortal e do espírito.",
+    "sentido": "Distingue a sorte da alma ligada ao ciclo terreno daquela do espírito, preparando a explicação sobre a preservação espiritual após a morte.",
+    "essencia": "Registra a pergunta de Judas sobre o tempo de vida do ser humano e a resposta inicial de Jesus sobre alma e espírito.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
+  },
+  "56": {
+    "referencia": "Evangelho de Judas",
+    "texto": "56.1 '...Deus ordenou a Miguel que desse espíritos aos seres humanos como empréstimo para que eles lhe servissem... [lacuna no manuscrito] ...'<br>56.2 '...mas o Grande Espírito ordenou a Gabriel que concedesse espíritos à geração grande, à geração sem rei... [lacuna no manuscrito] ...'<br>56.3 '...pois sobre estas coisas... [lacuna no manuscrito] ...'<br>56.4 '...Judas disse-lhe: \"Mestre, então... [lacuna no manuscrito] ...\"'<br>56.5 '...Jesus disse: \"Tu superarás a todos eles, pois sacrificarás o homem que me reveste... [lacuna no manuscrito] ...\"'",
+    "contexto": "Página 56 do Códice Tchacos, apresentando o papel de Miguel e Gabriel na concessão de espíritos e a declaração decisiva de Jesus de que Judas superará os demais ao sacrificar 'o homem que me reveste'.",
+    "sentido": "Na cristologia do tratado, o corpo físico é um invólucro ('o homem que me reveste') que deve ser entregue para que o ser espiritual se liberte; ao realizar essa entrega, Judas cumpre um papel central que o coloca acima dos outros discípulos.",
+    "essencia": "Expõe a concessão de espíritos por Miguel e Gabriel e contém a afirmação de Jesus de que Judas superará os demais ao sacrificar o homem que o reveste.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
+  },
+  "57": {
+    "referencia": "Evangelho de Judas",
+    "texto": "57.1 '...eis que o teu chifre já foi erguido, a tua ira já se acendeu, a tua estrela já passou, e o teu reino... [lacuna no manuscrito] ...'<br>57.2 '...e ele levantou os olhos e viu uma nuvem luminosa, e entrou nela... [lacuna no manuscrito] ...'<br>57.3 '...e aqueles que estavam embaixo ouviram uma voz vinda da nuvem, dizendo... [lacuna no manuscrito] ...'<br>57.4 '...[lacuna no manuscrito] ...'",
+    "contexto": "Página 57 do Códice Tchacos, trazendo palavras finais de Jesus sobre a estrela e o destino de Judas, seguidas da visão e entrada de Judas na nuvem luminosa e de uma voz ouvida de baixo.",
+    "sentido": "A entrada de Judas na nuvem luminosa insere a cena da entrega dentro de um horizonte visionário e cósmico, distinguindo o que ocorre no plano da visão daquilo que se passa aos olhos dos que estão embaixo.",
+    "essencia": "Registra a fala final de Jesus sobre a estrela de Judas e a entrada de Judas em uma nuvem luminosa de onde se ouve uma voz.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
+  },
+  "58": {
+    "referencia": "Evangelho de Judas",
+    "texto": "58.1 '...e os escribas aproximaram-se apressadamente... [lacuna no manuscrito] ...'<br>58.2 '...e ele entregou-o a eles por algum dinheiro... [lacuna no manuscrito] ...'<br>58.3 '...O Evangelho de Judas.'",
+    "contexto": "Página 58 do Códice Tchacos, conclusão do tratado, narrando a aproximação dos escribas, a entrega de Jesus por dinheiro e encerrando com o título final 'O Evangelho de Judas'.",
+    "sentido": "O texto termina no momento em que Jesus é entregue aos escribas, sem relatar a crucificação nem a ressurreição, fechando o ciclo do diálogo secreto iniciado oito dias antes da Páscoa.",
+    "essencia": "Conclui o manuscrito com a aproximação dos escribas, a entrega de Jesus por dinheiro e o título final 'O Evangelho de Judas'.",
+    "o_que_nao_diz": "Trata-se de um texto apócrifo cristão primitivo de orientação gnóstica setiana (Códice Tchacos), não integrante do cânon bíblico."
   }
+
 }

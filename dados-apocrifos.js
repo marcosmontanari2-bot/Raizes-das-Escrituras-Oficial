@@ -1214,7 +1214,7 @@ window.BANCO_APOCRIFOS = {
             }
         }
     },
-    "evangelho-tome": {
+    "evangelho-de-tome": {
         titulo: "Evangelho de Tomé",
         subtitulo: "Coletânea de 114 Ditos Atribuídos a Jesus em Nag Hammadi",
         resumo: "Texto apócrifo preservado em códice copta de Nag Hammadi que reúne 114 ditos (logia) atribuídos a Jesus, sem narrativa histórica da paixão ou ressurreição.",
